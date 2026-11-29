@@ -17,7 +17,13 @@ Cada escenario (N° de galpones 1–7, sistema productivo, semanas de postura, f
 
 Los tres sistemas productivos (Jaulas, Libre de jaulas, Crianza libre / pastoreo) solo definen mortalidad, factor sobre la curva oficial de postura y una **duración de postura sugerida** — pero las semanas de postura son editables por escenario (20–82 semanas) porque en la práctica cada sistema sostiene un ciclo productivo de distinta duración (jaulas persiste más cerca del tope de la curva oficial; pastoreo/campo libre suele descartarse antes por estacionalidad, calidad de cáscara y depredación).
 
-Pestañas disponibles por escenario: Resumen, Cronograma (Gantt), Plantel 3D, Producción semanal, Infraestructura (eficiencia y brechas), Anual, Curva genética de referencia, Detalle semanal y Configuración rápida.
+Pestañas disponibles por escenario: Resumen, Cronograma (Gantt), Plantel 3D, Producción semanal, Infraestructura (eficiencia y brechas), Alimentación (comederos), Anual, Curva genética de referencia, Detalle semanal y Configuración rápida.
+
+## Alimentación: líneas de comederos automáticos
+
+La pestaña **Alimentación** dimensiona las líneas de comederos tipo plato de cada galpón. Cada línea repite un **módulo de tolva** (por defecto 3 m con 3 comederos de 33, 40 y 50 cm de diámetro; módulo y diámetros son editables). Se configuran las líneas por galpón, los cm de perímetro de plato por ave (6 cm, referencia), el consumo (110 g/ave/día) y el largo útil del galpón (0 = automático según aves y densidad; también lo usa el Plantel 3D).
+
+Para cada galpón calcula módulos por línea, comederos totales, aves por comedero, cm de plato por ave (con alerta si queda bajo la referencia), capacidad en aves y alimento diario. Muestra un esquema a escala del módulo y la planta del galpón con sus líneas. La configuración se guarda en el escenario (`alimentacion`), va a la hoja *Alimentacion* del Excel y al `.json` 3D. Los valores son de referencia: validar con el fabricante del equipo.
 
 ## Plantel 3D en el navegador (Three.js)
 

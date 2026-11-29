@@ -163,6 +163,17 @@ body {
 .infra-num.ok { color: #2d6a2d; }
 .infra-num.alerta { color: #b05000; }
 .infra-lbl { font-size: 12px; color: var(--color-tinta-tenue); line-height: 1.4; }
+.alim-form { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; margin-bottom: 20px; }
+.alim-diams { display: flex; gap: 8px; align-items: center; }
+.config-field .alim-diams input[type="number"] { width: 64px; }
+.alim-tabla { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0 20px; }
+.alim-tabla th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--color-tinta-tenue); padding: 8px 10px; border-bottom: 2px solid var(--color-linea); }
+.alim-tabla td { padding: 9px 10px; border-bottom: 1px solid var(--color-linea); font-family: var(--fuente-mono); }
+.alim-tabla td:first-child { font-family: var(--fuente-cuerpo); font-weight: 600; }
+.alim-tabla .ok { color: #2d6a2d; } .alim-tabla .alerta { color: #b05000; font-weight: 700; }
+.alim-esq { background: var(--color-papel); border: 1px solid var(--color-linea); border-radius: 8px; padding: 14px; margin-bottom: 16px; overflow-x: auto; }
+.alim-esq svg { display: block; min-width: 560px; width: 100%; height: auto; }
+.alim-esq h3 { margin: 0 0 8px; font-size: 13px; }
 .infra-detalle { font-size: 14px; line-height: 1.7; color: var(--color-texto); }
 .infra-detalle p { margin: 0 0 10px; }
 .recomendacion { margin-top: 16px; padding: 18px 20px; background: var(--color-papel); border-left: 3px solid var(--color-primario); font-size: 14px; line-height: 1.6; }
@@ -438,6 +449,44 @@ const SISTEMAS = {
     desc: 'Acceso a exterior, sin luz artificial. Ciclo sugerido más corto por estacionalidad y depredación — ajústalo según tu experiencia.'
   }
 };
+
+/* Alimentación: líneas de comederos automáticos tipo plato. Cada línea se arma repitiendo un "módulo"
+   (p. ej. 3 m con 3 comederos de 33, 40 y 50 cm). Valores de referencia: validar con el fabricante del equipo. */
+const ALIM_DEF = {
+  lineas: 4,                    // líneas de comederos por galpón
+  modulo_m: 3,                  // largo de cada módulo (m)
+  diametros: [33, 40, 50],      // diámetro (cm) de cada comedero dentro del módulo
+  cm_ave: 6,                    // cm de perímetro de plato por ave
+  g_ave_dia: 110,               // consumo de alimento por ave (g/día)
+  largo_m: 0                    // largo útil del galpón (m); 0 = automático según aves y densidad
+};
+const GALPON_ANCHO = 12;        // ancho de galpón de referencia (m), igual que el Plantel 3D
+const P3D_DENS = { jaula: 18, piso_conv: 7, piso_ext: 7 };   // aves/m² de galpón (referencia, igual que el render de Blender)
+function alim(esc) {
+  const a = Object.assign({}, ALIM_DEF, esc.alimentacion || {});
+  a.diametros = (esc.alimentacion?.diametros || ALIM_DEF.diametros).slice();
+  return a;
+}
+function largoGalpon(esc, aves) {
+  const a = esc.alimentacion;
+  if (a && a.largo_m > 0) return a.largo_m;
+  return Math.max(20, Math.round(aves / (P3D_DENS[esc.sistema] || 7) / GALPON_ANCHO));
+}
+// Resultado de comederos por galpón con la configuración de alimentación del escenario.
+function calcAlimentacion(esc, g) {
+  const a = alim(esc), largo = largoGalpon(esc, esc.galpones[0]?.aves || g.aves);
+  const modulos = Math.max(0, Math.floor(largo / a.modulo_m));
+  const porModulo = a.diametros.length;
+  const porLinea = modulos * porModulo;
+  const total = porLinea * a.lineas;
+  const perimModulo = a.diametros.reduce((s, d) => s + Math.PI * d, 0);          // cm de plato por módulo
+  const cmTotal = perimModulo * modulos * a.lineas;
+  const avesPorComedero = total ? g.aves / total : 0;
+  const cmPorAve = g.aves ? cmTotal / g.aves : 0;
+  const capacidad = a.cm_ave ? Math.floor(cmTotal / a.cm_ave) : 0;
+  return { a, largo, modulos, porLinea, total, cmTotal, avesPorComedero, cmPorAve, capacidad,
+           kgDia: g.aves * a.g_ave_dia / 1000, ok: cmPorAve >= a.cm_ave };
+}
 
 // Curva oficial Hy-Line Brown (semanas 19-100, % postura y peso huevo g)
 const CURVA_HYLINE_BROWN = {
@@ -799,6 +848,7 @@ function construirSkeletonContenido() {
       <button class="tab" data-tab="t-plantel" onclick="setTab(event,'t-plantel')">Plantel 3D</button>
       <button class="tab" data-tab="t-produccion" onclick="setTab(event,'t-produccion')">Producción</button>
       <button class="tab" data-tab="t-infraestructura" onclick="setTab(event,'t-infraestructura')">Infraestructura</button>
+      <button class="tab" data-tab="t-alimentacion" onclick="setTab(event,'t-alimentacion')">Alimentación</button>
       <button class="tab" data-tab="t-anual" onclick="setTab(event,'t-anual')">Anual</button>
       <button class="tab" data-tab="t-curvas" onclick="setTab(event,'t-curvas')">Curva genética</button>
       <button class="tab" data-tab="t-tabla" onclick="setTab(event,'t-tabla')">Detalle</button>
@@ -832,6 +882,7 @@ function construirSkeletonContenido() {
     </div>
 
     <div id="t-infraestructura" class="tab-panel" style="display:none"><div id="infra-panel"></div></div>
+    <div id="t-alimentacion" class="tab-panel" style="display:none"><div id="alim-panel"></div></div>
     <div id="t-anual" class="tab-panel" style="display:none"><div id="anual-panel"></div></div>
     <div id="t-curvas" class="tab-panel" style="display:none"><div id="curvas-panel"></div></div>
 
@@ -1073,6 +1124,98 @@ function renderInfraestructura() {
 }
 
 /* ════════════════════════════════════════════════════════════
+   ALIMENTACIÓN — líneas de comederos automáticos (módulos de tolva con comederos de distinto diámetro)
+   ════════════════════════════════════════════════════════════ */
+function setAlim(campo, valor) {
+  const a = alim(ESC);
+  if (campo === 'diam') {
+    const [i, v] = valor; const d = a.diametros.slice();
+    while (d.length < 3) d.push(0);
+    d[i] = Math.max(0, Math.min(80, +v || 0));
+    a.diametros = d.filter(x => x > 0);
+    if (!a.diametros.length) a.diametros = ALIM_DEF.diametros.slice();
+  } else {
+    const lim = { lineas: [1, 12, 4], modulo_m: [1, 10, 3], cm_ave: [1, 30, 6], g_ave_dia: [20, 250, 110], largo_m: [0, 250, 0] }[campo];
+    a[campo] = Math.max(lim[0], Math.min(lim[1], +valor || lim[2]));
+  }
+  ESC.alimentacion = a;
+  saveEscenario(ESC);
+  renderAlimentacion();
+}
+
+function esquemaAlimentacion(a, largo) {
+  // Módulo: vista en planta de 1 módulo (a.modulo_m) con sus comederos a escala.
+  const W = 640, esc = (W - 40) / (a.modulo_m * 100);       // px por cm
+  const cy = 110, n = a.diametros.length;
+  let platos = '';
+  a.diametros.forEach((d, i) => {
+    const cx = 20 + ((i + 0.5) * a.modulo_m * 100 / n) * esc, r = d / 2 * esc;
+    platos += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fef5e0" stroke="#b85c00" stroke-width="2"/>
+      <circle cx="${cx}" cy="${cy}" r="${r * 0.28}" fill="#b85c00" opacity=".55"/>
+      <text x="${cx}" y="${cy + r + 16}" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#1b4332">⌀ ${d} cm</text>`;
+  });
+  const modulo = `<svg viewBox="0 0 ${W} 230" role="img" aria-label="Módulo de línea de comederos">
+    <line x1="20" y1="${cy}" x2="${W - 20}" y2="${cy}" stroke="#888" stroke-width="5" stroke-linecap="round"/>
+    ${platos}
+    <line x1="20" y1="14" x2="${W - 20}" y2="14" stroke="#1b4332"/><line x1="20" y1="9" x2="20" y2="19" stroke="#1b4332"/><line x1="${W - 20}" y1="9" x2="${W - 20}" y2="19" stroke="#1b4332"/>
+    <text x="${W / 2}" y="30" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#1b4332">módulo de ${a.modulo_m} m · ${n} comederos</text></svg>`;
+  // Galpón: planta con las líneas repartidas a lo ancho y marcas de cada módulo.
+  const GW = 640, GH = 40 + a.lineas * 18, k = (GW - 40) / Math.max(largo, 1), mods = Math.floor(largo / a.modulo_m);
+  let lineas = '';
+  for (let l = 0; l < a.lineas; l++) {
+    const y = 28 + l * 18;
+    lineas += `<line x1="20" y1="${y}" x2="${20 + mods * a.modulo_m * k}" y2="${y}" stroke="#888" stroke-width="2"/>`;
+    for (let m = 0; m <= mods; m++) lineas += `<line x1="${20 + m * a.modulo_m * k}" y1="${y - 4}" x2="${20 + m * a.modulo_m * k}" y2="${y + 4}" stroke="#b85c00"/>`;
+  }
+  const galpon = `<svg viewBox="0 0 ${GW} ${GH + 24}" role="img" aria-label="Planta del galpón con líneas">
+    <rect x="20" y="10" width="${GW - 40}" height="${GH - 12}" fill="#f6f3ea" stroke="#c4c0b6"/>${lineas}
+    <text x="${GW / 2}" y="${GH + 14}" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#555">${a.lineas} líneas × ${mods} módulos · largo ${largo} m</text></svg>`;
+  return `<div class="alim-esq"><h3>Módulo de comederos (a escala)</h3>${modulo}</div>
+          <div class="alim-esq"><h3>Planta del galpón</h3>${galpon}</div>`;
+}
+
+function renderAlimentacion() {
+  const el = document.getElementById('alim-panel');
+  if (!el || !ESC) return;
+  const a = alim(ESC);
+  const d = a.diametros.slice(); while (d.length < 3) d.push(0);
+  const res = ESC.galpones.map(g => ({ g, r: calcAlimentacion(ESC, g) }));
+  const r0 = res[0].r;
+  const campo = (lbl, id, val, ancho = 70, extra = '') =>
+    `<label class="config-field"><span>${lbl}</span><input type="number" id="${id}" value="${val}" style="width:${ancho}px" ${extra}></label>`;
+  const filas = res.map(({ g, r }) => `<tr>
+      <td><span style="color:${g.color}">●</span> ${g.nombre}</td><td>${NUM(g.aves)}</td><td>${r.largo} m</td>
+      <td>${r.a.lineas} × ${r.modulos}</td><td>${NUM(r.total)}</td><td>${r.avesPorComedero.toFixed(1)}</td>
+      <td class="${r.ok ? 'ok' : 'alerta'}">${r.cmPorAve.toFixed(1)} cm ${r.ok ? '✓' : '⚠'}</td>
+      <td>${NUM(r.capacidad)}</td><td>${NUM(r.kgDia)} kg</td></tr>`).join('');
+  const faltan = res.filter(x => !x.r.ok);
+  const nota = faltan.length
+    ? `<div class="recomendacion" style="border-left-color:#b05000"><strong>Comedero insuficiente:</strong> ${faltan.map(x => x.g.nombre).join(', ')} queda${faltan.length > 1 ? 'n' : ''} bajo ${a.cm_ave} cm de plato por ave. Agrega una línea, usa diámetros mayores o reduce el módulo.</div>`
+    : `<div class="recomendacion">Todos los galpones cumplen ${a.cm_ave} cm de perímetro de plato por ave con ${a.lineas} líneas.</div>`;
+  el.innerHTML = `
+    <div class="alim-form">
+      ${campo('Líneas por galpón', 'al-lineas', a.lineas, 70, 'min="1" max="12"')}
+      ${campo('Módulo de tolva (m)', 'al-modulo', a.modulo_m, 70, 'min="1" max="10" step="0.5"')}
+      <div class="config-field"><span>Diámetro de cada comedero (cm)</span>
+        <div class="alim-diams">${[0, 1, 2].map(i => `<input type="number" id="al-d${i}" min="0" max="80" value="${d[i] || ''}" placeholder="—" aria-label="Comedero ${i + 1}">`).join('')}</div></div>
+      ${campo('cm de plato por ave', 'al-cmave', a.cm_ave, 70, 'min="1" max="30" step="0.5"')}
+      ${campo('Consumo (g/ave/día)', 'al-gave', a.g_ave_dia, 80, 'min="20" max="250"')}
+      ${campo('Largo útil (m, 0 = auto)', 'al-largo', a.largo_m, 80, 'min="0" max="250"')}
+    </div>
+    <div class="infra-detalle"><p>Cada línea repite un módulo de <strong>${a.modulo_m} m</strong> con <strong>${a.diametros.length} comederos</strong> (${a.diametros.map(x => x + ' cm').join(' · ')}):
+      ${NUM(r0.porLinea)} comederos por línea de ${r0.modulos * a.modulo_m} m. Referencia: ${r0.a.cm_ave} cm de perímetro de plato por ave (valor editable, validar con el fabricante).</p></div>
+    <div style="overflow-x:auto"><table class="alim-tabla">
+      <thead><tr><th>Galpón</th><th>Aves</th><th>Largo</th><th>Líneas × módulos</th><th>Comederos</th><th>Aves/comedero</th><th>Plato/ave</th><th>Capacidad (aves)</th><th>Alimento/día</th></tr></thead>
+      <tbody>${filas}</tbody></table></div>
+    ${nota}
+    <div style="margin-top:16px">${esquemaAlimentacion(a, r0.largo)}</div>`;
+  const enlazar = (id, campo) => { const i = document.getElementById(id); if (i) i.onchange = () => setAlim(campo, i.value); };
+  enlazar('al-lineas', 'lineas'); enlazar('al-modulo', 'modulo_m'); enlazar('al-cmave', 'cm_ave');
+  enlazar('al-gave', 'g_ave_dia'); enlazar('al-largo', 'largo_m');
+  [0, 1, 2].forEach(i => { const inp = document.getElementById('al-d' + i); if (inp) inp.onchange = () => setAlim('diam', [i, inp.value]); });
+}
+
+/* ════════════════════════════════════════════════════════════
    PRODUCCIÓN ANUAL
    ════════════════════════════════════════════════════════════ */
 function calcularPorAnio() {
@@ -1267,6 +1410,7 @@ const RENDER_TAB = {
   't-cronograma': renderCronograma,
   't-produccion': renderProduccion,
   't-infraestructura': renderInfraestructura,
+  't-alimentacion': renderAlimentacion,
   't-anual': renderAnual,
   't-curvas': renderCurvas,
   't-tabla': renderTabla,
@@ -1278,7 +1422,6 @@ const RENDER_TAB = {
    PLANTEL 3D (Three.js) — mismo escenario y misma proyección; el techo muestra la etapa de cada galpón
    ════════════════════════════════════════════════════════════ */
 let P3D = null;
-const P3D_DENS = { jaula: 18, piso_conv: 7, piso_ext: 7 };   // aves/m² de galpón (referencia, igual que el render de Blender)
 const P3D_ESTADO = { postura: 'Postura', crianza: 'Crianza', crianza_ext: 'Vacío · pollitas en crianza', descartado: 'Limpieza', 'no nacido': 'Vacío' };
 
 function p3dColorEstado(hex, estado) {
@@ -1296,13 +1439,13 @@ function renderPlantel3D() {
     caja.insertAdjacentHTML('beforeend', '<p style="padding:20px">No se pudo cargar el visor 3D. Revisa la conexión a internet y recarga la página.</p>');
     return;
   }
-  const firma = JSON.stringify([ESC.id, ESC.sistema, ESC.galpones, ESC.galpon_crianza, D.proyeccion_semanal.length]);
+  const firma = JSON.stringify([ESC.id, ESC.sistema, ESC.galpones, ESC.galpon_crianza, ESC.alimentacion?.largo_m, D.proyeccion_semanal.length]);
   if (P3D && P3D.firma === firma && caja.contains(P3D.renderer.domElement)) { p3dLoop(); return; }
   p3dDestruir();
 
   const SEM = D.proyeccion_semanal, N = ESC.galpones.length;
   const avesG = ESC.galpones[0]?.aves || 1000;
-  const ANCHO = 12, SEP = 20, LARGO = Math.max(20, Math.round(avesG / (P3D_DENS[ESC.sistema] || 7) / ANCHO));
+  const ANCHO = GALPON_ANCHO, SEP = 20, LARGO = largoGalpon(ESC, avesG);
   const anchoTot = N * ANCHO + (N - 1) * SEP, margen = 25;
   const PX0 = -LARGO / 2 - margen - 20, PX1 = LARGO / 2 + margen + 25, PZ0 = -anchoTot / 2 - margen, PZ1 = anchoTot / 2 + margen;
 
@@ -1597,6 +1740,7 @@ function exportarEscenario3D() {
     nombre: ESC.nombre, sistema: ESC.sistema,
     semanas_crianza: CRIANZA, semanas_postura: semanasPostura(ESC), semanas_limpieza: 2,
     galpon_crianza: ESC.galpon_crianza || { activo: false, semana_salida: 0 }, horizonte_anios: ESC.horizonte_anios,
+    alimentacion: alim(ESC),
     galpones: ESC.galpones.map(g => ({ id: g.id, nombre: g.nombre, aves: g.aves, fecha_nacimiento: g.fecha_nacimiento, color: g.color }))
   };
   const a = document.createElement('a');
@@ -1645,6 +1789,12 @@ function exportarExcel() {
     f.total.aves_en_postura, f.total.huevos_dia,
   ]);
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([detHeader, ...detRows]), 'Produccion semanal');
+
+  const alimRows = ESC.galpones.map(g => { const r = calcAlimentacion(ESC, g);
+    return [g.nombre, g.aves, r.largo, r.a.lineas, r.modulos, r.total, +r.avesPorComedero.toFixed(1), +r.cmPorAve.toFixed(1), r.capacidad, Math.round(r.kgDia)]; });
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([
+    ['Módulo (m)', alim(ESC).modulo_m, 'Diámetros (cm)', alim(ESC).diametros.join(' / '), 'cm plato/ave ref.', alim(ESC).cm_ave], [],
+    ['Galpón', 'Aves', 'Largo (m)', 'Líneas', 'Módulos/línea', 'Comederos', 'Aves/comedero', 'cm plato/ave', 'Capacidad (aves)', 'Alimento kg/día'], ...alimRows]), 'Alimentacion');
 
   const porAnio = calcularPorAnio();
   const anios = Object.keys(porAnio).sort();
