@@ -9,6 +9,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <style>
 :root {
   --color-fondo: #f8f6f1;
@@ -120,6 +122,22 @@ body {
 .tab.activo { color: var(--color-primario); border-bottom-color: var(--color-acento); }
 .tab-panel { display: none; }
 .tab-panel.activo { display: block; }
+/* Plantel 3D (Three.js) */
+.p3d { display: grid; gap: 12px; }
+.p3d-barra { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.p3d-barra .btn-p3d { font: 600 13px var(--fuente-cuerpo); padding: 8px 14px; border-radius: 6px; border: 1px solid var(--color-primario); background: var(--color-primario); color: #fff; cursor: pointer; }
+.p3d-barra .btn-p3d.sec { background: var(--color-papel); color: var(--color-primario); }
+.p3d-fecha { font: 600 22px var(--fuente-titulo); color: var(--color-primario); min-width: 12ch; }
+.p3d-rango { flex: 1 1 260px; accent-color: var(--color-acento); }
+.p3d-lienzo { position: relative; height: min(62vh, 560px); min-height: 320px; border: 1px solid var(--color-linea); border-radius: 10px; overflow: hidden; background: #e9efe6; touch-action: none; }
+.p3d-lienzo canvas { display: block; width: 100%; height: 100%; }
+.p3d-ayuda { position: absolute; left: 10px; bottom: 8px; font: 12px var(--fuente-cuerpo); color: var(--color-tinta-suave); background: rgb(255 255 255 / .8); padding: 3px 8px; border-radius: 4px; pointer-events: none; }
+.p3d-galpones { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
+.p3d-g { border: 1px solid var(--color-linea); border-radius: 8px; padding: 8px 10px; background: var(--color-papel); display: grid; gap: 2px; font: 13px var(--fuente-cuerpo); }
+.p3d-g b { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.p3d-g i { width: 14px; height: 14px; border-radius: 3px; border: 1px solid rgb(0 0 0 / .2); flex: none; }
+.p3d-g span { color: var(--color-tinta-suave); font-variant-numeric: tabular-nums; }
+.p3d-nota { font: 12px var(--fuente-cuerpo); color: var(--color-tinta-tenue); max-width: 90ch; }
 
 /* ── Galpones grid ── */
 .galpones-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
@@ -144,6 +162,17 @@ body {
 .infra-num.ok { color: #2d6a2d; }
 .infra-num.alerta { color: #b05000; }
 .infra-lbl { font-size: 12px; color: var(--color-tinta-tenue); line-height: 1.4; }
+.alim-form { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; margin-bottom: 20px; }
+.alim-diams { display: flex; gap: 8px; align-items: center; }
+.alim-diams input { width: 64px; }
+.alim-tabla { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0 20px; }
+.alim-tabla th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--color-tinta-tenue); padding: 8px 10px; border-bottom: 2px solid var(--color-linea); }
+.alim-tabla td { padding: 9px 10px; border-bottom: 1px solid var(--color-linea); font-family: var(--fuente-mono); }
+.alim-tabla td:first-child { font-family: var(--fuente-cuerpo); font-weight: 600; }
+.alim-tabla .ok { color: #2d6a2d; } .alim-tabla .alerta { color: #b05000; font-weight: 700; }
+.alim-esq { background: var(--color-papel); border: 1px solid var(--color-linea); border-radius: 8px; padding: 14px; margin-bottom: 16px; overflow-x: auto; }
+.alim-esq svg { display: block; min-width: 560px; width: 100%; height: auto; }
+.alim-esq h3 { margin: 0 0 8px; font-size: 13px; }
 .infra-detalle { font-size: 14px; line-height: 1.7; color: var(--color-texto); }
 .infra-detalle p { margin: 0 0 10px; }
 .recomendacion { margin-top: 16px; padding: 18px 20px; background: var(--color-papel); border-left: 3px solid var(--color-primario); font-size: 14px; line-height: 1.6; }
@@ -255,6 +284,7 @@ tbody td.total-celda { background: rgba(45, 74, 43, 0.05); font-weight: 600; col
       <a href="#metodo">Metodología</a>
       <button class="btn-cab" onclick="generarPDF()">↓ PDF</button>
       <button class="btn-cab" onclick="exportarExcel()">↓ Excel</button>
+      <button class="btn-cab" onclick="exportarEscenario3D()" title="Archivo para generar el plantel en 3D con Blender">↓ 3D (.json)</button>
       <button class="btn-cab" onclick="abrirModalEscenario()">+ Nuevo escenario</button>
     </div>
   </div>
@@ -418,6 +448,44 @@ const SISTEMAS = {
     desc: 'Acceso a exterior, sin luz artificial. Ciclo sugerido más corto por estacionalidad y depredación — ajústalo según tu experiencia.'
   }
 };
+
+/* Alimentación: líneas de comederos automáticos tipo plato. Cada línea se arma repitiendo un "módulo"
+   (p. ej. 3 m con 3 comederos de 33, 40 y 50 cm). Valores de referencia: validar con el fabricante del equipo. */
+const ALIM_DEF = {
+  lineas: 4,                    // líneas de comederos por galpón
+  modulo_m: 3,                  // largo de cada módulo (m)
+  diametros: [33, 40, 50],      // diámetro (cm) de cada comedero dentro del módulo
+  cm_ave: 6,                    // cm de perímetro de plato por ave
+  g_ave_dia: 110,               // consumo de alimento por ave (g/día)
+  largo_m: 0                    // largo útil del galpón (m); 0 = automático según aves y densidad
+};
+const GALPON_ANCHO = 12;        // ancho de galpón de referencia (m), igual que el Plantel 3D
+const P3D_DENS = { jaula: 18, piso_conv: 7, piso_ext: 7 };   // aves/m² de galpón (referencia, igual que el render de Blender)
+function alim(esc) {
+  const a = Object.assign({}, ALIM_DEF, esc.alimentacion || {});
+  a.diametros = (esc.alimentacion?.diametros || ALIM_DEF.diametros).slice();
+  return a;
+}
+function largoGalpon(esc, aves) {
+  const a = esc.alimentacion;
+  if (a && a.largo_m > 0) return a.largo_m;
+  return Math.max(20, Math.round(aves / (P3D_DENS[esc.sistema] || 7) / GALPON_ANCHO));
+}
+// Resultado de comederos por galpón con la configuración de alimentación del escenario.
+function calcAlimentacion(esc, g) {
+  const a = alim(esc), largo = largoGalpon(esc, esc.galpones[0]?.aves || g.aves);
+  const modulos = Math.max(0, Math.floor(largo / a.modulo_m));
+  const porModulo = a.diametros.length;
+  const porLinea = modulos * porModulo;
+  const total = porLinea * a.lineas;
+  const perimModulo = a.diametros.reduce((s, d) => s + Math.PI * d, 0);          // cm de plato por módulo
+  const cmTotal = perimModulo * modulos * a.lineas;
+  const avesPorComedero = total ? g.aves / total : 0;
+  const cmPorAve = g.aves ? cmTotal / g.aves : 0;
+  const capacidad = a.cm_ave ? Math.floor(cmTotal / a.cm_ave) : 0;
+  return { a, largo, modulos, porLinea, total, cmTotal, avesPorComedero, cmPorAve, capacidad,
+           kgDia: g.aves * a.g_ave_dia / 1000, ok: cmPorAve >= a.cm_ave };
+}
 
 // Curva oficial Hy-Line Brown (semanas 19-100, % postura y peso huevo g)
 const CURVA_HYLINE_BROWN = {
@@ -776,8 +844,10 @@ function construirSkeletonContenido() {
     <div class="tabs">
       <button class="tab activo" data-tab="t-resumen" onclick="setTab(event,'t-resumen')">Resumen</button>
       <button class="tab" data-tab="t-cronograma" onclick="setTab(event,'t-cronograma')">Cronograma</button>
+      <button class="tab" data-tab="t-plantel" onclick="setTab(event,'t-plantel')">Plantel 3D</button>
       <button class="tab" data-tab="t-produccion" onclick="setTab(event,'t-produccion')">Producción</button>
       <button class="tab" data-tab="t-infraestructura" onclick="setTab(event,'t-infraestructura')">Infraestructura</button>
+      <button class="tab" data-tab="t-alimentacion" onclick="setTab(event,'t-alimentacion')">Alimentación</button>
       <button class="tab" data-tab="t-anual" onclick="setTab(event,'t-anual')">Anual</button>
       <button class="tab" data-tab="t-curvas" onclick="setTab(event,'t-curvas')">Curva genética</button>
       <button class="tab" data-tab="t-tabla" onclick="setTab(event,'t-tabla')">Detalle</button>
@@ -792,12 +862,26 @@ function construirSkeletonContenido() {
       <div class="grafico-wrap"><div style="height:${alturaCronograma}px"><canvas id="cCronograma"></canvas></div></div>
     </div>
 
+    <div id="t-plantel" class="tab-panel" style="display:none">
+      <div class="p3d">
+        <div class="p3d-barra">
+          <button class="btn-p3d" id="p3d-play" type="button">▶ Ver el ciclo</button>
+          <button class="btn-p3d sec" id="p3d-hoy" type="button">Hoy</button>
+          <span class="p3d-fecha" id="p3d-fecha"></span>
+          <input class="p3d-rango" type="range" id="p3d-semana" min="0" step="1" value="0" aria-label="Semana de la proyección">
+        </div>
+        <div class="p3d-lienzo" id="p3d-lienzo"><span class="p3d-ayuda">Arrastra para girar · rueda o pellizco para acercar</span></div>
+        <div class="p3d-galpones" id="p3d-galpones"></div>
+        <p class="p3d-nota">Techo de color pleno = postura · color claro = crianza · gris claro = vacío (aún no ingresa o sus pollitas están en el galpón de crianza) · gris oscuro = limpieza entre lotes. Tamaño de galpón según densidad de referencia del sistema (a validar), ancho 12 m, eje este–oeste, silos en el testero este y 20 m entre galpones.</p>
+      </div>
+    </div>
     <div id="t-produccion" class="tab-panel" style="display:none">
       <p class="bloque-desc">Huevos por día de cada galpón (áreas apiladas) y total combinado (línea).</p>
       <div class="grafico-wrap"><div style="height:320px"><canvas id="cProduccion"></canvas></div></div>
     </div>
 
     <div id="t-infraestructura" class="tab-panel" style="display:none"><div id="infra-panel"></div></div>
+    <div id="t-alimentacion" class="tab-panel" style="display:none"><div id="alim-panel"></div></div>
     <div id="t-anual" class="tab-panel" style="display:none"><div id="anual-panel"></div></div>
     <div id="t-curvas" class="tab-panel" style="display:none"><div id="curvas-panel"></div></div>
 
@@ -1039,6 +1123,98 @@ function renderInfraestructura() {
 }
 
 /* ════════════════════════════════════════════════════════════
+   ALIMENTACIÓN — líneas de comederos automáticos (módulos de tolva con comederos de distinto diámetro)
+   ════════════════════════════════════════════════════════════ */
+function setAlim(campo, valor) {
+  const a = alim(ESC);
+  if (campo === 'diam') {
+    const [i, v] = valor; const d = a.diametros.slice();
+    while (d.length < 3) d.push(0);
+    d[i] = Math.max(0, Math.min(80, +v || 0));
+    a.diametros = d.filter(x => x > 0);
+    if (!a.diametros.length) a.diametros = ALIM_DEF.diametros.slice();
+  } else {
+    const lim = { lineas: [1, 12, 4], modulo_m: [1, 10, 3], cm_ave: [1, 30, 6], g_ave_dia: [20, 250, 110], largo_m: [0, 250, 0] }[campo];
+    a[campo] = Math.max(lim[0], Math.min(lim[1], +valor || lim[2]));
+  }
+  ESC.alimentacion = a;
+  saveEscenario(ESC);
+  renderAlimentacion();
+}
+
+function esquemaAlimentacion(a, largo) {
+  // Módulo: vista en planta de 1 módulo (a.modulo_m) con sus comederos a escala.
+  const W = 640, esc = (W - 40) / (a.modulo_m * 100);       // px por cm
+  const cy = 110, n = a.diametros.length;
+  let platos = '';
+  a.diametros.forEach((d, i) => {
+    const cx = 20 + ((i + 0.5) * a.modulo_m * 100 / n) * esc, r = d / 2 * esc;
+    platos += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fef5e0" stroke="#b85c00" stroke-width="2"/>
+      <circle cx="${cx}" cy="${cy}" r="${r * 0.28}" fill="#b85c00" opacity=".55"/>
+      <text x="${cx}" y="${cy + r + 16}" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#1b4332">⌀ ${d} cm</text>`;
+  });
+  const modulo = `<svg viewBox="0 0 ${W} 230" role="img" aria-label="Módulo de línea de comederos">
+    <line x1="20" y1="${cy}" x2="${W - 20}" y2="${cy}" stroke="#888" stroke-width="5" stroke-linecap="round"/>
+    ${platos}
+    <line x1="20" y1="14" x2="${W - 20}" y2="14" stroke="#1b4332"/><line x1="20" y1="9" x2="20" y2="19" stroke="#1b4332"/><line x1="${W - 20}" y1="9" x2="${W - 20}" y2="19" stroke="#1b4332"/>
+    <text x="${W / 2}" y="30" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#1b4332">módulo de ${a.modulo_m} m · ${n} comederos</text></svg>`;
+  // Galpón: planta con las líneas repartidas a lo ancho y marcas de cada módulo.
+  const GW = 640, GH = 40 + a.lineas * 18, k = (GW - 40) / Math.max(largo, 1), mods = Math.floor(largo / a.modulo_m);
+  let lineas = '';
+  for (let l = 0; l < a.lineas; l++) {
+    const y = 28 + l * 18;
+    lineas += `<line x1="20" y1="${y}" x2="${20 + mods * a.modulo_m * k}" y2="${y}" stroke="#888" stroke-width="2"/>`;
+    for (let m = 0; m <= mods; m++) lineas += `<line x1="${20 + m * a.modulo_m * k}" y1="${y - 4}" x2="${20 + m * a.modulo_m * k}" y2="${y + 4}" stroke="#b85c00"/>`;
+  }
+  const galpon = `<svg viewBox="0 0 ${GW} ${GH + 24}" role="img" aria-label="Planta del galpón con líneas">
+    <rect x="20" y="10" width="${GW - 40}" height="${GH - 12}" fill="#f6f3ea" stroke="#c4c0b6"/>${lineas}
+    <text x="${GW / 2}" y="${GH + 14}" text-anchor="middle" font-size="12" font-family="IBM Plex Mono, monospace" fill="#555">${a.lineas} líneas × ${mods} módulos · largo ${largo} m</text></svg>`;
+  return `<div class="alim-esq"><h3>Módulo de comederos (a escala)</h3>${modulo}</div>
+          <div class="alim-esq"><h3>Planta del galpón</h3>${galpon}</div>`;
+}
+
+function renderAlimentacion() {
+  const el = document.getElementById('alim-panel');
+  if (!el || !ESC) return;
+  const a = alim(ESC);
+  const d = a.diametros.slice(); while (d.length < 3) d.push(0);
+  const res = ESC.galpones.map(g => ({ g, r: calcAlimentacion(ESC, g) }));
+  const r0 = res[0].r;
+  const campo = (lbl, id, val, ancho = 70, extra = '') =>
+    `<label class="config-field"><span>${lbl}</span><input type="number" id="${id}" value="${val}" style="width:${ancho}px" ${extra}></label>`;
+  const filas = res.map(({ g, r }) => `<tr>
+      <td><span style="color:${g.color}">●</span> ${g.nombre}</td><td>${NUM(g.aves)}</td><td>${r.largo} m</td>
+      <td>${r.a.lineas} × ${r.modulos}</td><td>${NUM(r.total)}</td><td>${r.avesPorComedero.toFixed(1)}</td>
+      <td class="${r.ok ? 'ok' : 'alerta'}">${r.cmPorAve.toFixed(1)} cm ${r.ok ? '✓' : '⚠'}</td>
+      <td>${NUM(r.capacidad)}</td><td>${NUM(r.kgDia)} kg</td></tr>`).join('');
+  const faltan = res.filter(x => !x.r.ok);
+  const nota = faltan.length
+    ? `<div class="recomendacion" style="border-left-color:#b05000"><strong>Comedero insuficiente:</strong> ${faltan.map(x => x.g.nombre).join(', ')} queda${faltan.length > 1 ? 'n' : ''} bajo ${a.cm_ave} cm de plato por ave. Agrega una línea, usa diámetros mayores o reduce el módulo.</div>`
+    : `<div class="recomendacion">Todos los galpones cumplen ${a.cm_ave} cm de perímetro de plato por ave con ${a.lineas} líneas.</div>`;
+  el.innerHTML = `
+    <div class="alim-form">
+      ${campo('Líneas por galpón', 'al-lineas', a.lineas, 70, 'min="1" max="12"')}
+      ${campo('Módulo de tolva (m)', 'al-modulo', a.modulo_m, 70, 'min="1" max="10" step="0.5"')}
+      <div class="config-field"><span>Diámetro de cada comedero (cm)</span>
+        <div class="alim-diams">${[0, 1, 2].map(i => `<input type="number" id="al-d${i}" min="0" max="80" value="${d[i] || ''}" placeholder="—" aria-label="Comedero ${i + 1}">`).join('')}</div></div>
+      ${campo('cm de plato por ave', 'al-cmave', a.cm_ave, 70, 'min="1" max="30" step="0.5"')}
+      ${campo('Consumo (g/ave/día)', 'al-gave', a.g_ave_dia, 80, 'min="20" max="250"')}
+      ${campo('Largo útil (m, 0 = auto)', 'al-largo', a.largo_m, 80, 'min="0" max="250"')}
+    </div>
+    <div class="infra-detalle"><p>Cada línea repite un módulo de <strong>${a.modulo_m} m</strong> con <strong>${a.diametros.length} comederos</strong> (${a.diametros.map(x => x + ' cm').join(' · ')}):
+      ${NUM(r0.porLinea)} comederos por línea de ${r0.modulos * a.modulo_m} m. Referencia: ${r0.a.cm_ave} cm de perímetro de plato por ave (valor editable, validar con el fabricante).</p></div>
+    <div style="overflow-x:auto"><table class="alim-tabla">
+      <thead><tr><th>Galpón</th><th>Aves</th><th>Largo</th><th>Líneas × módulos</th><th>Comederos</th><th>Aves/comedero</th><th>Plato/ave</th><th>Capacidad (aves)</th><th>Alimento/día</th></tr></thead>
+      <tbody>${filas}</tbody></table></div>
+    ${nota}
+    <div style="margin-top:16px">${esquemaAlimentacion(a, r0.largo)}</div>`;
+  const enlazar = (id, campo) => { const i = document.getElementById(id); if (i) i.onchange = () => setAlim(campo, i.value); };
+  enlazar('al-lineas', 'lineas'); enlazar('al-modulo', 'modulo_m'); enlazar('al-cmave', 'cm_ave');
+  enlazar('al-gave', 'g_ave_dia'); enlazar('al-largo', 'largo_m');
+  [0, 1, 2].forEach(i => { const inp = document.getElementById('al-d' + i); if (inp) inp.onchange = () => setAlim('diam', [i, inp.value]); });
+}
+
+/* ════════════════════════════════════════════════════════════
    PRODUCCIÓN ANUAL
    ════════════════════════════════════════════════════════════ */
 function calcularPorAnio() {
@@ -1233,11 +1409,230 @@ const RENDER_TAB = {
   't-cronograma': renderCronograma,
   't-produccion': renderProduccion,
   't-infraestructura': renderInfraestructura,
+  't-alimentacion': renderAlimentacion,
   't-anual': renderAnual,
   't-curvas': renderCurvas,
   't-tabla': renderTabla,
   't-config': renderConfigTab,
+  't-plantel': renderPlantel3D,
 };
+
+/* ════════════════════════════════════════════════════════════
+   PLANTEL 3D (Three.js) — mismo escenario y misma proyección; el techo muestra la etapa de cada galpón
+   ════════════════════════════════════════════════════════════ */
+let P3D = null;
+const P3D_ESTADO = { postura: 'Postura', crianza: 'Crianza', crianza_ext: 'Vacío · pollitas en crianza', descartado: 'Limpieza', 'no nacido': 'Vacío' };
+
+function p3dColorEstado(hex, estado) {
+  const c = new THREE.Color(hex);
+  if (estado === 'postura') return c;
+  if (estado === 'crianza') return c.lerp(new THREE.Color('#ffffff'), 0.55);
+  if (estado === 'descartado') return new THREE.Color('#8d8d8d');
+  return new THREE.Color('#d9dde0');
+}
+
+function renderPlantel3D() {
+  const caja = document.getElementById('p3d-lienzo');
+  if (!caja || !D) return;
+  if (typeof THREE === 'undefined' || !THREE.OrbitControls) {
+    caja.insertAdjacentHTML('beforeend', '<p style="padding:20px">No se pudo cargar el visor 3D. Revisa la conexión a internet y recarga la página.</p>');
+    return;
+  }
+  const firma = JSON.stringify([ESC.id, ESC.sistema, ESC.galpones, ESC.galpon_crianza, ESC.alimentacion?.largo_m, D.proyeccion_semanal.length]);
+  if (P3D && P3D.firma === firma && caja.contains(P3D.renderer.domElement)) { p3dLoop(); return; }
+  p3dDestruir();
+
+  const SEM = D.proyeccion_semanal, N = ESC.galpones.length;
+  const avesG = ESC.galpones[0]?.aves || 1000;
+  const ANCHO = GALPON_ANCHO, SEP = 20, LARGO = largoGalpon(ESC, avesG);
+  const anchoTot = N * ANCHO + (N - 1) * SEP, margen = 25;
+  const PX0 = -LARGO / 2 - margen - 20, PX1 = LARGO / 2 + margen + 25, PZ0 = -anchoTot / 2 - margen, PZ1 = anchoTot / 2 + margen;
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+  caja.prepend(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color('#e9efe6');
+  scene.fog = new THREE.Fog('#e9efe6', 300, 700);
+  const camera = new THREE.PerspectiveCamera(35, 1, 1, 2000);
+  const dist = Math.max(PX1 - PX0 + 40, PZ1 - PZ0 + 40) * 1.1;
+  camera.position.set(-dist * 0.55, dist * 0.6, dist * 0.75);
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true; controls.maxPolarAngle = Math.PI * 0.42; controls.minDistance = 25; controls.maxDistance = dist * 2.5;
+  controls.target.set((PX0 + PX1) / 2 - (ESC.galpon_crianza?.activo ? 25 : 5), 0, ESC.galpon_crianza?.activo ? -8 : 0);
+  scene.add(new THREE.HemisphereLight('#ffffff', '#5f7052', 0.55));
+  const sol = new THREE.DirectionalLight('#fff6e5', 0.5); sol.position.set(60, 120, -40); scene.add(sol);   // sol del norte (hemisferio sur)
+
+  const mats = {};
+  const mat = hex => mats[hex] || (mats[hex] = new THREE.MeshLambertMaterial({ color: hex }));
+  const lineaMat = new THREE.LineBasicMaterial({ color: '#2b3a30', transparent: true, opacity: 0.45 });
+  function caja3(dim, pos, color, contorno = true, m = null) {
+    const g = new THREE.BoxGeometry(...dim);
+    const mesh = new THREE.Mesh(g, m || mat(color));
+    mesh.position.set(...pos);
+    if (contorno) mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(g), lineaMat));
+    scene.add(mesh); return mesh;
+  }
+  function techo(L, W, hMuro, hCum, x, z, m) {
+    const s = new THREE.Shape(); const a = 0.8;
+    s.moveTo(-W / 2 - a, -0.25); s.lineTo(W / 2 + a, -0.25); s.lineTo(0, hCum - hMuro); s.lineTo(-W / 2 - a, -0.25);
+    const g = new THREE.ExtrudeGeometry(s, { depth: L + 2 * a, bevelEnabled: false });
+    g.translate(0, 0, -(L + 2 * a) / 2); g.rotateY(Math.PI / 2);
+    const mesh = new THREE.Mesh(g, m); mesh.position.set(x, hMuro, z);
+    mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(g), lineaMat));
+    scene.add(mesh); return mesh;
+  }
+  function etiqueta() {
+    const cv = document.createElement('canvas'); cv.width = 512; cv.height = 128;
+    const tex = new THREE.CanvasTexture(cv);
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false }));
+    sp.scale.set(26, 6.5, 1); sp.renderOrder = 10; scene.add(sp);
+    sp.userData.escribir = (t1, t2, color) => {
+      const c = cv.getContext('2d'); c.clearRect(0, 0, 512, 128);
+      c.fillStyle = 'rgba(255,255,255,.92)'; c.beginPath(); c.roundRect ? c.roundRect(4, 8, 504, 112, 18) : c.rect(4, 8, 504, 112); c.fill();
+      c.fillStyle = color; c.fillRect(22, 34, 28, 28);
+      c.fillStyle = '#1b4332'; c.font = '600 44px Inter, system-ui, sans-serif'; c.fillText(t1, 64, 62);
+      c.fillStyle = '#555'; c.font = '34px Inter, system-ui, sans-serif'; c.fillText(t2, 22, 106);
+      tex.needsUpdate = true;
+    };
+    return sp;
+  }
+
+  // terreno, zona limpia, cerco, portería, rodiluvio, filtro sanitario
+  caja3([PX1 - PX0 + 160, 0.2, PZ1 - PZ0 + 120], [(PX0 + PX1) / 2 - 20, -0.1, (PZ0 + PZ1) / 2], '#a9c79a', false);
+  caja3([PX1 - PX0, 0.06, PZ1 - PZ0], [(PX0 + PX1) / 2, 0.03, (PZ0 + PZ1) / 2], '#c3d9b4', false);
+  const cerco = new THREE.LineBasicMaterial({ color: '#6b6b6b' });
+  [0.8, 1.6].forEach(y => {
+    const pts = [[PX0, PZ0], [PX1, PZ0], [PX1, PZ1], [PX0, PZ1], [PX0, PZ0]].map(([x, z]) => new THREE.Vector3(x, y, z));
+    scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), cerco));
+  });
+  const entZ = PZ1 - 12;                                         // portería en la esquina suroeste (z positivo = sur)
+  caja3([5, 3, 4], [PX0 - 6, 1.5, entZ - 7], '#f2efe6'); techo(5, 4, 3, 3.9, PX0 - 6, entZ - 7, mat('#7b8a80'));
+  caja3([7, 0.15, 4], [PX0 + 2, 0.08, entZ], '#5b9bd5');
+  caja3([40, 0.06, 5], [PX0 - 20, 0.03, entZ], '#cdb994', false);
+  caja3([8, 3, 5], [PX0 + 6, 1.5, PZ1 - 25], '#f2efe6'); techo(8, 5, 3, 4, PX0 + 6, PZ1 - 25, mat('#7b8a80'));
+  // caminos: limpio (verde, interno) y sucio (naranja, alimento-guano-mortalidad, externo)
+  caja3([LARGO + 20, 0.08, 3], [0, 0.05, PZ1 - 8], '#4f9a55', false);
+  caja3([8, 0.08, PZ1 - PZ0 + 30], [PX1 + 6, 0.05, (PZ0 + PZ1) / 2], '#e39a4a', false);
+
+  // galpones E–O con techo según etapa, antecámara oeste y silos en el testero este
+  const galpones = ESC.galpones.map((g, k) => {
+    const z = anchoTot / 2 - ANCHO / 2 - k * (ANCHO + SEP);   // G1 al sur, como en el render de Blender
+    caja3([LARGO, 0.6, ANCHO], [0, 0.3, z], '#f2efe6');
+    caja3([LARGO - 0.4, 1.9, ANCHO + 0.05], [0, 1.55, z], '#f6f3ea');
+    [-1, 1].forEach(sx => caja3([0.3, 2.8, ANCHO], [sx * LARGO / 2, 1.4, z], '#f2efe6'));
+    const mTecho = new THREE.MeshLambertMaterial({ color: p3dColorEstado(g.color, 'postura') });
+    techo(LARGO, ANCHO, 2.8, 4.8, 0, z, mTecho);
+    caja3([3, 2.6, 4], [-LARGO / 2 - 1.6, 1.3, z], '#f2efe6');
+    [-2.2, 2.2].forEach(dz => {
+      const cg = new THREE.CylinderGeometry(1.4, 1.4, 5.5, 24), silo = new THREE.Mesh(cg, mat('#c9ced3'));
+      silo.position.set(LARGO / 2 + 3, 4, z + dz); silo.add(new THREE.LineSegments(new THREE.EdgesGeometry(cg, 30), lineaMat)); scene.add(silo);
+      const co = new THREE.Mesh(new THREE.ConeGeometry(1.4, 1.8, 24), mat('#c9ced3')); co.rotation.x = Math.PI; co.position.set(LARGO / 2 + 3, 0.35 + 0.9, z + dz); scene.add(co);
+      const tapa = new THREE.Mesh(new THREE.ConeGeometry(1.5, 0.9, 24), mat('#b4bac0')); tapa.position.set(LARGO / 2 + 3, 7.2, z + dz); scene.add(tapa);
+    });
+    const et = etiqueta(); et.position.set(0, 10.5, z);
+    return { g, mTecho, et, actual: null };
+  });
+  // galpón de crianza externo (si el escenario lo usa): fuera del cerco, al noroeste, separado del plantel de postura
+  let crianzaExt = null;
+  if (ESC.galpon_crianza?.activo) {
+    const z = PZ0 - 18, x = PX0 - LARGO * 0.3 - 15;
+    caja3([LARGO * 0.6, 0.6, ANCHO * 0.8], [x, 0.3, z], '#f2efe6');
+    caja3([LARGO * 0.6 - 0.4, 1.9, ANCHO * 0.8 + 0.05], [x, 1.55, z], '#f6f3ea');
+    const m = new THREE.MeshLambertMaterial({ color: '#d9dde0' });
+    techo(LARGO * 0.6, ANCHO * 0.8, 2.8, 4.4, x, z, m);
+    const et = etiqueta(); et.position.set(x, 9.5, z);
+    crianzaExt = { m, et };
+  }
+  // bodega de huevos, mortalidad, guanera
+  caja3([10, 3.2, 7], [-LARGO / 2 - 12, 1.6, -12], '#f2efe6'); techo(10, 7, 3.2, 4.2, -LARGO / 2 - 12, -12, mat('#7b8a80'));
+  caja3([4, 1.6, 3], [PX1 - 6, 0.8, PZ0 + 6], '#9aa5ad');
+  caja3([14, 0.8, 9], [PX1 + 20, 0.4, PZ0 + 6], '#a1805a');
+  // flecha del norte (gira con la escena)
+  const flecha = new THREE.Mesh(new THREE.ConeGeometry(3, 8, 3), mat('#1b4332')); flecha.rotation.x = -Math.PI / 2; flecha.position.set(PX1 + 18, 0.5, PZ0 - 10); scene.add(flecha);
+  const n = etiqueta(); n.scale.set(12, 3, 1); n.position.set(PX1 + 18, 6, PZ0 - 10); n.userData.escribir('N', 'norte', '#1b4332');
+
+  const rango = document.getElementById('p3d-semana');
+  rango.max = SEM.length - 1;
+  const hoyIso = new Date().toISOString().slice(0, 10);
+  let iHoy = SEM.findIndex(s => s.fecha_lunes > hoyIso); iHoy = iHoy < 0 ? SEM.length - 1 : Math.max(0, iHoy - 1);
+
+  P3D = { firma, renderer, scene, camera, controls, galpones, crianzaExt, SEM, i: iHoy, raf: 0, play: 0, ro: null };
+  p3dSemana(iHoy);
+  rango.oninput = () => { p3dPausa(); p3dSemana(Number(rango.value)); };
+  document.getElementById('p3d-hoy').onclick = () => { p3dPausa(); p3dSemana(iHoy); };
+  document.getElementById('p3d-play').onclick = () => {
+    if (P3D.play) { p3dPausa(); return; }
+    if (P3D.i >= SEM.length - 1) p3dSemana(0);
+    document.getElementById('p3d-play').textContent = '❚❚ Pausa';
+    P3D.play = setInterval(() => { if (P3D.i >= SEM.length - 1) { p3dPausa(); return; } p3dSemana(P3D.i + 1); }, 220);
+  };
+  P3D.ro = new ResizeObserver(() => p3dTamano()); P3D.ro.observe(caja);
+  p3dTamano(); p3dLoop();
+}
+
+function p3dTamano() {
+  if (!P3D) return;
+  const c = document.getElementById('p3d-lienzo'); if (!c || !c.clientWidth) return;
+  P3D.renderer.setSize(c.clientWidth, c.clientHeight, false);
+  P3D.camera.aspect = c.clientWidth / c.clientHeight; P3D.camera.updateProjectionMatrix();
+}
+
+function p3dSemana(i) {
+  const S = P3D.SEM[i]; P3D.i = i;
+  document.getElementById('p3d-semana').value = i;
+  document.getElementById('p3d-fecha').textContent = FORMATO_FECHA(S.fecha_lunes);
+  let enCrianzaExt = 0;
+  const tarjetas = P3D.galpones.map(({ g, mTecho, et }, k) => {
+    const f = S[g.id] || { estado: 'no nacido', aves: 0, sem_vida: 0, huevos_dia: 0 };
+    if (f.estado === 'crianza_ext') enCrianzaExt += f.aves;
+    const col = p3dColorEstado(g.color, f.estado);
+    P3D.galpones[k].destino = col;
+    if (P3D.galpones[k].actual === null || matchMedia('(prefers-reduced-motion: reduce)').matches) mTecho.color.copy(col);
+    P3D.galpones[k].actual = 1;
+    const txt = P3D_ESTADO[f.estado] || f.estado, hex = '#' + col.getHexString();
+    const det = f.estado === 'postura' ? `${NUM(f.aves)} aves · sem ${f.sem_vida} · ${NUM(f.huevos_dia)} huevos/día`
+      : f.estado === 'crianza' ? `${NUM(f.aves)} pollitas · sem ${f.sem_vida}` : '';
+    et.userData.escribir(g.nombre || g.id, txt + (f.estado === 'postura' || f.estado === 'crianza' ? ` · sem ${f.sem_vida}` : ''), hex);
+    return `<div class="p3d-g"><b><i style="background:${hex}"></i>${g.nombre || g.id}</b><span>${txt}</span>${det ? `<span>${det}</span>` : ''}</div>`;
+  });
+  if (P3D.crianzaExt) {
+    const col = new THREE.Color(enCrianzaExt ? '#c5cae9' : '#d9dde0');
+    P3D.crianzaExt.m.color.copy(col);
+    P3D.crianzaExt.et.userData.escribir('Crianza externa', enCrianzaExt ? `${NUM(enCrianzaExt)} pollitas` : 'Vacío', '#' + col.getHexString());
+    tarjetas.push(`<div class="p3d-g"><b><i style="background:#${col.getHexString()}"></i>Galpón de crianza</b><span>${enCrianzaExt ? NUM(enCrianzaExt) + ' pollitas' : 'Vacío'}</span></div>`);
+  }
+  tarjetas.unshift(`<div class="p3d-g"><b>Total del plantel</b><span>${NUM(S.total.aves_en_postura)} aves en postura</span><span>${NUM(S.total.huevos_dia)} huevos/día</span></div>`);
+  document.getElementById('p3d-galpones').innerHTML = tarjetas.join('');
+}
+
+function p3dPausa() {
+  if (!P3D) return;
+  clearInterval(P3D.play); P3D.play = 0;
+  const b = document.getElementById('p3d-play'); if (b) b.textContent = '▶ Ver el ciclo';
+}
+
+function p3dLoop() {
+  if (!P3D) return;
+  cancelAnimationFrame(P3D.raf);
+  const paso = () => {
+    const panel = document.getElementById('t-plantel');
+    if (!P3D || !panel || panel.style.display === 'none') { p3dPausa(); return; }   // pestaña oculta: se detiene
+    P3D.galpones.forEach(x => { if (x.destino) x.mTecho.color.lerp(x.destino, 0.18); });
+    P3D.controls.update();
+    P3D.renderer.render(P3D.scene, P3D.camera);
+    P3D.raf = requestAnimationFrame(paso);
+  };
+  paso();
+}
+
+function p3dDestruir() {
+  if (!P3D) return;
+  p3dPausa(); cancelAnimationFrame(P3D.raf); P3D.ro?.disconnect();
+  P3D.scene.traverse(o => { o.geometry?.dispose(); if (o.material) { o.material.map?.dispose(); o.material.dispose(); } });
+  P3D.controls.dispose(); P3D.renderer.dispose(); P3D.renderer.domElement.remove();
+  P3D = null;
+}
 
 /* ════════════════════════════════════════════════════════════
    EXPORTAR PDF
@@ -1337,6 +1732,23 @@ function generarPDF() {
 /* ════════════════════════════════════════════════════════════
    EXPORTAR EXCEL
    ════════════════════════════════════════════════════════════ */
+function exportarEscenario3D() {
+  if (!ESC) return;
+  const datos = {
+    formato: 'avivet-escenario-galpones', version: 1,
+    nombre: ESC.nombre, sistema: ESC.sistema,
+    semanas_crianza: CRIANZA, semanas_postura: semanasPostura(ESC), semanas_limpieza: 2,
+    galpon_crianza: ESC.galpon_crianza || { activo: false, semana_salida: 0 }, horizonte_anios: ESC.horizonte_anios,
+    alimentacion: alim(ESC),
+    galpones: ESC.galpones.map(g => ({ id: g.id, nombre: g.nombre, aves: g.aves, fecha_nacimiento: g.fecha_nacimiento, color: g.color }))
+  };
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(datos, null, 2)], { type: 'application/json' }));
+  a.download = 'escenario-3d_' + (ESC.nombre || 'escenario').replace(/[^\w\-]+/g, '_') + '.json';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
 function exportarExcel() {
   if (!D) return;
   const wb = XLSX.utils.book_new();
@@ -1376,6 +1788,12 @@ function exportarExcel() {
     f.total.aves_en_postura, f.total.huevos_dia,
   ]);
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([detHeader, ...detRows]), 'Produccion semanal');
+
+  const alimRows = ESC.galpones.map(g => { const r = calcAlimentacion(ESC, g);
+    return [g.nombre, g.aves, r.largo, r.a.lineas, r.modulos, r.total, +r.avesPorComedero.toFixed(1), +r.cmPorAve.toFixed(1), r.capacidad, Math.round(r.kgDia)]; });
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([
+    ['Módulo (m)', alim(ESC).modulo_m, 'Diámetros (cm)', alim(ESC).diametros.join(' / '), 'cm plato/ave ref.', alim(ESC).cm_ave], [],
+    ['Galpón', 'Aves', 'Largo (m)', 'Líneas', 'Módulos/línea', 'Comederos', 'Aves/comedero', 'cm plato/ave', 'Capacidad (aves)', 'Alimento kg/día'], ...alimRows]), 'Alimentacion');
 
   const porAnio = calcularPorAnio();
   const anios = Object.keys(porAnio).sort();

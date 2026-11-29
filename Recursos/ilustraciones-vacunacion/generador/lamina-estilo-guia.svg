@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560"><rect width="900" height="560" fill="#fff"/><g transform="translate(24 18) scale(1.4166666666666667)" fill="none" stroke="#2e7d32" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c-1.5-2-1-4.5.5-5 .5 1.5 1.3 2.3 2.5 2.6"/><path d="M4.3 9.5c-.8 5 2.2 9 7.2 9s7.7-3.2 7.7-6.5c0-1.6-.5-2.8-.5-4.2 0-1.8 1-3 2.3-3.3l-1.3-1.2c-.4-1-1.3-1.6-2.4-1.6-1.6 0-2.8 1.3-2.8 3.1v1.6c-2.8-.8-6-.4-8.4 1.1"/><path d="M8 12.5c1.8 1.6 4.4 1.8 6.4.4"/><path d="M10 18.5l-.5 3M14 18.2l.5 3.3"/><path d="M14.8 2.3c.3-.8 1.2-1 1.6-.2.5-.6 1.4-.4 1.4.4"/><path d="M20.2 6.4l1.8.5-1.6.9"/></g><text x="68" y="42" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#263238" text-anchor="start">Vacunación por spray · íconos clave</text><circle cx="50" cy="96" r="30" fill="#eef2f3"/><g transform="translate(30 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14" />
+  <path d="M5 10h14" />
+  <path d="M9 13v3" />
+  <path d="M9 6v1" />
+</g><text x="50" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Vacuna</text><text x="50" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">2–8 °C</text><circle cx="136" cy="96" r="30" fill="#eef2f3"/><g transform="translate(116 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M4 13.5a4 4 0 1 0 4 0v-8.5a2 2 0 1 0 -4 0v8.5" />
+  <path d="M4 9h4" />
+  <path d="M14.75 4l1 2h2.25" />
+  <path d="M17 4l-3 5l2 3" />
+  <path d="M20.25 10l-1.25 2l1.25 2" />
+  <path d="M22 12h-6l-2 3" />
+  <path d="M18 18h-2.25l-1 2" />
+  <path d="M17 20l-3 -5h-1" />
+  <path d="M12 9l2.088 .008" />
+</g><text x="136" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Agua destilada</text><text x="136" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">bajo 20 °C</text><circle cx="222" cy="96" r="30" fill="#eef2f3"/><g transform="translate(202 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M5 16l1.465 1.638a2 2 0 1 1 -3.015 .099l1.55 -1.737" />
+  <path d="M13.737 9.737c2.299 -2.3 3.23 -5.095 2.081 -6.245c-1.15 -1.15 -3.945 -.217 -6.244 2.082c-2.3 2.299 -3.231 5.095 -2.082 6.244c1.15 1.15 3.946 .218 6.245 -2.081" />
+  <path d="M7.492 11.818c.362 .362 .768 .676 1.208 .934l6.895 4.047c1.078 .557 2.255 -.075 3.692 -1.512c1.437 -1.437 2.07 -2.614 1.512 -3.692c-.372 -.718 -1.72 -3.017 -4.047 -6.895a6.015 6.015 0 0 0 -.934 -1.208" />
+</g><text x="222" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Estabilizador</text><text x="222" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">con colorante</text><circle cx="308" cy="96" r="30" fill="#e8f5e9"/><g transform="translate(288 76) scale(1.6666666666666667)" fill="none" stroke="#2e7d32" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M5 13a7 7 0 1 0 14 0a7 7 0 0 0 -14 0" />
+  <path d="M14.5 10.5l-2.5 2.5" />
+  <path d="M17 8l1 -1" />
+  <path d="M14 3h-4" />
+</g><text x="308" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Usar antes</text><text x="308" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">de 1 hora</text><circle cx="394" cy="96" r="30" fill="#eef2f3"/><g transform="translate(374 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M8 4h-2l-3 10" />
+  <path d="M16 4h2l3 10" />
+  <path d="M10 16l4 0" />
+  <path d="M21 16.5a3.5 3.5 0 0 1 -7 0v-2.5h7v2.5" />
+  <path d="M10 16.5a3.5 3.5 0 0 1 -7 0v-2.5h7v2.5" />
+</g><text x="394" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Antiparras,</text><text x="394" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">mascarilla, guantes</text><circle cx="480" cy="96" r="30" fill="#eef2f3"/><g transform="translate(460 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+  <path d="M11.089 7.083a5 5 0 0 1 5.826 5.84m-1.378 2.611a5.012 5.012 0 0 1 -.537 .466a3.5 3.5 0 0 0 -1 3a2 2 0 1 1 -4 0a3.5 3.5 0 0 0 -1 -3a5 5 0 0 1 -.528 -7.544" />
+  <path d="M9.7 17h4.6" />
+  <path d="M3 3l18 18" />
+</g><text x="480" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Luz</text><text x="480" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">baja</text><circle cx="566" cy="96" r="30" fill="#e8f5e9"/><g transform="translate(546 76) scale(1.6666666666666667)" fill="none" stroke="#2e7d32" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M5 8h3m4 0h1.5a2.5 2.5 0 1 0 -2.34 -3.24" />
+  <path d="M3 12h9" />
+  <path d="M16 12h2.5a2.5 2.5 0 0 1 1.801 4.282" />
+  <path d="M4 16h5.5a2.5 2.5 0 1 1 -2.34 3.24" />
+  <path d="M3 3l18 18" />
+</g><text x="566" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Sin ventilación</text><text x="566" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">+ 10 min</text><circle cx="652" cy="96" r="30" fill="#eef2f3"/><g transform="translate(632 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M4 12v4h16v-4l-16 0" />
+  <path d="M6 16v4h4v-4m0 -4v-6l-2 -2l-2 2v6" />
+  <path d="M14 16v4h4v-4m0 -4v-6l-2 -2l-2 2v6" />
+</g><text x="652" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Aves</text><text x="652" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">en corral</text><circle cx="738" cy="96" r="30" fill="#eef2f3"/><g transform="translate(718 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" />
+  <path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" />
+  <path d="M9 14l2 2l4 -4" />
+</g><text x="738" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">Registrar</text><circle cx="824" cy="96" r="30" fill="#eef2f3"/><g transform="translate(804 76) scale(1.6666666666666667)" fill="none" stroke="#546e7a" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M20 8.04l-12.122 12.124a2.857 2.857 0 1 1 -4.041 -4.04l12.122 -12.124" />
+  <path d="M7 13h8" />
+  <path d="M19 15l1.5 1.6a2 2 0 1 1 -3 0l1.5 -1.6" />
+  <path d="M15 3l6 6" />
+</g><text x="824" y="146" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">PCR 5–7 d</text><text x="824" y="159" font-family="Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#37474f" text-anchor="middle">ELISA 3 sem</text><path d="M24 196 H876" stroke="#e0e6e8"/><text x="24" y="226" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#263238" text-anchor="start">Ilustración de paso clave · preparación de la vacuna</text><g transform="translate(180 262)"><ellipse cx="250" cy="228" rx="230" ry="10" fill="#eef2f3"/><path d="M70 118 h36 v10 q10 8 10 22 v62 q0 10 -10 10 h-36 q-10 0 -10 -10 v-62 q0 -14 10 -22 z" fill="#fff" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="66" y="104" width="44" height="16" rx="3" fill="#eef2f3" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 104 v-8 h32 v8" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="64" y="162" width="48" height="26" fill="#eef2f3" stroke="none"/><path d="M64 162 h48 M64 188 h48" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 210 q18 -10 36 0 v4 q0 6 -6 6 h-24 q-6 0 -6 -6 z" fill="#f7efe0" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(88 100) rotate(-35)"><path d="M0 0 v-18" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-9" y="-104" width="18" height="86" rx="3" fill="#fff" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-8" y="-60" width="16" height="41" fill="#1e88e5" opacity=".35" stroke="none"/><path d="M-9 -96 h6" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -84 h6" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -72 h6" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -60 h6" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -48 h6" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9 -36 h6" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-15 -104 h30 M0 -104 v-26 M-10 -130 h20" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M160 150 C200 120 240 120 272 138" fill="none" stroke="#2e7d32" stroke-width="2.0" stroke-dasharray="5 5" stroke-linecap="round"/><path d="M262 128 l12 11 -15 4" fill="none" stroke="#2e7d32" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 96 h110 q16 0 16 16 v96 q0 16 -16 16 h-122 q-16 0 -16 -16 v-84 z" fill="#fff" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M288 150 h138 v58 q0 16 -16 16 h-122 q-16 0 -16 -16 z" fill="#1e88e5" opacity=".22" stroke="none"/><path d="M288 150 q17 -6 34 0 t34 0 t34 0 t36 0" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M340 96 v-14 q0 -8 8 -8 h34 q8 0 8 8 v14" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M352 96 v-8 h26 v8" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="296" y="72" width="22" height="16" rx="3" fill="#eef2f3" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M307 88 v8" fill="none" stroke="#546e7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M304 114 v26 M312 114 v26" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g transform="translate(432 70) scale(1.0833333333333333)" fill="none" stroke="#1e88e5" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M10 4l2 1l2 -1" />
+  <path d="M12 2v6.5l3 1.72" />
+  <path d="M17.928 6.268l.134 2.232l1.866 1.232" />
+  <path d="M20.66 7l-5.629 3.25l.01 3.458" />
+  <path d="M19.928 14.268l-1.866 1.232l-.134 2.232" />
+  <path d="M20.66 17l-5.629 -3.25l-2.99 1.738" />
+  <path d="M14 20l-2 -1l-2 1" />
+  <path d="M12 22v-6.5l-3 -1.72" />
+  <path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232" />
+  <path d="M3.34 17l5.629 -3.25l-.01 -3.458" />
+  <path d="M4.072 9.732l1.866 -1.232l.134 -2.232" />
+  <path d="M3.34 7l5.629 3.25l2.99 -1.738" />
+</g><text x="90" y="256" font-family="Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#37474f" text-anchor="middle">Reconstituir con jeringa</text><text x="357" y="256" font-family="Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#37474f" text-anchor="middle">Agua destilada fría + estabilizador,</text><text x="357" y="270" font-family="Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#37474f" text-anchor="middle">luego la vacuna</text></g></svg>
