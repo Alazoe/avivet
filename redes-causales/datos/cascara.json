@@ -1,0 +1,1402 @@
+{
+ "id": "cascara",
+ "titulo": "Cáscara deforme y rugosa",
+ "especie": "Ponedora comercial",
+ "resumen": "Cuatro vías: **epitelio de la glándula de la cáscara dañado** (IB, Newcastle, *M. synoviae*), **huevo retenido en el útero** (estrés, hacinamiento, nido), **dos huevos a la vez o grieta recalcificada** (luz, inicio de postura, estrés de la tarde) y **calcificación desordenada** (edad, herencia, agua, alimento). El exceso de calcio solo da calcio extra en la superficie, según manuales.",
+ "wiki": [
+  "red-causal-cascara-deforme-rugosa",
+  "defectos-huevo-cascara-senales",
+  "estructura-cascara"
+ ],
+ "actualizado": "2026-11-29",
+ "red": {
+  "intro": {
+   "titulo": "Cuatro vías hacia la cáscara deforme o rugosa",
+   "texto": "**Epitelio dañado** (IB, Newcastle, *M. synoviae*), **huevo retenido en el útero** (estrés, hacinamiento, nido), **dos huevos a la vez o grieta recalcificada** (luz, inicio de postura, estrés de la tarde) y **calcificación desordenada** (edad, herencia, agua, alimento). La IB explica los brotes; con pocos casos, lo más probable es el ruido de fondo. Toque un nodo para ver el detalle y las fuentes."
+  },
+  "nodos": [
+   {
+    "id": "o_ib",
+    "tipo": "o",
+    "texto": [
+     "Bronquitis infecciosa"
+    ],
+    "detalle": "Daña el epitelio del istmo y de la glándula de la cáscara: cáscaras rugosas, con anillos o asimétricas, con **clara acuosa, cámara de aire suelta y chalaza rota**. Caída de postura de 5–15 % (si la infección es en la recría, 10–90 % y daño permanente). En un ensayo ave por ave, los grupos desafiados pusieron más huevos «lija» que el control; el grupo con cebado e inactivada quedó igual al control.",
+    "fuentes": [
+     "bestman-2020",
+     "dewit-2020",
+     "chousalkar-2007",
+     "manitoba-2006-ib"
+    ],
+    "grupo": "sanidad",
+    "evidencia": "A",
+    "factor": "sanidad",
+    "cifras": [
+     "Huevos «lija» en 28 días: 41–92 desafiados frente a 32 del control",
+     "Caída de postura 5–15 % (10–90 % si es en la recría)"
+    ]
+   },
+   {
+    "id": "o_nd",
+    "tipo": "o",
+    "texto": [
+     "Newcastle"
+    ],
+    "detalle": "Afecta la bolsa de la glándula de la cáscara: huevos deformes y despigmentados **desde un mes después de la infección**, que pueden durar toda la vida del ave.",
+    "fuentes": [
+     "swayne-2020-cap3",
+     "solomon-2002"
+    ],
+    "grupo": "sanidad",
+    "evidencia": "B",
+    "factor": "sanidad"
+   },
+   {
+    "id": "o_ms",
+    "tipo": "o",
+    "texto": [
+     "Mycoplasma synoviae",
+     "(solo el ápice)"
+    ],
+    "detalle": "Puntas vítreas (EAA): punta áspera, delgada y translúcida con límite neto. Bestman: sin caída de postura; en el ensayo de Kursa, 24,5 % de huevos con EAA y postura −11 %, con huevos anómalos desde el día 17. En Francia, EAA en el 7,3 % de los lotes. Depende de la cepa.",
+    "fuentes": [
+     "bestman-2020",
+     "kursa-2019-eaa",
+     "cisneros-tamayo-2020",
+     "kursa-2019-genotipos"
+    ],
+    "grupo": "sanidad",
+    "evidencia": "A",
+    "factor": "sanidad",
+    "cifras": [
+     "24,5 % de huevos con EAA, postura −11 % (ensayo)",
+     "EAA en 7,3 % de los lotes (Francia)"
+    ]
+   },
+   {
+    "id": "o_mpv",
+    "tipo": "o",
+    "texto": [
+     "Metapneumovirus, ORT"
+    ],
+    "detalle": "Se citan «huevos defectuosos» sin describir el tipo de defecto; en ORT el dato es de reproductoras de pavo. Vínculo débil.",
+    "fuentes": [
+     "enfermedades-reproductivas"
+    ],
+    "grupo": "sanidad",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_eds",
+    "tipo": "o",
+    "texto": [
+     "EDS (en discusión)"
+    ],
+    "detalle": "Smyth (Barrow 2021) dice que el EDS **no** produce huevos deformes: da cáscara blanda, pálida o sin cáscara, y es el diferencial clave con IB. Roberts (2004, 2019) le atribuye cáscara rugosa y arrugada. Sin resolver: la rugosidad sola no descarta EDS.",
+    "fuentes": [
+     "adenovirus-aviar",
+     "barrow-2021",
+     "roberts-2004",
+     "roberts-2019-manual"
+    ],
+    "grupo": "sanidad",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_estres",
+    "tipo": "o",
+    "texto": [
+     "Estrés agudo: susto, captura,",
+     "vacunación, manejo"
+    ],
+    "detalle": "La adrenalina altera el depósito de calcio: aspecto «salpicado» al día 2 y defectos hasta **10 días** después. El momento decide el defecto: temprano en la formación, el útero aprieta → deforme o *body-check*; tarde, o con oviposición retrasada → capa de calcio, banda blanca, y el siguiente huevo con lados planos.",
+    "fuentes": [
+     "solomon-2010",
+     "estructura-cascara",
+     "roberts-2019-manual",
+     "roberts-2004"
+    ],
+    "grupo": "estres",
+    "evidencia": "B",
+    "cifras": [
+     "Defectos hasta 10 días después del estresor"
+    ]
+   },
+   {
+    "id": "o_tarde",
+    "tipo": "o",
+    "texto": [
+     "Estresor al final del día o",
+     "primera mitad de la noche"
+    ],
+    "detalle": "Un estresor mientras el huevo empieza a calcificarse lo agrieta dentro de la glándula; la grieta se cubre con material nuevo y queda un reborde (*body-check*). Buscar depredadores, personal o cortes de luz a esa hora.",
+    "fuentes": [
+     "bestman-2020",
+     "gingerich-2021-cap16"
+    ],
+    "grupo": "estres",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_haz",
+    "tipo": "o",
+    "texto": [
+     "Hacinamiento, amontonamiento,",
+     "exclusión del nido"
+    ],
+    "detalle": "Menos calcificación extraña en aves alojadas solas (Mills 1987). Densidad alta → *body-check*. Excluir del nido o trasladar a gallinas acostumbradas a él retrasa la oviposición. El choque por amontonamiento (lados planos o rugosos) es una **hipótesis sin datos**.",
+    "fuentes": [
+     "estructura-cascara",
+     "roberts-2004",
+     "roberts-2019-manual",
+     "gray-2020"
+    ],
+    "grupo": "estres",
+    "evidencia": "B",
+    "factor": "ambiente"
+   },
+   {
+    "id": "o_luz",
+    "tipo": "o",
+    "texto": [
+     "Programa de luz alterado,",
+     "cortes"
+    ],
+    "detalle": "La luz irregular puede provocar una ovulación demasiado pronto: dos huevos en el útero y uno aplanado en un costado («slab-sided»).",
+    "fuentes": [
+     "gingerich-2021-cap16"
+    ],
+    "grupo": "edad",
+    "evidencia": "B",
+    "factor": "luz"
+   },
+   {
+    "id": "o_inicio",
+    "tipo": "o",
+    "texto": [
+     "Inicio de postura"
+    ],
+    "detalle": "En las primeras semanas son más frecuentes la ovulación doble y la retención (tonalidad morácea o empolvada en gallinas muy jóvenes). Suele resolverse solo.",
+    "fuentes": [
+     "gingerich-2021-cap16",
+     "estructura-cascara"
+    ],
+    "grupo": "edad",
+    "evidencia": "B",
+    "problema": "inicio-postura"
+   },
+   {
+    "id": "o_edad",
+    "tipo": "o",
+    "texto": [
+     "Edad avanzada: huevo grande"
+    ],
+    "detalle": "Al final del ciclo el huevo es más grande y la calcificación peor; los granos por material extraño son más severos con la edad. Revisar partícula y horario del calcio.",
+    "fuentes": [
+     "dunkley-uga-c1255",
+     "roberts-2019-manual"
+    ],
+    "grupo": "edad",
+    "evidencia": "B",
+    "factor": "calcio"
+   },
+   {
+    "id": "o_gen",
+    "tipo": "o",
+    "texto": [
+     "Herencia, tipo de ave"
+    ],
+    "detalle": "Forma distinta y lados planos hereditarios; granos en la punta roma con **cáscara más gruesa y clara normal**. Si es siempre la misma gallina, es un ave, no un problema del lote.",
+    "fuentes": [
+     "bestman-2020"
+    ],
+    "grupo": "edad",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_medio",
+    "tipo": "o",
+    "texto": [
+     "Agua salina, nicarbazina,",
+     "micotoxinas"
+    ],
+    "detalle": "Agua salina: deterioro de la cáscara distinto según la línea. Nicarbazina (contaminación con alimento de broiler): cáscara sin pigmento y de baja calidad. *Plumping* incompleto (calor, agua salina, mala nutrición, micotoxinas, gallinas viejas) → superficie muy rugosa y corrugada.",
+    "fuentes": [
+     "calidad-agua-ponedoras",
+     "estructura-cascara",
+     "defectos-huevo-cascara-senales",
+     "roberts-2019-manual",
+     "dunkley-uga-c1255"
+    ],
+    "grupo": "medio",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_exca",
+    "tipo": "o",
+    "texto": [
+     "Exceso de Ca o vit. D",
+     "(solo manuales)"
+    ],
+    "detalle": "Los manuales lo ligan a **calcio extra en la superficie** (depósitos, moteado, huevos lila), **no** a cáscara lija, arrugada ni deformada. Sin ensayo ni niveles. Subir el Ca por sobre lo adecuado no da beneficio.",
+    "fuentes": [
+     "roberts-2019-manual",
+     "dunkley-uga-c1255",
+     "roberts-2004",
+     "metabolismo-calcio-fosforo"
+    ],
+    "grupo": "medio",
+    "evidencia": "C",
+    "factor": "calcio"
+   },
+   {
+    "id": "o_int",
+    "tipo": "o",
+    "texto": [
+     "Microbiota intestinal alterada"
+    ],
+    "detalle": "*B. subtilis* + *C. butyricum* bajaron la incidencia de huevos con granos o «lija» (Khogali 2022, citado en una revisión). Sugiere un componente intestinal o del Ca.",
+    "fuentes": [
+     "fu-2025",
+     "metabolismo-calcio-fosforo"
+    ],
+    "grupo": "medio",
+    "evidencia": "B"
+   },
+   {
+    "id": "m_epi",
+    "tipo": "m",
+    "texto": [
+     "Epitelio del istmo o glándula",
+     "de la cáscara dañado"
+    ],
+    "detalle": "Vía de las enfermedades: el tejido que forma membranas y cáscara queda lesionado. Puede ser transitorio o durar toda la vida del ave (Newcastle, IB en la recría).",
+    "fuentes": [
+     "bestman-2020",
+     "chousalkar-2007",
+     "solomon-2002"
+    ]
+   },
+   {
+    "id": "m_ret",
+    "tipo": "m",
+    "texto": [
+     "Huevo retenido en el útero",
+     "(oviposición retrasada)"
+    ],
+    "detalle": "El huevo se queda más tiempo y recibe calcio de más sobre la cáscara ya pigmentada: granos, polvo o capa de calcio, banda blanca, tono lila. Los huevos ásperos o con granos pueden haber estado retenidos mucho tiempo.",
+    "fuentes": [
+     "estructura-cascara",
+     "espinosa-2024-huevos-defectuosos",
+     "roberts-2019-manual",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "m_dob",
+    "tipo": "m",
+    "texto": [
+     "Dos huevos en el útero",
+     "(ovulación demasiado pronto)"
+    ],
+    "detalle": "El segundo huevo se apoya en el primero y queda con un lado plano.",
+    "fuentes": [
+     "gingerich-2021-cap16",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "m_chk",
+    "tipo": "m",
+    "texto": [
+     "Cáscara agrietada dentro",
+     "y recalcificada (body-check)"
+    ],
+    "detalle": "La grieta se cubre con material nuevo y queda un reborde sobre la cáscara.",
+    "fuentes": [
+     "bestman-2020",
+     "gingerich-2021-cap16",
+     "roberts-2019-manual"
+    ]
+   },
+   {
+    "id": "m_cal",
+    "tipo": "m",
+    "texto": [
+     "Calcificación desordenada o",
+     "Ca disponible alterado"
+    ],
+    "detalle": "Por el ave, la edad o el medio: material extraño durante la calcificación (~1 % de la producción), *plumping* incompleto, desbalance de Mg (arrugas, sin explicar).",
+    "fuentes": [
+     "roberts-2019-manual",
+     "dunkley-uga-c1255"
+    ]
+   },
+   {
+    "id": "e_def",
+    "tipo": "e",
+    "texto": [
+     "DEFORME: lados planos,",
+     "surcos, anillos"
+    ],
+    "detalle": "Forma anormal. Vías: epitelio dañado, dos huevos en el útero, *body-check*, herencia.",
+    "fuentes": [
+     "bestman-2020",
+     "gingerich-2021-cap16"
+    ],
+    "central": true
+   },
+   {
+    "id": "e_rug",
+    "tipo": "e",
+    "texto": [
+     "RUGOSA: lija, granos,",
+     "corrugada, punta vítrea"
+    ],
+    "detalle": "Superficie áspera. Vías: epitelio dañado (IB; ápice en MS), retención, calcificación desordenada, herencia.",
+    "fuentes": [
+     "bestman-2020",
+     "dewit-2020",
+     "roberts-2019-manual"
+    ],
+    "central": true
+   },
+   {
+    "id": "e_sup",
+    "tipo": "e",
+    "texto": [
+     "CALCIO EXTRA: polvo, banda",
+     "blanca, moteado, lila"
+    ],
+    "detalle": "Calcio depositado sobre la cáscara terminada: retención por estrés o exclusión del nido; según manuales, también exceso de Ca o vit. D.",
+    "fuentes": [
+     "roberts-2019-manual",
+     "dunkley-uga-c1255",
+     "estructura-cascara"
+    ]
+   },
+   {
+    "id": "x_segunda",
+    "tipo": "x",
+    "texto": [
+     "Huevo de 2.ª o desclasificado"
+    ],
+    "detalle": "Lo esperado es 2–5 % de huevo de 2.ª. En el control sin desafiar de De Wit hubo ~3 % de «lija» (cálculo propio, 30 aves). En piso los anormales se ponen fuera del nido y se subestiman.",
+    "fuentes": [
+     "registros-kpi",
+     "dewit-2020",
+     "defectos-huevo-cascara-senales"
+    ],
+    "cifras": [
+     "2.ª esperado: 2–5 %",
+     "Fondo de «lija» en un control: ~3 % (cálculo propio)"
+    ]
+   },
+   {
+    "id": "x_postura",
+    "tipo": "x",
+    "texto": [
+     "Caída de postura (IB, MS)"
+    ],
+    "detalle": "La IB baja la postura 5–15 % y casi siempre trae clara acuosa o cáscara pálida; en el ensayo de MS bajó 11 % después de aparecer los huevos anómalos. La rugosidad sola, sin caída ni clara acuosa, apunta menos a IB.",
+    "fuentes": [
+     "bestman-2020",
+     "kursa-2019-eaa"
+    ],
+    "problema": "postura"
+   }
+  ],
+  "flechas": [
+   {
+    "de": "o_ib",
+    "a": "m_epi"
+   },
+   {
+    "de": "o_nd",
+    "a": "m_epi"
+   },
+   {
+    "de": "o_ms",
+    "a": "m_epi"
+   },
+   {
+    "de": "o_mpv",
+    "a": "m_epi",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_eds",
+    "a": "m_epi",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_estres",
+    "a": "m_ret"
+   },
+   {
+    "de": "o_haz",
+    "a": "m_ret"
+   },
+   {
+    "de": "o_estres",
+    "a": "m_dob"
+   },
+   {
+    "de": "o_estres",
+    "a": "m_chk"
+   },
+   {
+    "de": "o_tarde",
+    "a": "m_chk"
+   },
+   {
+    "de": "o_haz",
+    "a": "m_chk",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_luz",
+    "a": "m_dob"
+   },
+   {
+    "de": "o_inicio",
+    "a": "m_dob"
+   },
+   {
+    "de": "o_inicio",
+    "a": "m_ret"
+   },
+   {
+    "de": "o_edad",
+    "a": "m_cal"
+   },
+   {
+    "de": "o_gen",
+    "a": "e_def"
+   },
+   {
+    "de": "o_gen",
+    "a": "e_rug"
+   },
+   {
+    "de": "o_medio",
+    "a": "m_cal"
+   },
+   {
+    "de": "o_int",
+    "a": "m_cal",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_exca",
+    "a": "e_sup",
+    "tipo": "discutida"
+   },
+   {
+    "de": "m_epi",
+    "a": "e_def"
+   },
+   {
+    "de": "m_epi",
+    "a": "e_rug"
+   },
+   {
+    "de": "m_epi",
+    "a": "x_postura"
+   },
+   {
+    "de": "m_ret",
+    "a": "e_rug"
+   },
+   {
+    "de": "m_ret",
+    "a": "e_sup"
+   },
+   {
+    "de": "m_dob",
+    "a": "e_def"
+   },
+   {
+    "de": "m_chk",
+    "a": "e_def"
+   },
+   {
+    "de": "m_cal",
+    "a": "e_rug"
+   },
+   {
+    "de": "e_def",
+    "a": "x_segunda"
+   },
+   {
+    "de": "e_rug",
+    "a": "x_segunda"
+   },
+   {
+    "de": "e_sup",
+    "a": "x_segunda"
+   }
+  ],
+  "grupos": {
+   "sanidad": "Enfermedades",
+   "estres": "Estrés y espacio",
+   "edad": "Edad, luz y ave",
+   "medio": "Agua y alimento"
+  },
+  "noFunciona": [
+   [
+    "Subir el calcio para corregir la cáscara lija o arrugada",
+    "Ninguna fuente liga el Ca a esos defectos; subirlo por sobre lo adecuado no da beneficio (Roberts 2004) y el exceso, según manuales, da calcio extra en la superficie."
+   ],
+   [
+    "Concluir IB con pocos huevos rugosos",
+    "Hay una tasa de fondo (~3 % de «lija» en un control sin desafiar). La IB casi siempre trae clara acuosa, cáscara pálida o caída de postura."
+   ],
+   [
+    "Contar solo los huevos del nido en piso",
+    "Los huevos anormales se ponen fuera del nido y el problema se subestima."
+   ],
+   [
+    "Descartar EDS porque hay rugosidad",
+    "Las fuentes se contradicen: unas dicen que el EDS no deforma, otras le atribuyen cáscara rugosa."
+   ]
+  ],
+  "ventanas": {
+   "titulo": "Edades con más riesgo por vía",
+   "desde": 16,
+   "hasta": 80,
+   "tramos": [
+    {
+     "desde": 18,
+     "hasta": 26,
+     "fuerte": true
+    },
+    {
+     "desde": 60,
+     "hasta": 80,
+     "fuerte": false
+    }
+   ],
+   "marcas": [
+    16,
+    26,
+    40,
+    60,
+    80
+   ],
+   "nota": "Inicio de postura: ovulación doble y retención (suele pasar sola). Final de ciclo: huevo grande y calcificación peor. Las enfermedades y el estrés, a cualquier edad."
+  },
+  "medidas": [
+   {
+    "id": "p1",
+    "titulo": "Vacunación de IB por laboratorio",
+    "actua": [
+     "o_ib",
+     "m_epi"
+    ],
+    "puntos": [
+     "Programa con las variantes que circulan, según el laboratorio",
+     "Vivas + inactivada antes de la postura: en el ensayo, el grupo cebado quedó igual al control"
+    ],
+    "fuentes": [
+     "dewit-2020",
+     "bestman-2020"
+    ]
+   },
+   {
+    "id": "p2",
+    "titulo": "Control de Mycoplasma synoviae",
+    "actua": [
+     "o_ms"
+    ],
+    "puntos": [
+     "Pollitas de origen libre",
+     "Hisopo traqueal y serología ante puntas vítreas",
+     "Vacunación después de un brote"
+    ],
+    "fuentes": [
+     "cisneros-tamayo-2020",
+     "kursa-2019-eaa"
+    ]
+   },
+   {
+    "id": "p3",
+    "titulo": "Nidos suficientes, sin excluir del nido",
+    "actua": [
+     "o_haz",
+     "m_ret"
+    ],
+    "puntos": [
+     "No cerrar ni mover nidos a gallinas acostumbradas a ellos",
+     "Planificar traslados"
+    ],
+    "fuentes": [
+     "roberts-2019-manual"
+    ]
+   },
+   {
+    "id": "p4",
+    "titulo": "Evitar sustos y manejos bruscos",
+    "actua": [
+     "o_estres",
+     "m_ret",
+     "m_dob"
+    ],
+    "puntos": [
+     "Mover o vacunar en horarios planificados",
+     "Esperar ~10 días antes de juzgar el efecto"
+    ],
+    "fuentes": [
+     "solomon-2010",
+     "roberts-2019-manual"
+    ]
+   },
+   {
+    "id": "p5",
+    "titulo": "Buscar el estresor de la tarde",
+    "actua": [
+     "o_tarde",
+     "m_chk"
+    ],
+    "puntos": [
+     "Depredadores (perros, zorros, rapaces), personal a última hora, cortes de luz"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "gingerich-2021-cap16"
+    ]
+   },
+   {
+    "id": "p6",
+    "titulo": "Programa de luz estable",
+    "actua": [
+     "o_luz",
+     "m_dob"
+    ],
+    "puntos": [
+     "Sin interrupciones ni cambios bruscos"
+    ],
+    "fuentes": [
+     "gingerich-2021-cap16"
+    ]
+   },
+   {
+    "id": "p7",
+    "titulo": "Densidad y espacio adecuados",
+    "actua": [
+     "o_haz"
+    ],
+    "puntos": [
+     "Manejar el amontonamiento"
+    ],
+    "fuentes": [
+     "estructura-cascara",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "p8",
+    "titulo": "Calcio en su punto, agua y alimento revisados",
+    "actua": [
+     "o_exca",
+     "o_medio",
+     "m_cal"
+    ],
+    "puntos": [
+     "Ni déficit ni exceso de Ca; subirlo por sobre lo adecuado no da beneficio",
+     "Partícula y horario del calcio al final del ciclo",
+     "Análisis de agua (Na, Cl) y alimento sin nicarbazina"
+    ],
+    "fuentes": [
+     "roberts-2004",
+     "calidad-agua-ponedoras",
+     "estructura-cascara"
+    ]
+   },
+   {
+    "id": "p9",
+    "titulo": "Registrar el huevo de 2.ª por tipo de defecto",
+    "actua": [
+     "x_segunda"
+    ],
+    "puntos": [
+     "Por semana y por tipo (deforme, rugosa, punta vítrea, calcio extra)",
+     "En piso, contar también los huevos fuera del nido"
+    ],
+    "fuentes": [
+     "registros-kpi",
+     "defectos-huevo-cascara-senales"
+    ]
+   }
+  ],
+  "notaMedidas": "Cada medida corta un tramo de la red. Las de sanidad cortan los brotes; las de estrés y espacio, los casos sueltos."
+ },
+ "brote": {
+  "confirmar": [
+   "Clasificar el defecto: **deforme** (forma, lados planos, anillos), **rugoso** (lija, granos, corrugado), **punta vítrea** (solo el ápice) o **calcio extra** (polvo, banda blanca, moteado, lila).",
+   "Contar cuántos son sobre la producción y compararlo con el fondo: 2–5 % de 2.ª esperado y ~3 % de «lija» en un control sano. Con pocos casos, lo más probable es el ruido de fondo."
+  ],
+  "tipos": [
+   {
+    "id": "deforme",
+    "titulo": "Deforme",
+    "pista": "Lados planos, surcos, anillos, forma anormal."
+   },
+   {
+    "id": "rugosa",
+    "titulo": "Rugosa",
+    "pista": "Lija, granos, corrugada o arrugada."
+   },
+   {
+    "id": "apice",
+    "titulo": "Punta vítrea",
+    "pista": "Ápice áspero, delgado y translúcido, límite neto."
+   },
+   {
+    "id": "calcio",
+    "titulo": "Calcio extra",
+    "pista": "Polvo o capa de calcio, banda blanca, moteado, tono lila."
+   }
+  ],
+  "hoy": [
+   "Quebrar 20–30 huevos con defecto y mirar la clara",
+   "Mirar el ápice al ovoscopio",
+   "Registrar por tipo de defecto y por día",
+   "Preguntar qué pasó 1–10 días antes y al final del día",
+   "Revisar el historial de vacunación (IB, MS, Newcastle)",
+   "En piso, contar también los huevos fuera del nido"
+  ],
+  "notaHoy": "Sirven para cualquier causa. No subir el calcio ni cambiar la ración antes de clasificar el defecto.",
+  "ventanas": [
+   {
+    "id": "ini",
+    "titulo": "Inicio de postura",
+    "rango": "< 26 sem",
+    "hasta": 26
+   },
+   {
+    "id": "med",
+    "titulo": "Pico y mitad",
+    "rango": "26–60 sem",
+    "hasta": 60
+   },
+   {
+    "id": "fin",
+    "titulo": "Final del ciclo",
+    "rango": "≥ 60 sem",
+    "hasta": null
+   }
+  ],
+  "notaVentanas": "Edad del lote cuando aparecieron los huevos.",
+  "hipotesis": [
+   {
+    "id": "H1",
+    "titulo": "IB u otra enfermedad del oviducto (Newcastle, EDS)",
+    "peso": {
+     "ini": 1,
+     "med": 3,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "deforme": 3,
+     "rugosa": 3,
+     "calcio": 0,
+     "apice": 0
+    },
+    "nodos": [
+     "o_ib",
+     "o_nd",
+     "m_epi"
+    ],
+    "verificar": [
+     "Clara acuosa, chalaza rota, cámara de aire suelta al quebrar",
+     "Caída de postura 5–15 % o cáscara pálida",
+     "Historial de vacunación de IB (variantes, inactivada antes de postura)",
+     "Serología pareada de 24 aves: fase aguda y 3–4 semanas después"
+    ],
+    "hacer": [
+     "Ajustar el programa de IB con el laboratorio para los próximos lotes",
+     "Newcastle: los huevos deformes aparecen desde un mes después y pueden quedar de por vida"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "dewit-2020",
+     "swayne-2020-cap3",
+     "enfermedades-reproductivas"
+    ]
+   },
+   {
+    "id": "H2",
+    "titulo": "Mycoplasma synoviae (puntas vítreas)",
+    "peso": {
+     "ini": 2,
+     "med": 2,
+     "fin": 1
+    },
+    "pesoTipo": {
+     "apice": 3,
+     "rugosa": 1
+    },
+    "nodo": "o_ms",
+    "verificar": [
+     "Lesión solo en el ápice, translúcida al ovoscopio, límite neto",
+     "Hisopo traqueal y serología de MS",
+     "Origen de las pollitas"
+    ],
+    "hacer": [
+     "Plan de control de MS; vacunar tras el brote",
+     "Esperar baja de postura (−11 % en el ensayo) después de los huevos anómalos"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "kursa-2019-eaa",
+     "cisneros-tamayo-2020"
+    ]
+   },
+   {
+    "id": "H3",
+    "titulo": "Estrés agudo: huevo retenido",
+    "peso": {
+     "ini": 1,
+     "med": 2,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "calcio": 3,
+     "rugosa": 2,
+     "deforme": 1
+    },
+    "nodos": [
+     "o_estres",
+     "m_ret"
+    ],
+    "verificar": [
+     "Evento 1–10 días antes: captura, vacunación, traslado, depredador, corte de luz",
+     "Granos dispersos, polvo o capa de calcio, banda blanca",
+     "Debería bajar solo en ~10 días"
+    ],
+    "hacer": [
+     "Identificar y evitar el estresor",
+     "No cambiar la ración por este hallazgo"
+    ],
+    "fuentes": [
+     "solomon-2010",
+     "estructura-cascara",
+     "roberts-2019-manual",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "H4",
+    "titulo": "Estresor de la tarde (body-check)",
+    "peso": {
+     "ini": 1,
+     "med": 2,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "deforme": 3,
+     "rugosa": 1
+    },
+    "nodos": [
+     "o_tarde",
+     "m_chk"
+    ],
+    "verificar": [
+     "Reborde sobre una grieta cubierta",
+     "Qué pasa al final del día y la primera mitad de la noche: perros, zorros, rapaces, personal, cortes de luz"
+    ],
+    "hacer": [
+     "Cerrar el galpón a depredadores; evitar manejos a última hora"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "gingerich-2021-cap16"
+    ]
+   },
+   {
+    "id": "H5",
+    "titulo": "Dos huevos en el útero (luz, inicio de postura)",
+    "peso": {
+     "ini": 3,
+     "med": 1,
+     "fin": 0
+    },
+    "pesoTipo": {
+     "deforme": 3
+    },
+    "nodos": [
+     "o_luz",
+     "o_inicio",
+     "m_dob"
+    ],
+    "verificar": [
+     "Huevo con un lado plano",
+     "Programa de luz: cortes, cambios bruscos, relojes",
+     "Edad: primeras semanas de postura"
+    ],
+    "hacer": [
+     "Luz estable",
+     "En inicio de postura suele resolverse solo"
+    ],
+    "fuentes": [
+     "gingerich-2021-cap16",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "H6",
+    "titulo": "Hacinamiento, nidos o traslado",
+    "peso": {
+     "ini": 2,
+     "med": 2,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "rugosa": 2,
+     "calcio": 2,
+     "deforme": 1
+    },
+    "nodo": "o_haz",
+    "verificar": [
+     "Densidad y espacio de nido",
+     "Gallinas excluidas del nido o trasladadas",
+     "Amontonamiento"
+    ],
+    "hacer": [
+     "Nidos suficientes y accesibles; densidad adecuada"
+    ],
+    "fuentes": [
+     "estructura-cascara",
+     "roberts-2019-manual",
+     "roberts-2004",
+     "gray-2020"
+    ]
+   },
+   {
+    "id": "H7",
+    "titulo": "Calcificación: edad, agua, alimento o calcio",
+    "peso": {
+     "ini": 0,
+     "med": 1,
+     "fin": 3
+    },
+    "pesoTipo": {
+     "rugosa": 2,
+     "calcio": 2,
+     "deforme": 0
+    },
+    "nodos": [
+     "o_edad",
+     "o_medio",
+     "o_exca",
+     "m_cal"
+    ],
+    "verificar": [
+     "Análisis de agua (Na, Cl)",
+     "Alimento con nicarbazina (contaminación con broiler): cáscara sin pigmento",
+     "Ca y vit. D de la fórmula; partícula y horario del calcio",
+     "Superficie corrugada o arrugada"
+    ],
+    "hacer": [
+     "Ca en su punto, sin excesos",
+     "Corregir el agua o la contaminación del alimento"
+    ],
+    "fuentes": [
+     "dunkley-uga-c1255",
+     "roberts-2019-manual",
+     "calidad-agua-ponedoras",
+     "estructura-cascara"
+    ]
+   },
+   {
+    "id": "H8",
+    "titulo": "Ruido de fondo o ave individual",
+    "peso": {
+     "ini": 1,
+     "med": 1,
+     "fin": 1
+    },
+    "pesoTipo": {
+     "deforme": 2,
+     "rugosa": 2,
+     "calcio": 1
+    },
+    "nodo": "o_gen",
+    "verificar": [
+     "¿Es la misma gallina? (jaula, nido trampa, forma o color repetidos)",
+     "Clara normal y cáscara gruesa",
+     "Proporción bajo el 2–5 % de 2.ª esperado (~3 % de «lija» en un control)"
+    ],
+    "hacer": [
+     "Seguir registrando por tipo y semana; no tratar al lote"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "dewit-2020",
+     "registros-kpi"
+    ]
+   }
+  ],
+  "pistas": [
+   {
+    "grupo": "Al quebrar el huevo",
+    "pistas": [
+     {
+      "id": "clara_acuosa",
+      "texto": "Clara acuosa, chalaza rota",
+      "apunta": {
+       "H1": 3
+      }
+     },
+     {
+      "id": "clara_normal",
+      "texto": "Clara normal y cáscara gruesa",
+      "apunta": {
+       "H8": 2,
+       "H7": 1,
+       "H3": 1
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Dónde está la lesión",
+    "pistas": [
+     {
+      "id": "apice",
+      "texto": "Solo en el ápice, translúcida al ovoscopio",
+      "apunta": {
+       "H2": 3
+      }
+     },
+     {
+      "id": "granos",
+      "texto": "Granos dispersos o polvo de calcio",
+      "apunta": {
+       "H3": 2,
+       "H6": 1,
+       "H7": 1
+      }
+     },
+     {
+      "id": "reborde",
+      "texto": "Reborde sobre una grieta",
+      "apunta": {
+       "H4": 3
+      }
+     },
+     {
+      "id": "plano",
+      "texto": "Un lado plano",
+      "apunta": {
+       "H5": 3
+      }
+     },
+     {
+      "id": "corrugada",
+      "texto": "Superficie corrugada o arrugada",
+      "apunta": {
+       "H7": 2,
+       "H1": 1
+      }
+     },
+     {
+      "id": "palida",
+      "texto": "Cáscara pálida o despigmentada",
+      "apunta": {
+       "H1": 2,
+       "H7": 1
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Qué pasó 1–10 días antes",
+    "pistas": [
+     {
+      "id": "evento",
+      "texto": "Captura, vacunación, traslado o susto",
+      "apunta": {
+       "H3": 3,
+       "H5": 1
+      }
+     },
+     {
+      "id": "tarde",
+      "texto": "Depredadores o manejo al final del día",
+      "apunta": {
+       "H4": 3
+      }
+     },
+     {
+      "id": "cortes",
+      "texto": "Cortes o cambios de luz",
+      "apunta": {
+       "H5": 2,
+       "H4": 1
+      }
+     },
+     {
+      "id": "nidos",
+      "texto": "Nidos cerrados, movidos o insuficientes",
+      "apunta": {
+       "H6": 2,
+       "H3": 1
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Historia sanitaria",
+    "pistas": [
+     {
+      "id": "vac_ib",
+      "texto": "Vacunación de IB incompleta o sin inactivada",
+      "apunta": {
+       "H1": 2
+      }
+     },
+     {
+      "id": "pollitas_ms",
+      "texto": "Pollitas de origen sin control de MS",
+      "apunta": {
+       "H2": 2
+      }
+     },
+     {
+      "id": "caida",
+      "texto": "Postura bajando",
+      "apunta": {
+       "H1": 2,
+       "H2": 1
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Cuántos y quiénes",
+    "pistas": [
+     {
+      "id": "misma",
+      "texto": "Siempre la misma gallina",
+      "apunta": {
+       "H8": 3
+      }
+     },
+     {
+      "id": "bajo_fondo",
+      "texto": "Menos del 3 % y estable",
+      "apunta": {
+       "H8": 2
+      }
+     },
+     {
+      "id": "sube",
+      "texto": "Sube semana a semana y en varias aves",
+      "apunta": {
+       "H1": 2,
+       "H2": 1,
+       "H6": 1
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Agua y alimento",
+    "pistas": [
+     {
+      "id": "agua",
+      "texto": "Agua salina o sin análisis",
+      "apunta": {
+       "H7": 2
+      }
+     },
+     {
+      "id": "broiler",
+      "texto": "Planta que también hace alimento de broiler",
+      "apunta": {
+       "H7": 2
+      }
+     },
+     {
+      "id": "ca_alto",
+      "texto": "Se subió el Ca o la vit. D",
+      "apunta": {
+       "H7": 1
+      }
+     }
+    ]
+   }
+  ],
+  "respuestas": [
+   {
+    "id": "r_ca",
+    "titulo": "Se subió el calcio",
+    "nota": "Subirlo por sobre lo adecuado no da beneficio; según manuales, el exceso da calcio extra en la superficie, no corrige la lija ni las arrugas.",
+    "fuentes": [
+     "roberts-2004",
+     "roberts-2019-manual",
+     "dunkley-uga-c1255"
+    ]
+   },
+   {
+    "id": "r_pro",
+    "titulo": "Se dio un probiótico",
+    "nota": "*B. subtilis* + *C. butyricum* bajaron los huevos con granos o «lija» en un ensayo citado en una revisión (Khogali 2022). Respaldo de un solo estudio.",
+    "fuentes": [
+     "fu-2025"
+    ]
+   }
+  ],
+  "notaPuntaje": "⚠️ Los pesos son razonamiento propio, a partir de la tabla «Cuando son pocos casos» de la wiki. Es orientativo, no una probabilidad.",
+  "pedir": [
+   "Serología pareada de 24 aves (IB, Newcastle, MS, EDS): fase aguda y 3–4 semanas después",
+   "Hisopo traqueal de MS si hay puntas vítreas",
+   "Análisis de agua (Na, Cl)",
+   "Análisis del alimento: Ca, vit. D y nicarbazina"
+  ],
+  "seguir": [
+   "Porcentaje por tipo de defecto, semana a semana",
+   "Si fue estrés: debería bajar en ~10 días",
+   "Postura y peso del huevo (la IB baja la postura)"
+  ],
+  "ejemplo": {
+   "semanas": 28,
+   "pistas": [
+    "granos",
+    "evento",
+    "clara_normal"
+   ],
+   "texto": "lote de 28 semanas con algunos huevos con granos y clara normal, una semana después de una vacunación"
+  }
+ },
+ "fuentes": [
+  {
+   "id": "bestman-2020",
+   "cita": "Layer Signals: A Practical Guide to Layer Focused Management (Cap. 3–4)",
+   "wiki": "fuente-bestman-2020"
+  },
+  {
+   "id": "dewit-2020",
+   "cita": "de Wit, ter Veen & Koopman 2020 — Efecto del IBV D1466 en la producción y calidad del huevo y del cebado heterólogo para aumentar la eficacia de una vacuna inactivada (Avian Pathology 49(2))",
+   "wiki": "fuente-dewit-2020"
+  },
+  {
+   "id": "gingerich-2021-cap16",
+   "cita": "Gingerich & Shaw 2021 — Reproductive Diseases (Cap. 16, Backyard Poultry Medicine and Surgery, 2ª ed.)",
+   "wiki": "fuente-gingerich-2021-cap16"
+  },
+  {
+   "id": "solomon-2010",
+   "cita": "Fuente: Solomon 2010 — The eggshell: strength, structure and function",
+   "wiki": "fuente-solomon-2010"
+  },
+  {
+   "id": "solomon-2002",
+   "cita": "Solomon 2002 — The oviduct in chaos",
+   "wiki": "fuente-solomon-2002"
+  },
+  {
+   "id": "swayne-2020-cap3",
+   "cita": "Swayne 2020 — Cap. 3: Newcastle Disease, Avian Paramyxoviruses y aMPV",
+   "wiki": "fuente-swayne-2020-cap3"
+  },
+  {
+   "id": "gray-2020",
+   "cita": "Por qué las gallinas se apilan — hipótesis sobre causas y consecuencias",
+   "wiki": "fuente-gray-2020"
+  },
+  {
+   "id": "fu-2025",
+   "cita": "Fu et al. 2025 — Optimizing eggshell quality in extended laying periods",
+   "wiki": "fuente-fu-2025"
+  },
+  {
+   "id": "chousalkar-2007",
+   "cita": "Chousalkar & Roberts 2007 — IBV en regiones formadoras de cáscara del oviducto (ultraestructura)",
+   "wiki": "fuente-chousalkar-2007"
+  },
+  {
+   "id": "roberts-2004",
+   "cita": "Roberts 2004 — Factores que afectan la calidad interna del huevo y de la cáscara (revisión)",
+   "wiki": "fuente-roberts-2004"
+  },
+  {
+   "id": "roberts-2019-manual",
+   "cita": "Roberts 2019 — Egg Quality Reference Manual (Australian Eggs)",
+   "wiki": "fuente-roberts-2019-manual"
+  },
+  {
+   "id": "espinosa-2024-huevos-defectuosos",
+   "cita": "Espinosa 2024 — Huevos defectuosos o anómalos en aves de producción (Manual MSD)",
+   "wiki": "fuente-espinosa-2024-huevos-defectuosos"
+  },
+  {
+   "id": "dunkley-uga-c1255",
+   "cita": "Dunkley (UGA) — A Dozen Egg Abnormalities, Circular 1255",
+   "wiki": "fuente-dunkley-uga-c1255"
+  },
+  {
+   "id": "manitoba-2006-ib",
+   "cita": "Manitoba Agriculture 2006 — Infectious Bronchitis and Small Laying Hen Flocks",
+   "wiki": "fuente-manitoba-2006-ib"
+  },
+  {
+   "id": "cisneros-tamayo-2020",
+   "cita": "Cisneros-Tamayo et al. 2020 — Síndrome de anomalía del ápice de la cáscara (EAA) en Francia: M. synoviae y M. pullorum",
+   "wiki": "fuente-cisneros-tamayo-2020"
+  },
+  {
+   "id": "kursa-2019-eaa",
+   "cita": "Kursa et al. 2019 — EAA por dos genotipos de M. synoviae y tomografía de la cáscara (ensayo)",
+   "wiki": "fuente-kursa-2019-eaa"
+  },
+  {
+   "id": "kursa-2019-genotipos",
+   "cita": "Kursa et al. 2019 — Prevalencia y filogenia de cepas de M. synoviae en ponedoras de Polonia",
+   "wiki": "fuente-kursa-2019-genotipos"
+  },
+  {
+   "id": "barrow-2021",
+   "cita": "Poultry Health: A Guide for Professionals (Barrow et al. 2021)",
+   "wiki": "fuente-barrow-2021"
+  },
+  {
+   "id": "estructura-cascara",
+   "cita": "Wiki AviVet — Estructura y ultraestructura de la cáscara de huevo",
+   "wiki": "estructura-cascara"
+  },
+  {
+   "id": "defectos-huevo-cascara-senales",
+   "cita": "Wiki AviVet — Defectos del huevo y de la cáscara como señal — causa probable y dónde mirar",
+   "wiki": "defectos-huevo-cascara-senales"
+  },
+  {
+   "id": "calidad-agua-ponedoras",
+   "cita": "Wiki AviVet — Calidad y manejo del agua en gallinas ponedoras",
+   "wiki": "calidad-agua-ponedoras"
+  },
+  {
+   "id": "adenovirus-aviar",
+   "cita": "Wiki AviVet — Adenovirus aviar — IBH, HPS, GEU, EDS'76, THE, MSD",
+   "wiki": "adenovirus-aviar"
+  },
+  {
+   "id": "registros-kpi",
+   "cita": "Wiki AviVet — Registros productivos y KPIs",
+   "wiki": "registros-kpi"
+  },
+  {
+   "id": "enfermedades-reproductivas",
+   "cita": "Wiki AviVet — Enfermedades reproductivas en gallinas ponedoras",
+   "wiki": "enfermedades-reproductivas"
+  },
+  {
+   "id": "metabolismo-calcio-fosforo",
+   "cita": "Wiki AviVet — Metabolismo de calcio y fósforo en la gallina ponedora",
+   "wiki": "metabolismo-calcio-fosforo"
+  }
+ ],
+ "notaFuentes": "Las enfermedades tienen ensayos (IB: De Wit 2020; MS: Kursa 2019). El estrés, la retención y la ovulación doble vienen de libros y revisiones. El exceso de Ca o vit. D y el agua salina como causa de un tipo de defecto están solo en manuales. EDS: fuentes en contradicción. La tasa de fondo (~3 %) es un cálculo propio con un ensayo de 30 aves."
+}

@@ -30,6 +30,12 @@
    "titulo": "Retraso en el inicio de postura",
    "corto": "Inicio de postura",
    "estado": "listo"
+  },
+  {
+   "id": "cascara",
+   "titulo": "Cáscara deforme y rugosa",
+   "corto": "Cáscara deforme",
+   "estado": "listo"
   }
  ],
  "relaciones": [
@@ -72,6 +78,16 @@
    "de": "inicio-postura",
    "a": "picaje",
    "texto": "La hemorragia cloacal de las livianas atrae picaje"
+  },
+  {
+   "de": "inicio-postura",
+   "a": "cascara",
+   "texto": "Al inicio de postura: dos huevos en el útero y retención"
+  },
+  {
+   "de": "cascara",
+   "a": "postura",
+   "texto": "La IB y M. synoviae deforman la cáscara y bajan la postura"
   }
  ]
 }
