@@ -96,7 +96,8 @@ Un selector define qué contiene el informe:
 
 El .docx se genera con una plantilla de informe técnico (`ivConstruirDoc`):
 
-- **Membrete con el logo real de AviVet** ([`assets/avivet_logo.png`](assets/)) a la izquierda
+- **Membrete con el logo real de AviVet** ([`assets/avivet_logo.png`](assets/), v2 «Ponedora café» de nov. 2026,
+  1200×480; se genera en `~/AviVet_Estudio/marca/exportar_web.py`) a la izquierda
   y el tipo de documento + predio + fecha a la derecha, con regla ámbar (si el logo no carga,
   cae a un monograma tipográfico).
 - **Pie corrido** en cada página (contacto + número de página).
