@@ -36,6 +36,12 @@
    "titulo": "Cáscara deforme y rugosa",
    "corto": "Cáscara deforme",
    "estado": "listo"
+  },
+  {
+   "id": "piso",
+   "titulo": "Huevos de piso",
+   "corto": "Huevos de piso",
+   "estado": "listo"
   }
  ],
  "relaciones": [
@@ -88,6 +94,16 @@
    "de": "cascara",
    "a": "postura",
    "texto": "La IB y M. synoviae deforman la cáscara y bajan la postura"
+  },
+  {
+   "de": "inicio-postura",
+   "a": "piso",
+   "texto": "Al inicio de postura cada gallina aprende dónde poner"
+  },
+  {
+   "de": "piso",
+   "a": "picaje",
+   "texto": "Fuera del nido la cloaca queda a la vista"
   }
  ]
 }

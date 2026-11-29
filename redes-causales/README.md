@@ -31,6 +31,7 @@ redes-causales/
 | Huevos con sangre | consulta `red-causal-huevos-con-sangre` (y el protocolo `investigacion-alza-huevos-con-sangre`) | editar `datos/sangre.json` a mano, siguiendo la wiki |
 | Retraso en el inicio de postura | consulta `red-causal-inicio-postura` (y `lote-disparejo-retraso-inicio-postura`) | editar `datos/inicio-postura.json` a mano, siguiendo la wiki |
 | Cáscara deforme y rugosa | consulta `red-causal-cascara-deforme-rugosa` (y `defectos-huevo-cascara-senales`) | editar `datos/cascara.json` a mano, siguiendo la wiki |
+| Huevos de piso | consulta `red-causal-huevos-piso` (y `huevos-piso-nidos`) | editar `datos/piso.json` a mano, siguiendo la wiki |
 | Postura y tamaño del huevo | consulta `red-causal-postura-tamano-huevo` | editar `datos/postura.json` a mano, siguiendo la wiki |
 | Picaje | `avivet-wiki/Entregables/red-causal-picaje/datos.json` (la misma fuente que el Canvas y los artifacts de picaje) | editar ese `datos.json` en la wiki y correr `python3 redes-causales/importar/picaje.py` |
 

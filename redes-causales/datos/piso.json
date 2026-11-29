@@ -1,0 +1,1436 @@
+{
+ "id": "piso",
+ "titulo": "Huevos de piso",
+ "especie": "Ponedora sin jaula (piso, aviario, pastoreo)",
+ "resumen": "Tres vías: la gallina **no llega al nido** (recría sin perchas, nido alto o con riel lejano), **el nido está ocupado o no alcanza** (pocos nidos, dominancia, cluecas) o **su búsqueda se interrumpe** (cadena en la mañana, cama, sustos, nido mal ubicado). Lo que aprende en las primeras semanas de postura queda; las rondas de esas semanas son la palanca más citada.",
+ "wiki": [
+  "red-causal-huevos-piso",
+  "huevos-piso-nidos"
+ ],
+ "actualizado": "2026-11-29",
+ "red": {
+  "intro": {
+   "titulo": "Tres vías hacia el huevo de piso",
+   "texto": "La gallina **no llega al nido** (recría sin perchas, nido alto), **el nido está ocupado o no alcanza** (pocos nidos, dominancia, cluecas) o **su búsqueda se interrumpe** (cadena en la mañana, cama, sustos, nido mal ubicado). Lo que aprende en las primeras semanas queda. Toque un nodo para ver el detalle y las fuentes."
+  },
+  "nodos": [
+   {
+    "id": "o_perchas",
+    "tipo": "o",
+    "texto": [
+     "Recría sin perchas antes",
+     "de la semana 4"
+    ],
+    "detalle": "Las aves que no aprendieron a perchar en la recría no llegan a nidos elevados, por atractivos que sean. Perchas antes de la semana 4: OR 0,30 para huevos de piso (59 lotes, 120.385 gallinas). El alambre eléctrico en comederos de recría enseña a no perchar. Hy-Line: perchas y agua elevada desde los 10 días, con el mismo diseño que en postura.",
+    "fuentes": [
+     "gunnarsson-1999",
+     "appleby-1984",
+     "hyline-2020-nidos"
+    ],
+    "grupo": "recria",
+    "evidencia": "B",
+    "factor": "recria",
+    "cifras": [
+     "Perchas antes de sem 4: OR 0,30 para huevos de piso"
+    ]
+   },
+   {
+    "id": "o_sistema",
+    "tipo": "o",
+    "texto": [
+     "Recría en otro sistema",
+     "(piso plano, jaula)"
+    ],
+    "detalle": "Aves de jaula pasadas a corral con nido ponen mucho en el piso. Las criadas en piso plano usan peor los niveles del aviario y ponen más en el piso hasta el pico (Colson 2008). Criar como se alojará.",
+    "fuentes": [
+     "appleby-1984",
+     "campbell-2023-floor-eggs"
+    ],
+    "grupo": "recria",
+    "evidencia": "A",
+    "factor": "recria"
+   },
+   {
+    "id": "o_gen",
+    "tipo": "o",
+    "texto": [
+     "Estirpe y genética"
+    ],
+    "detalle": "Híbridos medianos y reproductoras pesadas ponen más en el piso; la falla de percheo predice la puesta en el suelo. Selección de 5 generaciones bajó el % (Sørensen 2017). Blanca frente a marrón: contradictorio. Heredabilidad de la duración en el nido alta (0,54–0,70).",
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "becot-2023",
+     "appleby-1984"
+    ],
+    "grupo": "recria",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_acceso",
+    "tipo": "o",
+    "texto": [
+     "Nido alto, riel lejano,",
+     "sin rampa"
+    ],
+    "detalle": "Riel de aterrizaje a ≤ 12,5 cm: 9 % de huevos de piso; a > 25 cm: 19 %; acceso directo desde el foso: < 2 %. Salto ideal 65 cm, máximo 90 cm (rampa); plataforma de 60 cm frente al nido.",
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos"
+    ],
+    "grupo": "nido",
+    "evidencia": "B",
+    "factor": "ambiente",
+    "cifras": [
+     "Riel ≤ 12,5 cm: 9 %; > 25 cm: 19 %",
+     "Salto ideal 65 cm, máximo 90 cm"
+    ]
+   },
+   {
+    "id": "o_foso",
+    "tipo": "o",
+    "texto": [
+     "Sin foso de deyecciones",
+     "ni estructura para saltar"
+    ],
+    "detalle": "7 % de huevos de piso con foso frente a 16 % sin foso (encuesta Brocklehurst 1975). El foso entrena a saltar y perchar.",
+    "fuentes": [
+     "appleby-1984"
+    ],
+    "grupo": "galpon",
+    "evidencia": "B",
+    "cifras": [
+     "Con foso 7 %, sin foso 16 %"
+    ]
+   },
+   {
+    "id": "o_cojas",
+    "tipo": "o",
+    "texto": [
+     "Cojeras (estafilococo,",
+     "M. synoviae)"
+    ],
+    "detalle": "Las infecciones de patas (*Staphylococcus*, *Enterococcus*, *M. synoviae*) y las lesiones al trasladar reducen el uso del nido.",
+    "fuentes": [
+     "hyline-2020-nidos"
+    ],
+    "grupo": "galpon",
+    "evidencia": "C",
+    "factor": "sanidad"
+   },
+   {
+    "id": "o_nidos",
+    "tipo": "o",
+    "texto": [
+     "Pocos nidos por ave"
+    ],
+    "detalle": "Óptimo 1:4, común 1:6–1:8; con 1:12,5 hubo 30 % de huevos de piso. Nidos manuales: 1 por 6 aves; colectivos: 1 m² por 100–120 aves. HFAC: 1 por 5.",
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos",
+     "hfac-2023",
+     "karcher-2021-cap3"
+    ],
+    "grupo": "nido",
+    "evidencia": "B",
+    "factor": "ambiente",
+    "cifras": [
+     "1:12,5 aves por nido → 30 % de huevos de piso"
+    ]
+   },
+   {
+    "id": "o_densidad",
+    "tipo": "o",
+    "texto": [
+     "Densidad alta o grupo",
+     "grande"
+    ],
+    "detalle": "Más densidad, más huevos de piso por competencia por nidos. Corrales de < 900 aves tuvieron menos huevos de piso (posible menor atención individual en grupos grandes).",
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "appleby-1984"
+    ],
+    "grupo": "galpon",
+    "evidencia": "B",
+    "factor": "ambiente"
+   },
+   {
+    "id": "o_cluecas",
+    "tipo": "o",
+    "texto": [
+     "Cluecas, tapetes gastados,",
+     "ácaros en el nido"
+    ],
+    "detalle": "La clueca bloquea los nidos. Los tapetes gastados retienen huevos, las aves se sientan sobre ellos y agreden a las que intentan entrar. Ácaros, pulgas o roedores reducen el uso del nido.",
+    "fuentes": [
+     "jacob-pescatore-2021",
+     "hyline-2020-nidos"
+    ],
+    "grupo": "nido",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_cadena",
+    "tipo": "o",
+    "texto": [
+     "Cadena de comedero en",
+     "la mañana"
+    ],
+    "detalle": "La cadena en marcha en la mañana saca a las aves del nido. Dar agua y alimento al encender y no alimentar 5–6 h hasta que pongan; vaciar el comedero tras el primer reparto.",
+    "fuentes": [
+     "bestman-2020",
+     "hn-vaciado-comedero-2026"
+    ],
+    "grupo": "galpon",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_cama",
+    "tipo": "o",
+    "texto": [
+     "Cama libre en la mañana"
+    ],
+    "detalle": "Restringir el acceso a la cama cada mañana hasta que pongan la mayoría bajó los huevos de piso (Oliveira 2019); hacerlo solo 2 semanas tras el traslado no bastó.",
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "hfac-2023"
+    ],
+    "grupo": "galpon",
+    "evidencia": "A"
+   },
+   {
+    "id": "o_sustos",
+    "tipo": "o",
+    "texto": [
+     "Sustos antes de poner"
+    ],
+    "detalle": "La gallina explora el nido 1–2 h antes de poner (21,3 visitas por huevo). Un evento de miedo le hace abandonar la búsqueda y, si el impulso pasa, pone donde está. Las aves temerosas ponen más fuera del nido.",
+    "fuentes": [
+     "hyline-2020-nidos",
+     "ruhnke-2025"
+    ],
+    "grupo": "galpon",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_ubica",
+    "tipo": "o",
+    "texto": [
+     "Nido en zona oscura, fría",
+     "o con corrientes"
+    ],
+    "detalle": "Los nidos en zonas oscuras (bajo racks, en la pared) atraen la puesta en el suelo: agregar luz. Ubicarlos en zonas frescas, oscuras por dentro y sin corrientes; luz de nido 1,5–3 h antes de la general.",
+    "fuentes": [
+     "bestman-2020",
+     "glatz-runge-2017-cap4",
+     "campbell-2023-floor-eggs"
+    ],
+    "grupo": "nido",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_luz",
+    "tipo": "o",
+    "texto": [
+     "Oscuridad, fotoperíodo",
+     "corto, cortes"
+    ],
+    "detalle": "Sin relación general con la intensidad, pero la oscuridad completa y los fotoperíodos muy cortos aumentan la puesta en el suelo.",
+    "fuentes": [
+     "appleby-1984"
+    ],
+    "grupo": "galpon",
+    "evidencia": "B",
+    "factor": "luz"
+   },
+   {
+    "id": "o_apertura",
+    "tipo": "o",
+    "texto": [
+     "Nidos abiertos tarde,",
+     "traslado tardío"
+    ],
+    "detalle": "Abrir los nidos muy tarde → ponen afuera; muy pronto → se ensucian. Nidos disponibles 10–14 días antes del primer huevo; traslado a las 16 sem o 14 días antes, con bandas funcionando.",
+    "fuentes": [
+     "bestman-2020",
+     "glatz-runge-2017-cap4",
+     "hyline-2020-nidos"
+    ],
+    "grupo": "inicio",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_inicio",
+    "tipo": "o",
+    "texto": [
+     "Inicio de postura"
+    ],
+    "detalle": "Los primeros huevos del lote son casi todos de piso: todas empiezan sin experiencia. No hay contagio social: no se puede predecir en esa etapa si el problema será grave.",
+    "fuentes": [
+     "appleby-1984"
+    ],
+    "grupo": "inicio",
+    "evidencia": "B",
+    "problema": "inicio-postura"
+   },
+   {
+    "id": "p_rondas",
+    "tipo": "p",
+    "texto": [
+     "Rondas y recoger los huevos",
+     "de piso (primeras 6 sem)"
+    ],
+    "detalle": "Lo más citado por los productores (10 de 10): caminatas para que suban a los nidos y recoger los huevos de piso apenas se ponen, por personal que entienda para qué. Hy-Line: ≥ 6 rondas al día desde el lado opuesto a los nidos.",
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "hyline-2020-nidos",
+     "vandebraak-arrival"
+    ],
+    "evidencia": "B"
+   },
+   {
+    "id": "p_trap",
+    "tipo": "p",
+    "texto": [
+     "Entrenamiento en el nido",
+     "(confinamiento breve)"
+    ],
+    "detalle": "Confinar brevemente en el nido: 1 % de huevos de piso frente a 24 % sin entrenar (Craig 1980). Difícil de escalar en lotes grandes.",
+    "fuentes": [
+     "appleby-1984"
+    ],
+    "evidencia": "A",
+    "cifras": [
+     "1 % frente a 24 % sin entrenar"
+    ]
+   },
+   {
+    "id": "p_range",
+    "tipo": "p",
+    "texto": [
+     "Acceso a range"
+    ],
+    "detalle": "Reduce, no aumenta, los huevos de piso (Mirosh 1986). Las que salen mucho («roamers») ponen más en el suelo exterior.",
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "sibanda-2020"
+    ],
+    "evidencia": "B"
+   },
+   {
+    "id": "p_criadora",
+    "tipo": "p",
+    "texto": [
+     "Criadoras oscuras en",
+     "la recría"
+    ],
+    "detalle": "Pollitas criadas con criadoras oscuras pusieron menos huevos de piso hasta el pico.",
+    "fuentes": [
+     "campbell-2023-floor-eggs"
+    ],
+    "evidencia": "B"
+   },
+   {
+    "id": "p_sitio",
+    "tipo": "p",
+    "texto": [
+     "Nidos donde ya ponen,",
+     "alambre en esquinas"
+    ],
+    "detalle": "Poner nidos en los sitios de piso más usados los reduce de forma sostenida. Alambre eléctrico en esquinas y perímetro tras el traslado; apagarlo cuando usen el nido.",
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos",
+     "campbell-2023-floor-eggs"
+    ],
+    "evidencia": "C"
+   },
+   {
+    "id": "m_nollega",
+    "tipo": "m",
+    "texto": [
+     "No llega al nido",
+     "(no sabe perchar)"
+    ],
+    "detalle": "La causa con mejor respaldo no es la preferencia por el sitio sino la capacidad de llegar al nido elevado.",
+    "fuentes": [
+     "appleby-1984",
+     "gunnarsson-1999"
+    ]
+   },
+   {
+    "id": "m_ocupado",
+    "tipo": "m",
+    "texto": [
+     "Nido ocupado o insuficiente"
+    ],
+    "detalle": "Las dominantes ocupan los nidos preferidos y las gallinas prefieren nidos ya ocupados (anidación gregaria): las subordinadas quedan afuera.",
+    "fuentes": [
+     "hyline-2020-nidos",
+     "campbell-2023-floor-eggs",
+     "barrett-2014"
+    ]
+   },
+   {
+    "id": "m_interrumpe",
+    "tipo": "m",
+    "texto": [
+     "Búsqueda interrumpida o",
+     "sitio alternativo a mano"
+    ],
+    "detalle": "La gallina que busca nido se distrae o asusta, o encuentra un rincón más a mano que el nido.",
+    "fuentes": [
+     "hyline-2020-nidos",
+     "bestman-2020"
+    ]
+   },
+   {
+    "id": "m_aprende",
+    "tipo": "m",
+    "texto": [
+     "Aprende a poner en el piso"
+    ],
+    "detalle": "Cada gallina aprende sola: si sus primeros huevos quedan en el piso y nadie la mueve, el patrón queda y es difícil de revertir.",
+    "fuentes": [
+     "appleby-1984"
+    ]
+   },
+   {
+    "id": "e_piso",
+    "tipo": "e",
+    "texto": [
+     "HUEVOS DE PISO"
+    ],
+    "detalle": "Huevos puestos fuera del nido, en la cama, bajo equipos o en esquinas. Más altos al inicio de postura; bajan con el tiempo pero rara vez desaparecen. Entre productores australianos: 4 de 10 sin problema, el resto ~1–15 %.",
+    "fuentes": [
+     "appleby-1984",
+     "campbell-2023-floor-eggs"
+    ],
+    "central": true,
+    "cifras": [
+     "Productores: 4 de 10 sin problema; el resto ~1–15 %"
+    ]
+   },
+   {
+    "id": "x_sucios",
+    "tipo": "x",
+    "texto": [
+     "Huevo sucio, roto, de 2.ª;",
+     "alimento para roedores"
+    ],
+    "detalle": "Los huevos de piso se ensucian y rompen; recogerlos antes baja la 2.ª. Los rotos en la cama sostienen ratones y bajan la aceptación del cebo.",
+    "fuentes": [
+     "armstrong-2023",
+     "defra-2022-roedores"
+    ]
+   },
+   {
+    "id": "x_picaje",
+    "tipo": "x",
+    "texto": [
+     "Cloaca a la vista:",
+     "picaje y prolapso"
+    ],
+    "detalle": "Poner fuera del nido deja la cloaca evertida a la vista y aumenta el picaje de cloaca y el prolapso.",
+    "fuentes": [
+     "lera-2022",
+     "lohmann-2021-prolapso"
+    ],
+    "problema": "picaje"
+   },
+   {
+    "id": "x_amont",
+    "tipo": "x",
+    "texto": [
+     "Aves agrupadas: asfixia,",
+     "estrés"
+    ],
+    "detalle": "Los huevos de piso agrupan aves: asfixia, estrés y picaje.",
+    "fuentes": [
+     "glatz-runge-2017-cap4",
+     "barrett-2014"
+    ]
+   }
+  ],
+  "flechas": [
+   {
+    "de": "o_perchas",
+    "a": "m_nollega"
+   },
+   {
+    "de": "o_sistema",
+    "a": "m_nollega"
+   },
+   {
+    "de": "o_gen",
+    "a": "m_nollega"
+   },
+   {
+    "de": "o_acceso",
+    "a": "m_nollega"
+   },
+   {
+    "de": "o_foso",
+    "a": "m_nollega"
+   },
+   {
+    "de": "o_cojas",
+    "a": "m_nollega"
+   },
+   {
+    "de": "o_nidos",
+    "a": "m_ocupado"
+   },
+   {
+    "de": "o_densidad",
+    "a": "m_ocupado"
+   },
+   {
+    "de": "o_cluecas",
+    "a": "m_ocupado"
+   },
+   {
+    "de": "o_cadena",
+    "a": "m_interrumpe"
+   },
+   {
+    "de": "o_cama",
+    "a": "m_interrumpe"
+   },
+   {
+    "de": "o_sustos",
+    "a": "m_interrumpe"
+   },
+   {
+    "de": "o_ubica",
+    "a": "m_interrumpe"
+   },
+   {
+    "de": "o_luz",
+    "a": "e_piso"
+   },
+   {
+    "de": "o_apertura",
+    "a": "m_aprende"
+   },
+   {
+    "de": "o_inicio",
+    "a": "m_aprende"
+   },
+   {
+    "de": "m_nollega",
+    "a": "e_piso"
+   },
+   {
+    "de": "m_ocupado",
+    "a": "e_piso"
+   },
+   {
+    "de": "m_interrumpe",
+    "a": "e_piso"
+   },
+   {
+    "de": "m_aprende",
+    "a": "e_piso"
+   },
+   {
+    "de": "e_piso",
+    "a": "m_aprende",
+    "tipo": "ciclo"
+   },
+   {
+    "de": "p_rondas",
+    "a": "m_aprende",
+    "tipo": "protege"
+   },
+   {
+    "de": "p_trap",
+    "a": "m_aprende",
+    "tipo": "protege"
+   },
+   {
+    "de": "p_range",
+    "a": "e_piso",
+    "tipo": "protege"
+   },
+   {
+    "de": "p_criadora",
+    "a": "m_nollega",
+    "tipo": "protege"
+   },
+   {
+    "de": "p_sitio",
+    "a": "m_interrumpe",
+    "tipo": "protege"
+   },
+   {
+    "de": "e_piso",
+    "a": "x_sucios"
+   },
+   {
+    "de": "e_piso",
+    "a": "x_picaje"
+   },
+   {
+    "de": "e_piso",
+    "a": "x_amont"
+   }
+  ],
+  "grupos": {
+   "recria": "Recría y ave",
+   "nido": "Nidos",
+   "galpon": "Galpón y manejo",
+   "inicio": "Inicio de postura"
+  },
+  "noFunciona": [
+   [
+    "Cambiar material, color u oscuridad del nido",
+    "Decide cuál nido eligen, no si ponen en el nido (Appleby 1984)."
+   ],
+   [
+    "Alambre eléctrico en comederos de la recría",
+    "Enseña a no perchar: más huevos de piso en postura."
+   ],
+   [
+    "Esperar que las primeras «enseñen» a las demás",
+    "No hay contagio social; cada gallina aprende sola."
+   ],
+   [
+    "Cerrar el range por miedo a más huevos de piso",
+    "El acceso a range los reduce (Mirosh 1986)."
+   ],
+   [
+    "Restringir la cama solo 2 semanas tras el traslado",
+    "Por sí sola no tuvo efecto; sirve cerrarla cada mañana."
+   ]
+  ],
+  "ventanas": {
+   "titulo": "Edades con más riesgo",
+   "desde": 14,
+   "hasta": 80,
+   "tramos": [
+    {
+     "desde": 16,
+     "hasta": 32,
+     "fuerte": true
+    }
+   ],
+   "marcas": [
+    14,
+    16,
+    24,
+    32,
+    50,
+    80
+   ],
+   "nota": "Del traslado (~16 sem) al pico (~27–32 sem) se decide dónde pone cada gallina. La recría (perchas antes de la sem 4) lo prepara."
+  },
+  "medidas": [
+   {
+    "id": "p1",
+    "titulo": "Perchas desde la recría",
+    "actua": [
+     "o_perchas",
+     "o_sistema",
+     "m_nollega"
+    ],
+    "puntos": [
+     "Perchas y agua elevada desde los 10 días (antes de la sem 4), del mismo diseño que en postura",
+     "Recriar en el mismo tipo de sistema que la postura",
+     "Sin alambre eléctrico sobre comederos de recría"
+    ],
+    "fuentes": [
+     "gunnarsson-1999",
+     "hyline-2020-nidos",
+     "campbell-2023-floor-eggs"
+    ]
+   },
+   {
+    "id": "p2",
+    "titulo": "Traslado y apertura de nidos a tiempo",
+    "actua": [
+     "o_apertura",
+     "o_inicio"
+    ],
+    "puntos": [
+     "Traslado a las 16 sem o ≥ 14 días antes del primer huevo",
+     "Nidos abiertos 10–14 días antes, bandas funcionando",
+     "Subir al sistema las aves que quedan en la cama al anochecer"
+    ],
+    "fuentes": [
+     "hyline-2020-nidos",
+     "glatz-runge-2017-cap4"
+    ]
+   },
+   {
+    "id": "p3",
+    "titulo": "Nidos suficientes y accesibles",
+    "actua": [
+     "o_nidos",
+     "o_acceso",
+     "m_ocupado",
+     "m_nollega"
+    ],
+    "puntos": [
+     "1 nido por 4–6 aves (1 m² por 100–120 en colectivos)",
+     "Riel ≤ 12,5 cm; salto ≤ 65 cm o rampa; plataforma de 60 cm"
+    ],
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "p4",
+    "titulo": "Nidos bien ubicados y cuidados",
+    "actua": [
+     "o_ubica",
+     "o_cluecas"
+    ],
+    "puntos": [
+     "Zonas frescas, sin corrientes; luz de nido 1,5–3 h antes de la general",
+     "Cambiar tapetes gastados; controlar ácaros; sacar cluecas"
+    ],
+    "fuentes": [
+     "glatz-runge-2017-cap4",
+     "bestman-2020",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "p5",
+    "titulo": "Horario de comedero y cama",
+    "actua": [
+     "o_cadena",
+     "o_cama"
+    ],
+    "puntos": [
+     "Alimentar al encender y pausar 5–6 h hasta que pongan",
+     "Cama cerrada en la mañana hasta que pongan la mayoría"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "hn-vaciado-comedero-2026",
+     "campbell-2023-floor-eggs"
+    ]
+   },
+   {
+    "id": "p6",
+    "titulo": "Rondas las primeras 6 semanas",
+    "actua": [
+     "p_rondas",
+     "m_aprende"
+    ],
+    "puntos": [
+     "≥ 6 rondas al día desde el lado opuesto a los nidos",
+     "Recoger los huevos de piso apenas aparecen",
+     "Personal que entienda el propósito"
+    ],
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "hyline-2020-nidos",
+     "vandebraak-arrival"
+    ]
+   },
+   {
+    "id": "p7",
+    "titulo": "Nidos donde ya ponen y alambre en esquinas",
+    "actua": [
+     "p_sitio",
+     "m_interrumpe"
+    ],
+    "puntos": [
+     "Nidos extra en los sitios de piso más usados",
+     "Alambre eléctrico en esquinas tras el traslado, apagarlo cuando usen el nido"
+    ],
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "p8",
+    "titulo": "Luz pareja y sin cortes",
+    "actua": [
+     "o_luz"
+    ],
+    "puntos": [
+     "Sin zonas oscuras donde pongan; fotoperíodo según el programa"
+    ],
+    "fuentes": [
+     "appleby-1984",
+     "bestman-2020"
+    ]
+   },
+   {
+    "id": "p9",
+    "titulo": "Patas sanas y manejo tranquilo",
+    "actua": [
+     "o_cojas",
+     "o_sustos"
+    ],
+    "puntos": [
+     "Revisar y sacar aves cojas",
+     "Evitar sustos a la hora de puesta (mañana)"
+    ],
+    "fuentes": [
+     "hyline-2020-nidos"
+    ]
+   }
+  ],
+  "notaMedidas": "Las medidas de recría y nidos previenen; las rondas de las primeras 6 semanas son la palanca más citada en el campo."
+ },
+ "brote": {
+  "confirmar": [
+   "Medir el % de huevos de piso por día (sobre el total) y anotar **dónde** aparecen en un plano del galpón y a qué hora.",
+   "Separar si el lote **nunca aprendió** el nido (inicio de postura) o si **dejó de usarlo**: son causas distintas."
+  ],
+  "tipos": [
+   {
+    "id": "inicio",
+    "titulo": "Desde el inicio de postura",
+    "pista": "El lote nunca usó bien el nido."
+   },
+   {
+    "id": "nuevo",
+    "titulo": "En un lote que ya usaba el nido",
+    "pista": "Aparecen o suben después."
+   },
+   {
+    "id": "zonas",
+    "titulo": "Concentrados en zonas",
+    "pista": "Esquinas, bajo equipos o bajo los nidos."
+   }
+  ],
+  "hoy": [
+   "Recoger los huevos de piso varias veces al día",
+   "Rondas ≥ 6 al día desde el lado opuesto a los nidos",
+   "Subir al sistema las aves que quedan en la cama al anochecer",
+   "Marcar en un plano dónde aparecen",
+   "Revisar la hora de la cadena y de apertura de nidos",
+   "Contar aves por nido abierto"
+  ],
+  "notaHoy": "Sirven para cualquier causa: cada día que una gallina pone en el piso refuerza el hábito.",
+  "ventanas": [
+   {
+    "id": "ini",
+    "titulo": "Traslado e inicio",
+    "rango": "< 24 sem",
+    "hasta": 24
+   },
+   {
+    "id": "pico",
+    "titulo": "Hasta el pico",
+    "rango": "24–32 sem",
+    "hasta": 32
+   },
+   {
+    "id": "desp",
+    "titulo": "Después del pico",
+    "rango": "> 32 sem",
+    "hasta": null
+   }
+  ],
+  "notaVentanas": "Edad actual del lote.",
+  "hipotesis": [
+   {
+    "id": "H1",
+    "titulo": "Recría sin perchas o en otro sistema",
+    "peso": {
+     "ini": 3,
+     "pico": 2,
+     "desp": 1
+    },
+    "pesoTipo": {
+     "inicio": 3,
+     "zonas": 1
+    },
+    "nodos": [
+     "o_perchas",
+     "o_sistema",
+     "m_nollega"
+    ],
+    "verificar": [
+     "¿Hubo perchas antes de la sem 4? ¿Recría en piso plano o jaula?",
+     "Aves que duermen en la cama",
+     "Huevos repartidos por todo el galpón"
+    ],
+    "hacer": [
+     "Subir al sistema al anochecer las que quedan en la cama",
+     "Rampas o perchas bajas hacia los nidos",
+     "Próximos lotes: perchas desde los 10 días"
+    ],
+    "fuentes": [
+     "gunnarsson-1999",
+     "appleby-1984",
+     "campbell-2023-floor-eggs",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "H2",
+    "titulo": "El nido es difícil de alcanzar",
+    "peso": {
+     "ini": 3,
+     "pico": 2,
+     "desp": 1
+    },
+    "pesoTipo": {
+     "inicio": 2,
+     "zonas": 2,
+     "nuevo": 1
+    },
+    "nodos": [
+     "o_acceso",
+     "o_foso"
+    ],
+    "verificar": [
+     "Distancia del riel al nido (≤ 12,5 cm)",
+     "Altura del salto (≤ 65 cm) y plataforma",
+     "Huevos justo bajo o frente a los nidos"
+    ],
+    "hacer": [
+     "Acercar el riel, poner rampas o perchas intermedias"
+    ],
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "H3",
+    "titulo": "Nidos insuficientes o competencia",
+    "peso": {
+     "ini": 1,
+     "pico": 3,
+     "desp": 2
+    },
+    "pesoTipo": {
+     "nuevo": 3,
+     "inicio": 1,
+     "zonas": 1
+    },
+    "nodos": [
+     "o_nidos",
+     "o_densidad",
+     "o_cluecas",
+     "m_ocupado"
+    ],
+    "verificar": [
+     "Aves por nido (1:4–1:6)",
+     "Varias gallinas en un nido y otros vacíos",
+     "Cluecas o nidos bloqueados"
+    ],
+    "hacer": [
+     "Agregar nidos o abrir los cerrados",
+     "Sacar cluecas"
+    ],
+    "fuentes": [
+     "appleby-1984",
+     "hyline-2020-nidos",
+     "campbell-2023-floor-eggs",
+     "jacob-pescatore-2021"
+    ]
+   },
+   {
+    "id": "H4",
+    "titulo": "Búsqueda del nido interrumpida",
+    "peso": {
+     "ini": 2,
+     "pico": 2,
+     "desp": 2
+    },
+    "pesoTipo": {
+     "nuevo": 2,
+     "zonas": 1
+    },
+    "nodos": [
+     "o_cadena",
+     "o_cama",
+     "o_sustos",
+     "m_interrumpe"
+    ],
+    "verificar": [
+     "¿Corre la cadena de comedero en la mañana?",
+     "¿Cama abierta en la mañana?",
+     "Sustos o personal a la hora de puesta"
+    ],
+    "hacer": [
+     "Alimentar al encender y pausar 5–6 h",
+     "Cerrar la cama en la mañana",
+     "Rondas tranquilas"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "hn-vaciado-comedero-2026",
+     "campbell-2023-floor-eggs",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "H5",
+    "titulo": "Nido mal ubicado o poco usable",
+    "peso": {
+     "ini": 1,
+     "pico": 2,
+     "desp": 2
+    },
+    "pesoTipo": {
+     "zonas": 2,
+     "nuevo": 2
+    },
+    "nodos": [
+     "o_ubica",
+     "o_cluecas"
+    ],
+    "verificar": [
+     "Nidos en zona oscura, fría o con corriente",
+     "Tapetes gastados, ácaros, roedores",
+     "Luz de nido antes de la general"
+    ],
+    "hacer": [
+     "Agregar luz cerca de los nidos oscuros o reubicarlos",
+     "Cambiar tapetes; controlar ácaros"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "glatz-runge-2017-cap4",
+     "hyline-2020-nidos"
+    ]
+   },
+   {
+    "id": "H6",
+    "titulo": "Apertura y entrenamiento al inicio",
+    "peso": {
+     "ini": 3,
+     "pico": 1,
+     "desp": 0
+    },
+    "pesoTipo": {
+     "inicio": 3
+    },
+    "nodos": [
+     "o_apertura",
+     "o_inicio",
+     "m_aprende"
+    ],
+    "verificar": [
+     "¿Cuándo se abrieron los nidos y se trasladó el lote?",
+     "Rondas por día y quién las hace",
+     "¿Se recogen los huevos de piso apenas aparecen?"
+    ],
+    "hacer": [
+     "≥ 6 rondas al día desde el lado opuesto a los nidos",
+     "Recoger huevos de piso varias veces al día",
+     "Nidos extra donde ponen; alambre en esquinas"
+    ],
+    "fuentes": [
+     "campbell-2023-floor-eggs",
+     "hyline-2020-nidos",
+     "bestman-2020",
+     "vandebraak-arrival"
+    ]
+   },
+   {
+    "id": "H7",
+    "titulo": "Luz: zonas oscuras o fotoperíodo corto",
+    "peso": {
+     "ini": 1,
+     "pico": 1,
+     "desp": 1
+    },
+    "pesoTipo": {
+     "zonas": 2,
+     "nuevo": 1
+    },
+    "nodo": "o_luz",
+    "verificar": [
+     "Zonas oscuras donde se juntan los huevos",
+     "Programa de luz y cortes"
+    ],
+    "hacer": [
+     "Iluminar esas zonas; luz estable"
+    ],
+    "fuentes": [
+     "appleby-1984",
+     "bestman-2020"
+    ]
+   },
+   {
+    "id": "H8",
+    "titulo": "Aves cojas o enfermas",
+    "peso": {
+     "ini": 1,
+     "pico": 1,
+     "desp": 2
+    },
+    "pesoTipo": {
+     "nuevo": 2
+    },
+    "nodo": "o_cojas",
+    "verificar": [
+     "Cojeras, artritis, almohadillas",
+     "M. synoviae o estafilococo en el lote"
+    ],
+    "hacer": [
+     "Diagnóstico de la cojera; sacar aves afectadas"
+    ],
+    "fuentes": [
+     "hyline-2020-nidos"
+    ]
+   }
+  ],
+  "pistas": [
+   {
+    "grupo": "Dónde aparecen",
+    "pistas": [
+     {
+      "id": "disperso",
+      "texto": "Repartidos por todo el galpón",
+      "apunta": {
+       "H1": 2,
+       "H6": 2
+      }
+     },
+     {
+      "id": "bajo_nidos",
+      "texto": "Bajo o frente a los nidos",
+      "apunta": {
+       "H2": 3,
+       "H3": 2
+      }
+     },
+     {
+      "id": "esquinas",
+      "texto": "En esquinas o rincones",
+      "apunta": {
+       "H5": 2,
+       "H7": 2,
+       "H6": 1
+      }
+     },
+     {
+      "id": "bajo_equipos",
+      "texto": "Bajo equipos o racks",
+      "apunta": {
+       "H5": 2,
+       "H7": 1,
+       "H2": 1
+      }
+     },
+     {
+      "id": "tras_cadena",
+      "texto": "Aumentan después de pasar la cadena",
+      "apunta": {
+       "H4": 3
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Las aves",
+    "pistas": [
+     {
+      "id": "duermen_cama",
+      "texto": "Aves que duermen en la cama",
+      "apunta": {
+       "H1": 3
+      }
+     },
+     {
+      "id": "nidos_llenos",
+      "texto": "Varias en un nido y otros vacíos",
+      "apunta": {
+       "H3": 3
+      }
+     },
+     {
+      "id": "cluecas",
+      "texto": "Cluecas en los nidos",
+      "apunta": {
+       "H3": 2,
+       "H5": 1
+      }
+     },
+     {
+      "id": "cojas",
+      "texto": "Aves cojas",
+      "apunta": {
+       "H8": 3,
+       "H1": 1
+      }
+     },
+     {
+      "id": "sustos",
+      "texto": "Sustos o personal a la hora de puesta",
+      "apunta": {
+       "H4": 2
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Recría y traslado",
+    "pistas": [
+     {
+      "id": "sin_perchas",
+      "texto": "Recría sin perchas antes de la sem 4",
+      "apunta": {
+       "H1": 3
+      }
+     },
+     {
+      "id": "otro_sistema",
+      "texto": "Recriadas en piso plano o jaula",
+      "apunta": {
+       "H1": 3
+      }
+     },
+     {
+      "id": "traslado_tarde",
+      "texto": "Trasladadas < 14 días antes del primer huevo",
+      "apunta": {
+       "H6": 2,
+       "H1": 1
+      }
+     },
+     {
+      "id": "nidos_tarde",
+      "texto": "Nidos abiertos tarde",
+      "apunta": {
+       "H6": 3
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Nidos y galpón",
+    "pistas": [
+     {
+      "id": "ratio",
+      "texto": "Más de 6 aves por nido",
+      "apunta": {
+       "H3": 3
+      }
+     },
+     {
+      "id": "riel",
+      "texto": "Riel > 25 cm o salto > 65 cm",
+      "apunta": {
+       "H2": 3
+      }
+     },
+     {
+      "id": "sin_foso",
+      "texto": "Sin foso ni estructura para saltar",
+      "apunta": {
+       "H2": 2,
+       "H1": 1
+      }
+     },
+     {
+      "id": "nido_zona",
+      "texto": "Nidos en zona oscura, fría o con corriente",
+      "apunta": {
+       "H5": 3
+      }
+     },
+     {
+      "id": "tapetes",
+      "texto": "Tapetes gastados o ácaros",
+      "apunta": {
+       "H5": 2
+      }
+     },
+     {
+      "id": "luz_corta",
+      "texto": "Zonas oscuras o fotoperíodo corto",
+      "apunta": {
+       "H7": 3
+      }
+     },
+     {
+      "id": "cama_libre",
+      "texto": "Cama abierta en la mañana",
+      "apunta": {
+       "H4": 2
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Manejo",
+    "pistas": [
+     {
+      "id": "pocas_rondas",
+      "texto": "Pocas rondas en las primeras semanas",
+      "apunta": {
+       "H6": 3
+      }
+     },
+     {
+      "id": "huevos_quedan",
+      "texto": "Los huevos de piso quedan horas",
+      "apunta": {
+       "H6": 2
+      }
+     },
+     {
+      "id": "grupo_grande",
+      "texto": "Más de 900 aves por corral",
+      "apunta": {
+       "H6": 1,
+       "H3": 1
+      }
+     }
+    ]
+   }
+  ],
+  "respuestas": [
+   {
+    "id": "r_material",
+    "titulo": "Se cambió el material o el color del nido",
+    "nota": "Cambia cuál nido eligen, no si ponen en el nido.",
+    "fuentes": [
+     "appleby-1984"
+    ]
+   },
+   {
+    "id": "r_alambre",
+    "titulo": "Se puso alambre eléctrico",
+    "nota": "En esquinas y perímetro tras el traslado sirve (Hy-Line; 5 de 10 productores); apagarlo cuando usen el nido. En comederos de recría enseña a no perchar.",
+    "fuentes": [
+     "hyline-2020-nidos",
+     "campbell-2023-floor-eggs",
+     "appleby-1984"
+    ]
+   },
+   {
+    "id": "r_nidos",
+    "titulo": "Se pusieron nidos donde ponen",
+    "nota": "Reduce los huevos de piso de forma sostenida; en un caso, retirarlos meses después no hizo volver el problema.",
+    "fuentes": [
+     "appleby-1984"
+    ]
+   }
+  ],
+  "notaPuntaje": "⚠️ Los pesos son razonamiento propio a partir de la consulta de la wiki. Es orientativo, no una probabilidad.",
+  "etiquetaEdad": "Edad actual del lote",
+  "seguir": [
+   "% de huevos de piso por día hasta el pico",
+   "Huevos sucios y de 2.ª",
+   "Picaje de cloaca y aves amontonadas"
+  ],
+  "ejemplo": {
+   "semanas": 22,
+   "pistas": [
+    "disperso",
+    "sin_perchas",
+    "pocas_rondas"
+   ],
+   "texto": "lote de 22 semanas en piso, recriado sin perchas, con huevos repartidos por todo el galpón y pocas rondas"
+  }
+ },
+ "fuentes": [
+  {
+   "id": "appleby-1984",
+   "cita": "Appleby 1984 — Factores que afectan la puesta en el suelo en gallinas domésticas: revisión",
+   "wiki": "fuente-appleby-1984"
+  },
+  {
+   "id": "campbell-2023-floor-eggs",
+   "cita": "Campbell 2023 — Huevos de piso: ¿puede la inversión en manejo prevenirlos? (Journal of Applied Poultry Research)",
+   "wiki": "fuente-campbell-2023-floor-eggs"
+  },
+  {
+   "id": "gunnarsson-1999",
+   "cita": "Gunnarsson et al. 1999 — Factores de recría sobre floor eggs, canibalismo cloacal y picaje en gallinas ponedoras en sistemas sueltos",
+   "wiki": "fuente-gunnarsson-1999"
+  },
+  {
+   "id": "hyline-2020-nidos",
+   "cita": "Hy-Line International — Entendiendo el comportamiento del uso de los nidos: manejo para que las ponedoras pongan menos huevos en el piso (Boletín Técnico)",
+   "wiki": "fuente-hyline-2020-nidos"
+  },
+  {
+   "id": "bestman-2020",
+   "cita": "Layer Signals: A Practical Guide to Layer Focused Management (Cap. 3–4)",
+   "wiki": "fuente-bestman-2020"
+  },
+  {
+   "id": "hn-vaciado-comedero-2026",
+   "cita": "H&N Technical Tips — Manejo de alimentación: vaciado diario de comedero en sistemas alternativos",
+   "wiki": "fuente-hn-vaciado-comedero-2026"
+  },
+  {
+   "id": "glatz-runge-2017-cap4",
+   "cita": "Glatz & Runge 2017 — Managing Fowl Behaviour, Cap. 4: Estrategias para controlar el picaje de plumas y el canibalismo (Australian Eggs)",
+   "wiki": "fuente-glatz-runge-2017-cap4"
+  },
+  {
+   "id": "vandebraak-arrival",
+   "cita": "Van de Braak — Arrival of a new flock (boletín técnico Hendrix Genetics)",
+   "wiki": "fuente-vandebraak-arrival"
+  },
+  {
+   "id": "hfac-2023",
+   "cita": "Humane Farm Animal Care (HFAC) — Estándares de cuidado animal para gallinas ponedoras, Edición 21 (Certified Humane)",
+   "wiki": "fuente-hfac-2023"
+  },
+  {
+   "id": "becot-2023",
+   "cita": "Bécot et al. 2023 — Preferencia de nido y duración de la puesta para seleccionar contra los huevos de piso en gallinas ponedoras (Genet Sel Evol 55:8)",
+   "wiki": "fuente-becot-2023"
+  },
+  {
+   "id": "barrett-2014",
+   "cita": "Barrett et al. 2014 — Smothering in UK free-range flocks. Part 1: incidence, location, timing and management (Vet Rec 175:19)",
+   "wiki": "fuente-barrett-2014"
+  },
+  {
+   "id": "karcher-2021-cap3",
+   "cita": "Karcher 2021 — Basic Housing and Management (Cap. 3, Backyard Poultry Medicine and Surgery, 2ª ed.)",
+   "wiki": "fuente-karcher-2021-cap3"
+  },
+  {
+   "id": "lera-2022",
+   "cita": "Lera 2022 — Prolapse in laying hens (Hendrix Genetics)",
+   "wiki": "fuente-lera-2022"
+  },
+  {
+   "id": "lohmann-2021-prolapso",
+   "cita": "Lohmann Breeders 2021 — Prolapso en ponedoras: prevención y tratamiento (Toolbox)",
+   "wiki": "fuente-lohmann-2021-prolapso"
+  },
+  {
+   "id": "ruhnke-2025",
+   "cita": "Ruhnke & Sibanda 2025 — How the housing system can affect egg quality",
+   "wiki": "fuente-ruhnke-2025"
+  },
+  {
+   "id": "sibanda-2020",
+   "cita": "Sibanda et al. 2020 — Sub-poblaciones de uso de range en ponedoras free-range: producción y calidad de huevo",
+   "wiki": "fuente-sibanda-2020"
+  },
+  {
+   "id": "jacob-pescatore-2021",
+   "cita": "Jacob & Pescatore 2021 — Broodiness in Chickens (ASC-247)",
+   "wiki": "fuente-jacob-pescatore-2021"
+  },
+  {
+   "id": "armstrong-2023",
+   "cita": "Efecto del piling sobre la producción y mortalidad en ponedoras free-range",
+   "wiki": "fuente-armstrong-2023"
+  },
+  {
+   "id": "defra-2022-roedores",
+   "cita": "Defra et al. 2022 — Código de práctica para prevenir y controlar roedores en granjas avícolas (Reino Unido)",
+   "wiki": "fuente-defra-2022-roedores"
+  },
+  {
+   "id": "huevos-piso-nidos",
+   "cita": "Wiki AviVet — Huevos de piso y diseño de nidales",
+   "wiki": "huevos-piso-nidos"
+  }
+ ],
+ "notaFuentes": "El marco (capacidad de llegar al nido, no preferencia) viene de Appleby 1984 y lo confirma Campbell 2023. Las cifras de acceso (riel, ratio, foso) son encuestas de los años 70; el entrenamiento en el nido (Craig 1980) es un ensayo chico. La recría con perchas tiene el mejor dato de campo (Gunnarsson 1999). Las especificaciones de nido y el protocolo de traslado son de guías Hy-Line y Glatz & Runge, sin ensayo citado."
+}
