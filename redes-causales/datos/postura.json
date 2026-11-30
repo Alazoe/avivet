@@ -8,7 +8,7 @@
   "aa-relacion-peso-huevo",
   "registros-kpi"
  ],
- "actualizado": "2026-11-25",
+ "actualizado": "2026-11-30",
  "red": {
   "intro": {
    "titulo": "Dos salidas que restan del mismo número",
@@ -20,7 +20,8 @@
    "alimento": "Alimento",
    "ambiente": "Agua y ambiente",
    "sanidad": "Sanidad",
-   "lote": "Edad"
+   "lote": "Edad",
+   "conteo": "Conteo"
   },
   "nodos": [
    {
@@ -425,6 +426,103 @@
      "red-causal-prolapso"
     ],
     "problema": "prolapso"
+   },
+   {
+    "id": "o_ndia",
+    "tipo": "o",
+    "texto": [
+     "Newcastle, influenza aviar"
+    ],
+    "detalle": "Newcastle virulento: la postura cae desde la semana 1 después de la infección, con el mínimo en las semanas 2–3; huevos deformes y despigmentados desde el mes, que pueden quedar de por vida. Influenza y Newcastle: caída de 10–100 %. En Chile, una caída > 10 % en 24–48 h sin causa aparente es señal de alerta de influenza.",
+    "fuentes": [
+     "newcastle-disease",
+     "swayne-2020-cap3",
+     "bestman-2020",
+     "influenza-aviar"
+    ],
+    "grupo": "sanidad",
+    "factor": "sanidad",
+    "cifras": [
+     "Newcastle e influenza: −10 a −100 %",
+     "Alerta: > 10 % en 24–48 h sin causa"
+    ]
+   },
+   {
+    "id": "o_resp",
+    "tipo": "o",
+    "texto": [
+     "Laringotraqueítis, MG, coriza,",
+     "encefalomielitis"
+    ],
+    "detalle": "Laringotraqueítis 5–20 % (disnea grave, sangre en la nariz); *M. gallisepticum* 0–15 %; encefalomielitis transitoria (10–15 % en el texto, 10–60 % en la tabla del mismo libro); coriza 10–58,7 % según la gravedad del brote.",
+    "fuentes": [
+     "bestman-2020",
+     "enfermedades-reproductivas",
+     "coryza-infecciosa"
+    ],
+    "grupo": "sanidad",
+    "factor": "sanidad",
+    "cifras": [
+     "ILT −5 a −20 %",
+     "MG 0 a −15 %",
+     "Coriza −10 a −58,7 %"
+    ]
+   },
+   {
+    "id": "o_coc",
+    "tipo": "o",
+    "texto": [
+     "Coccidiosis (piso, pastoreo)"
+    ],
+    "detalle": "*E. acervulina* y *E. mitis* pueden causar cese de postura; *E. mitis*, la de menor patogenicidad, llevó a muda completa antes de reanudar. Más probable en piso y pastoreo.",
+    "fuentes": [
+     "coccidiosis-aviar",
+     "sharma-2024-coccidiosis-ponedoras"
+    ],
+    "grupo": "sanidad",
+    "factor": "sanidad"
+   },
+   {
+    "id": "o_sustos",
+    "tipo": "o",
+    "texto": [
+     "Sustos y cambios de manejo"
+    ],
+    "detalle": "Caída breve con cambios de temperatura o corrientes, agua insuficiente, ruido, visitas o mascotas, personal desconocido, manipulación, cambio de tipo o consistencia del alimento y horas o intensidad de luz incorrectas.",
+    "fuentes": [
+     "roberts-2019-manual"
+    ],
+    "grupo": "ambiente",
+    "factor": "ambiente"
+   },
+   {
+    "id": "o_muda",
+    "tipo": "o",
+    "texto": [
+     "Muda natural, cloquera"
+    ],
+    "detalle": "La muda natural dura ~6 semanas; con luz y alimento adecuados vuelven a poner. La cloquera es una pausa de ~3 semanas: se eliminó por selección en ponedoras comerciales, pero sigue en razas de traspatio.",
+    "fuentes": [
+     "karcher-2021-cap3",
+     "comportamiento-aviar"
+    ],
+    "grupo": "lote"
+   },
+   {
+    "id": "o_nocuenta",
+    "tipo": "o",
+    "texto": [
+     "Huevos que no se cuentan"
+    ],
+    "detalle": "Caída aparente, no real: huevos de piso o fuera del nido, huevos comidos o picados (hacinamiento, pocos nidos, luz intensa, déficit de Ca), % calculado sobre aves alojadas cuando sube la mortalidad, o huevos que salen sin registrarse (este último, razonamiento propio sin fuente).",
+    "fuentes": [
+     "defectos-huevo-cascara-senales",
+     "huevos-piso-nidos",
+     "karcher-2021-cap3",
+     "tsoi-2025",
+     "registros-kpi"
+    ],
+    "grupo": "conteo"
    }
   ],
   "flechas": [
@@ -555,6 +653,35 @@
    {
     "de": "e_grande",
     "a": "c_prolapso"
+   },
+   {
+    "de": "o_ndia",
+    "a": "m_oviducto"
+   },
+   {
+    "de": "o_ndia",
+    "a": "e_postura"
+   },
+   {
+    "de": "o_resp",
+    "a": "m_consumo"
+   },
+   {
+    "de": "o_coc",
+    "a": "m_consumo"
+   },
+   {
+    "de": "o_sustos",
+    "a": "e_postura"
+   },
+   {
+    "de": "o_muda",
+    "a": "e_postura"
+   },
+   {
+    "de": "o_nocuenta",
+    "a": "e_postura",
+    "tipo": "discutida"
    }
   ],
   "medidas": [
@@ -675,15 +802,19 @@
     "actua": [
      "o_bi",
      "o_ampv",
-     "o_eds"
+     "o_eds",
+     "o_ndia",
+     "o_resp"
     ],
     "puntos": [
      "BI con vacuna viva + inactivada antes de la postura.",
-     "Revisar programa contra metapneumovirus y EDS'76 según la zona."
+     "Revisar programa contra metapneumovirus y EDS'76 según la zona.",
+     "Newcastle, laringotraqueítis, coriza y MG según el programa de la zona."
     ],
     "fuentes": [
      "dewit-2020",
-     "bestman-2020"
+     "bestman-2020",
+     "enfermedades-reproductivas"
     ]
    },
    {
@@ -717,6 +848,63 @@
      "lee-2012",
      "fu-2021"
     ]
+   },
+   {
+    "id": "p11",
+    "titulo": "Confirmar la caída antes de buscar causa",
+    "actua": [
+     "o_nocuenta"
+    ],
+    "puntos": [
+     "Contar huevos de piso y fuera del nido",
+     "Revisar huevos comidos y el cálculo sobre aves vivas y alojadas",
+     "Cuadrar el registro con bandejas o ventas"
+    ],
+    "fuentes": [
+     "defectos-huevo-cascara-senales",
+     "registros-kpi"
+    ]
+   },
+   {
+    "id": "p12",
+    "titulo": "Rutina estable",
+    "actua": [
+     "o_sustos"
+    ],
+    "puntos": [
+     "Evitar cambios bruscos de alimento, personal y luz",
+     "Proteger de depredadores, ruido y visitas"
+    ],
+    "fuentes": [
+     "roberts-2019-manual"
+    ]
+   },
+   {
+    "id": "p13",
+    "titulo": "Coccidiosis en piso",
+    "actua": [
+     "o_coc"
+    ],
+    "puntos": [
+     "Necropsia y raspado intestinal si hay diarrea o caída en piso"
+    ],
+    "fuentes": [
+     "coccidiosis-aviar"
+    ]
+   },
+   {
+    "id": "p14",
+    "titulo": "Cluecas y muda",
+    "actua": [
+     "o_muda"
+    ],
+    "puntos": [
+     "Recoger huevos a diario y separar a las cluecas",
+     "Luz y alimento estables para cortar una muda natural"
+    ],
+    "fuentes": [
+     "karcher-2021-cap3"
+    ]
    }
   ],
   "notaMedidas": "Para el tamaño del huevo, la palanca más grande está en la recría; en postura, Met+Cys, proteína y linoleico.",
@@ -736,11 +924,16 @@
    [
     "Más energía para más huevos",
     "En post-muda la energía mejoró conversión y peso corporal, no la postura ni el peso del huevo."
+   ],
+   [
+    "Culpar al frío sin más datos",
+    "En un ensayo de 4 semanas el frío subió el consumo, pero no cambió la postura ni el peso del huevo; no está probado para una temporada completa."
    ]
   ]
  },
  "brote": {
   "confirmar": [
+   "Confirmar que la caída es **real**: huevos de piso o comidos, mortalidad que baja el % sobre aves alojadas, conteo que no calza con bandejas o ventas.",
    "Comparar con la **curva de la línea a la misma edad**: una caída que sigue la curva no es un brote.",
    "Separar los dos problemas: ¿bajó la cantidad de huevos, el peso, o ambos? Pesar 100 huevos y comparar con el estándar."
   ],
@@ -762,6 +955,7 @@
    }
   ],
   "hoy": [
+   "Si cae > 10 % en 24–48 h sin causa aparente: avisar al SAG (alerta de influenza)",
    "Medir consumo de agua y alimento del día",
    "Revisar el programa de luz: horas, relojes, cortes",
    "Guardar una muestra de la partida de alimento",
@@ -1026,9 +1220,206 @@
     "nodos": [
      "o_edad"
     ]
+   },
+   {
+    "id": "H9",
+    "titulo": "Newcastle o influenza aviar",
+    "peso": {
+     "inicio": 2,
+     "mitad": 2,
+     "final": 2
+    },
+    "pesoTipo": {
+     "postura": 3
+    },
+    "verificar": [
+     "Caída brusca, mortalidad, signos nerviosos o cresta morada",
+     "Huevos deformes o despigmentados desde el mes",
+     "Historial de vacunación de Newcastle"
+    ],
+    "hacer": [
+     "Ante sospecha de influenza: avisar al SAG",
+     "Revisar el programa de Newcastle"
+    ],
+    "fuentes": [
+     "newcastle-disease",
+     "influenza-aviar",
+     "bestman-2020"
+    ],
+    "nodos": [
+     "o_ndia"
+    ]
+   },
+   {
+    "id": "H10",
+    "titulo": "Otras respiratorias (ILT, MG, coriza, encefalomielitis)",
+    "peso": {
+     "inicio": 2,
+     "mitad": 2,
+     "final": 1
+    },
+    "pesoTipo": {
+     "postura": 2
+    },
+    "verificar": [
+     "Cara hinchada y secreción (coriza)",
+     "Disnea grave o sangre en la nariz (ILT)",
+     "Serología o PCR según el cuadro"
+    ],
+    "hacer": [
+     "Vacunación y control según la zona"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "enfermedades-reproductivas",
+     "coryza-infecciosa"
+    ],
+    "nodos": [
+     "o_resp"
+    ]
+   },
+   {
+    "id": "H11",
+    "titulo": "Coccidiosis (lotes en piso)",
+    "peso": {
+     "inicio": 1,
+     "mitad": 1,
+     "final": 1
+    },
+    "pesoTipo": {
+     "postura": 2,
+     "chico": 1
+    },
+    "verificar": [
+     "Diarrea, heces con sangre o mucosa",
+     "Necropsia y raspado intestinal"
+    ],
+    "hacer": [
+     "Tratar según diagnóstico y revisar la cama"
+    ],
+    "fuentes": [
+     "coccidiosis-aviar",
+     "sharma-2024-coccidiosis-ponedoras"
+    ],
+    "nodos": [
+     "o_coc"
+    ]
+   },
+   {
+    "id": "H12",
+    "titulo": "Sustos o cambio de manejo",
+    "peso": {
+     "inicio": 1,
+     "mitad": 1,
+     "final": 1
+    },
+    "pesoTipo": {
+     "postura": 2
+    },
+    "verificar": [
+     "Qué cambió en los días previos: personal, alimento, luz, depredadores, ruido"
+    ],
+    "hacer": [
+     "Volver a la rutina; suele ser una caída breve"
+    ],
+    "fuentes": [
+     "roberts-2019-manual"
+    ],
+    "nodos": [
+     "o_sustos"
+    ]
+   },
+   {
+    "id": "H13",
+    "titulo": "Muda natural o cloquera",
+    "peso": {
+     "inicio": 0,
+     "mitad": 1,
+     "final": 2
+    },
+    "pesoTipo": {
+     "postura": 3
+    },
+    "verificar": [
+     "Pérdida de plumas en masa",
+     "Gallinas que se quedan en el nido"
+    ],
+    "hacer": [
+     "Luz y alimento estables",
+     "Separar cluecas, recoger huevos a diario"
+    ],
+    "fuentes": [
+     "karcher-2021-cap3",
+     "comportamiento-aviar"
+    ],
+    "nodos": [
+     "o_muda"
+    ]
+   },
+   {
+    "id": "H14",
+    "titulo": "Caída aparente: huevos que no se cuentan",
+    "peso": {
+     "inicio": 1,
+     "mitad": 1,
+     "final": 1
+    },
+    "pesoTipo": {
+     "postura": 2
+    },
+    "verificar": [
+     "Huevos de piso o fuera del nido",
+     "Cáscaras vacías o yema en los huevos",
+     "% sobre aves vivas frente a alojadas"
+    ],
+    "hacer": [
+     "Corregir el conteo antes de buscar otra causa"
+    ],
+    "fuentes": [
+     "defectos-huevo-cascara-senales",
+     "registros-kpi",
+     "karcher-2021-cap3"
+    ],
+    "nodos": [
+     "o_nocuenta"
+    ]
    }
   ],
   "pistas": [
+   {
+    "grupo": "¿Es real?",
+    "pistas": [
+     {
+      "id": "q_piso",
+      "texto": "Más huevos en el piso o fuera del nido",
+      "apunta": {
+       "H14": 3
+      }
+     },
+     {
+      "id": "q_comidos",
+      "texto": "Cáscaras vacías o yema en los huevos",
+      "apunta": {
+       "H14": 3
+      }
+     },
+     {
+      "id": "q_mortal",
+      "texto": "Subió la mortalidad (el % es sobre aves alojadas)",
+      "apunta": {
+       "H14": 2,
+       "H9": 1
+      }
+     },
+     {
+      "id": "q_conteo",
+      "texto": "El registro no calza con bandejas o ventas",
+      "apunta": {
+       "H14": 3
+      }
+     }
+    ]
+   },
    {
     "grupo": "Registros",
     "pistas": [
@@ -1039,7 +1430,9 @@
        "H1": 3,
        "H5": 2,
        "H2": 2,
-       "H7": 1
+       "H7": 1,
+       "H9": 2,
+       "H12": 1
       }
      },
      {
@@ -1109,7 +1502,9 @@
       "id": "q_resp",
       "texto": "Tos, estertores o cabeza hinchada",
       "apunta": {
-       "H1": 3
+       "H1": 3,
+       "H10": 2,
+       "H9": 1
       }
      },
      {
@@ -1139,6 +1534,48 @@
       "texto": "Menos horas de luz, cortes o reloj desajustado",
       "apunta": {
        "H5": 3
+      }
+     },
+     {
+      "id": "q_nervios",
+      "texto": "Signos nerviosos, cresta morada o muerte súbita",
+      "apunta": {
+       "H9": 3
+      }
+     },
+     {
+      "id": "q_cara",
+      "texto": "Cara hinchada o sangre en la nariz",
+      "apunta": {
+       "H10": 3
+      }
+     },
+     {
+      "id": "q_diarrea",
+      "texto": "Diarrea con sangre o mucosa (lote en piso)",
+      "apunta": {
+       "H11": 3
+      }
+     },
+     {
+      "id": "q_plumas",
+      "texto": "Pierden plumas en masa",
+      "apunta": {
+       "H13": 3
+      }
+     },
+     {
+      "id": "q_cluecas",
+      "texto": "Gallinas que se quedan en el nido",
+      "apunta": {
+       "H13": 3
+      }
+     },
+     {
+      "id": "q_evento",
+      "texto": "Cambio de personal, alimento, galpón o un susto",
+      "apunta": {
+       "H12": 3
       }
      }
     ]
@@ -1394,6 +1831,81 @@
    "id": "red-causal-prolapso",
    "cita": "Wiki AviVet — Red causal del prolapso en ponedoras y punto de acción de cada medida preventiva",
    "wiki": "red-causal-prolapso"
+  },
+  {
+   "id": "roberts-2019-manual",
+   "cita": "Roberts 2019 — Egg Quality Reference Manual (Australian Eggs)",
+   "wiki": "fuente-roberts-2019-manual"
+  },
+  {
+   "id": "karcher-2021-cap3",
+   "cita": "Karcher 2021 — Basic Housing and Management (Cap. 3, Backyard Poultry Medicine and Surgery, 2ª ed.)",
+   "wiki": "fuente-karcher-2021-cap3"
+  },
+  {
+   "id": "sharma-2024-coccidiosis-ponedoras",
+   "cita": "Sharma & Kim 2024 — Coccidiosis en ponedoras: efectos y estrategias nutricionales potenciales",
+   "wiki": "fuente-sharma-2024-coccidiosis-ponedoras"
+  },
+  {
+   "id": "tsoi-2025",
+   "cita": "Tsoi et al. 2025 — Perfil diagnóstico postmortem de hipocalcemia en ponedoras (Avian Diseases 69)",
+   "wiki": "fuente-tsoi-2025"
+  },
+  {
+   "id": "newcastle-disease",
+   "cita": "Wiki AviVet — Newcastle Disease (NDV)",
+   "wiki": "newcastle-disease"
+  },
+  {
+   "id": "influenza-aviar",
+   "cita": "Wiki AviVet — Influenza aviar (IA) — HPAI y LPAI",
+   "wiki": "influenza-aviar"
+  },
+  {
+   "id": "enfermedades-reproductivas",
+   "cita": "Wiki AviVet — Enfermedades reproductivas en gallinas ponedoras",
+   "wiki": "enfermedades-reproductivas"
+  },
+  {
+   "id": "coryza-infecciosa",
+   "cita": "Wiki AviVet — Coryza Infecciosa (CI) — Avibacterium paragallinarum",
+   "wiki": "coryza-infecciosa"
+  },
+  {
+   "id": "coccidiosis-aviar",
+   "cita": "Wiki AviVet — Coccidiosis aviar — Eimeria spp.",
+   "wiki": "coccidiosis-aviar"
+  },
+  {
+   "id": "comportamiento-aviar",
+   "cita": "Wiki AviVet — Comportamiento aviar (etología)",
+   "wiki": "comportamiento-aviar"
+  },
+  {
+   "id": "registros-kpi",
+   "cita": "Wiki AviVet — Registros productivos y KPIs",
+   "wiki": "registros-kpi"
+  },
+  {
+   "id": "defectos-huevo-cascara-senales",
+   "cita": "Wiki AviVet — Defectos del huevo y de la cáscara como señal — causa probable y dónde mirar",
+   "wiki": "defectos-huevo-cascara-senales"
+  },
+  {
+   "id": "estres-frio-aviar",
+   "cita": "Wiki AviVet — Estrés por frío en ponedoras — desempeño, termorregulación y por qué no siempre eleva la corticosterona",
+   "wiki": "estres-frio-aviar"
+  },
+  {
+   "id": "huevos-piso-nidos",
+   "cita": "Wiki AviVet — Huevos de piso y diseño de nidales",
+   "wiki": "huevos-piso-nidos"
+  },
+  {
+   "id": "red-causal-postura-tamano-huevo",
+   "cita": "Wiki AviVet — Red causal de la caída de postura y del tamaño del huevo",
+   "wiki": "red-causal-postura-tamano-huevo"
   }
  ],
  "notaFuentes": "Varias cifras vienen de un solo ensayo con una estirpe (Met+Cys en Lohmann LSL, lisina en Lohmann Brown, calor en reproductoras doble propósito) y deben ajustarse a la guía de la línea. Tensión: en las primeras 12 semanas la nutrición no cambió el tamaño del huevo (Summers & Leeson 1983) frente a las reglas de Met+Cys y proteína de postura establecida (Bryden, Bain). Sin fuente: cuánto baja la postura por falta de agua y por ácaro rojo."
