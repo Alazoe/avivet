@@ -1,0 +1,1343 @@
+{
+ "id": "trizado",
+ "titulo": "Cáscara delgada y huevo trizado",
+ "especie": "Ponedora comercial",
+ "resumen": "Dos caminos: **cáscara débil** (falta Ca en la noche, falta bicarbonato, huevo demasiado grande, glándula dañada) o **daño después de la puesta** (jaula, nido, cinta, recolección, picaje de huevos). La edad agrava casi todo; subir el Ca por sobre ~4,5 % no ayuda.",
+ "wiki": [
+  "red-causal-cascara-delgada-trizado",
+  "metabolismo-calcio-fosforo",
+  "defectos-huevo-cascara-senales"
+ ],
+ "actualizado": "2026-11-30",
+ "red": {
+  "intro": {
+   "titulo": "Dos caminos hacia el huevo trizado",
+   "texto": "**La cáscara se formó débil** (falta Ca en la noche, falta bicarbonato, huevo demasiado grande, glándula dañada) o **una cáscara normal se rompió después de la puesta** (jaula, nido, cinta, recolección, picaje de huevos). Hay que separarlos primero. Toque un nodo para ver el detalle y las fuentes."
+  },
+  "nodos": [
+   {
+    "id": "o_nivel",
+    "tipo": "o",
+    "texto": [
+     "Ca bajo o prepostura",
+     "prolongada"
+    ],
+    "detalle": "Postura 3,5–4,5 %; en 60–72 sem, **4 %** fue el óptimo (grosor 426 → 467 µm frente a 3,5 %). Un lote con más de 20–30 % de postura que sigue con pienso de prepostura (2,2–2,5 % Ca) se descalcifica, y **el daño aparece al final del ciclo**.",
+    "fuentes": [
+     "attia-2020",
+     "fedna-2018-ponedoras",
+     "bain-2016",
+     "metabolismo-calcio-fosforo"
+    ],
+    "factor": "calcio",
+    "grupo": "calcio",
+    "evidencia": "B",
+    "cifras": [
+     "Postura: 3,5–4,5 % Ca",
+     "Final de ciclo: > 4 % con 65–75 % granular",
+     "Prepostura: 2,2–2,5 % Ca"
+    ]
+   },
+   {
+    "id": "o_part",
+    "tipo": "o",
+    "texto": [
+     "Ca solo fino; sin partícula",
+     "gruesa en la tarde"
+    ],
+    "detalle": "La cáscara se forma de noche; el Ca viene del hueso medular y de la **caliza retenida en la molleja**. La digestibilidad del Ca es 30–40 % en la mañana y ~70 % al anochecer. El ave deja de consumir el Ca fino bajo ~1 mm. Efecto real pero de segundo orden frente al nivel de Ca.",
+    "fuentes": [
+     "hy-line-2016-granulometria",
+     "saunders-blades-2009",
+     "fedna-2018-ponedoras",
+     "akter-2025",
+     "metabolismo-calcio-fosforo"
+    ],
+    "factor": "calcio",
+    "grupo": "calcio",
+    "evidencia": "B",
+    "cifras": [
+     "50–75 % del carbonato en 2–4 mm",
+     "Hy-Line: 10–15 % de partículas > 3 mm",
+     "Alternativa: 3–4 g de caliza gruesa por ave en la tarde"
+    ]
+   },
+   {
+    "id": "o_pvd",
+    "tipo": "o",
+    "texto": [
+     "P y vit. D3 fuera de punto;",
+     "hígado o riñón dañado"
+    ],
+    "detalle": "Exceso de P → FGF23 → menos 1,25(OH)₂D₃ → menos absorción de Ca. Deficiencia prolongada de P también daña; al final del ciclo el defecto es peor que el exceso. La vit. D3 adicional ayuda sobre todo cuando el Ca es limitante. El daño hepático o renal afecta la activación de la vit. D.",
+    "fuentes": [
+     "metabolismo-calcio-fosforo",
+     "attia-2020"
+    ],
+    "factor": "calcio",
+    "grupo": "calcio",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_cons",
+    "tipo": "o",
+    "texto": [
+     "Consumo bajo: enfermedad,",
+     "alimento mal repartido"
+    ],
+    "detalle": "Menos alimento es menos Ca. El carbonato granular mejora la fluidez del pienso y reduce que parte de las aves quede sin comer. Las micotoxinas probablemente actúan por esta vía.",
+    "fuentes": [
+     "fedna-2018-ponedoras",
+     "roberts-2004"
+    ],
+    "grupo": "calcio",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_calor",
+    "tipo": "o",
+    "texto": [
+     "Calor y jadeo"
+    ],
+    "detalle": "Jadeo → alcalosis respiratoria y menos CO₂ para el carbonato; además menos consumo y menos Ca. Agua a 20 °C frente a 25 °C dio cáscara más resistente desde la semana 5.",
+    "fuentes": [
+     "estres-calorico",
+     "kim-2025-coolwater",
+     "roberts-2004"
+    ],
+    "grupo": "bic",
+    "evidencia": "A"
+   },
+   {
+    "id": "o_cl",
+    "tipo": "o",
+    "texto": [
+     "Cloro alto, agua salina"
+    ],
+    "detalle": "Bajar el Cl de 0,27 a 0,15 % (sal reemplazada por NaHCO₃ o Na₂SO₄) subió la metabolizabilidad del Ca de 40 a 50 % y el Ca de la cáscara de 2,08 a 2,21 g. El agua salina daña por **falta de bicarbonato** (anhidrasa carbónica), no de calcio.",
+    "fuentes": [
+     "fu-2021",
+     "roberts-2019-manual",
+     "calidad-agua-ponedoras"
+    ],
+    "grupo": "bic",
+    "evidencia": "B",
+    "cifras": [
+     "Cl 0,27 → 0,15 %: Ca de la cáscara 2,08 → 2,21 g"
+    ]
+   },
+   {
+    "id": "o_zn",
+    "tipo": "o",
+    "texto": [
+     "Zn insuficiente"
+    ],
+    "detalle": "La anhidrasa carbónica depende del Zn: con déficit la cáscara sale delgada aun con Ca adecuado. Los productos de minerales orgánicos no siempre muestran mejora.",
+    "fuentes": [
+     "hynd-2019-cap14",
+     "roberts-2004"
+    ],
+    "grupo": "bic",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_edad",
+    "tipo": "o",
+    "texto": [
+     "Edad avanzada"
+    ],
+    "detalle": "El huevo crece y la cáscara no crece en proporción; menos 1-hidroxilasa y menos transportadores de Ca; capa mamilar con fusión tardía. Sobre 70 semanas la caída es inevitable.",
+    "fuentes": [
+     "roberts-2004",
+     "roberts-2019-manual",
+     "estructura-cascara"
+    ],
+    "grupo": "huevo",
+    "evidencia": "A"
+   },
+   {
+    "id": "o_tam",
+    "tipo": "o",
+    "texto": [
+     "Huevo grande: energía, Met,",
+     "granulometría del pienso"
+    ],
+    "detalle": "Más masa de huevo sin más Ca diluye la cáscara: −1,28 µm de grosor y −1,28 N por +0,56 g de masa. Harina mejor que pellet y 2.550 mejor que 2.800 kcal/kg en cáscara. Reducir el tamaño del huevo mejora la cáscara en gallinas viejas.",
+    "fuentes": [
+     "yenice-2025",
+     "yuri-2025",
+     "roberts-2004"
+    ],
+    "factor": "metionina",
+    "problema": "postura",
+    "grupo": "huevo",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_gen",
+    "tipo": "o",
+    "texto": [
+     "Estirpe"
+    ],
+    "detalle": "Las estirpes difieren en calidad de cáscara; la rigidez dinámica (medición acústica) es heredable y se usa en selección. El grosor total predice mal la resistencia: importan la capa mamilar y la fusión temprana de las columnas.",
+    "fuentes": [
+     "roberts-2004",
+     "solomon-2010",
+     "calidad-huevo"
+    ],
+    "grupo": "huevo",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_inf",
+    "tipo": "o",
+    "texto": [
+     "IB, EDS, Newcastle"
+    ],
+    "detalle": "IB: cáscara pálida y débil, a veces sin caída de postura. EDS: caída de 30–50 % con cáscara blanda o sin cáscara. La glándula dañada forma mal la cáscara.",
+    "fuentes": [
+     "bestman-2020",
+     "chousalkar-2007",
+     "samiullah-2016",
+     "adenovirus-aviar"
+    ],
+    "factor": "sanidad",
+    "grupo": "sanidad",
+    "evidencia": "A"
+   },
+   {
+    "id": "o_ms",
+    "tipo": "o",
+    "texto": [
+     "Mycoplasma synoviae",
+     "(ápice)"
+    ],
+    "detalle": "Ápice delgado y translúcido, con más grietas y roturas. En un ensayo, 24,5 % de los huevos afectados.",
+    "fuentes": [
+     "mycoplasma-synoviae"
+    ],
+    "factor": "sanidad",
+    "grupo": "sanidad",
+    "evidencia": "A"
+   },
+   {
+    "id": "o_myc",
+    "tipo": "o",
+    "texto": [
+     "Micotoxinas"
+    ],
+    "detalle": "Grietas con zearalenona según un manual; el efecto probablemente viene del menor consumo. Sin niveles.",
+    "fuentes": [
+     "dunkley-uga-c1255",
+     "roberts-2004"
+    ],
+    "grupo": "sanidad",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_est",
+    "tipo": "o",
+    "texto": [
+     "Estrés agudo, hacinamiento"
+    ],
+    "detalle": "El útero se contrae al inicio de la calcificación y agrieta la cáscara, que se recalcifica (body-check). Densidad alta → más body-check; de 1 % a 9 % al final del ciclo.",
+    "fuentes": [
+     "roberts-2004",
+     "roberts-2019-manual"
+    ],
+    "factor": "ambiente",
+    "grupo": "ruta",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_mec",
+    "tipo": "o",
+    "texto": [
+     "Jaula, nido, cinta,",
+     "recolección, transporte"
+    ],
+    "detalle": "Jaula gastada (pinhole), piso de alambre duro o nido sin cama, grietas al rodar a la cinta, cinta que arranca y para, acumulación de huevos (**recoger ≥ 2 veces al día**), sustos en jaula. La jaula enriquecida tuvo más rotos que la convencional.",
+    "fuentes": [
+     "bestman-2020",
+     "abrahamsson-1997",
+     "defectos-huevo-cascara-senales"
+    ],
+    "grupo": "ruta",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_pic",
+    "tipo": "o",
+    "texto": [
+     "Picaje de huevos"
+    ],
+    "detalle": "Yema en la cáscara y huevos picados. Con déficit severo de Ca, las gallinas comen su propia cáscara y el hábito puede seguir aunque se corrija la dieta.",
+    "fuentes": [
+     "bestman-2020",
+     "tsoi-2025"
+    ],
+    "grupo": "ruta",
+    "evidencia": "B"
+   },
+   {
+    "id": "m_can",
+    "tipo": "m",
+    "texto": [
+     "Poco Ca en la glándula",
+     "durante la noche"
+    ],
+    "detalle": "La cáscara se forma ~15 h, sobre todo de noche. Si la dieta, la partícula, el horario o el consumo fallan, la gallina saca Ca del hueso medular y la cáscara sale más delgada. En un plantel comercial, 88,9 % de las aves tenía hipocalcemia por los rangos usados.",
+    "fuentes": [
+     "metabolismo-calcio-fosforo",
+     "dunets-2018"
+    ]
+   },
+   {
+    "id": "m_bic",
+    "tipo": "m",
+    "texto": [
+     "Poco bicarbonato en la",
+     "glándula"
+    ],
+    "detalle": "La calcificación necesita bicarbonato (anhidrasa carbónica, dependiente del Zn). El jadeo, el cloro y el agua salina lo reducen.",
+    "fuentes": [
+     "metabolismo-calcio-fosforo",
+     "hynd-2019-cap14",
+     "fu-2021"
+    ]
+   },
+   {
+    "id": "m_dil",
+    "tipo": "m",
+    "texto": [
+     "Mismo Ca en más superficie"
+    ],
+    "detalle": "Con el huevo más grande, el mismo Ca se reparte en más superficie: la cáscara queda proporcionalmente más delgada.",
+    "fuentes": [
+     "yenice-2025",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "m_gla",
+    "tipo": "m",
+    "texto": [
+     "Glándula de la cáscara",
+     "dañada"
+    ],
+    "detalle": "Infección del istmo o de la glándula: mala formación de la cáscara, a veces sin caída de postura.",
+    "fuentes": [
+     "chousalkar-2007",
+     "bestman-2020"
+    ]
+   },
+   {
+    "id": "m_ult",
+    "tipo": "m",
+    "texto": [
+     "Ultraestructura pobre"
+    ],
+    "detalle": "Capa mamilar más grande y fusión tardía de las columnas: la cáscara rompe con menos fuerza aunque el grosor sea similar.",
+    "fuentes": [
+     "solomon-2010",
+     "estructura-cascara"
+    ]
+   },
+   {
+    "id": "m_chk",
+    "tipo": "m",
+    "texto": [
+     "Grieta interna",
+     "recalcificada (body-check)"
+    ],
+    "detalle": "Grieta hecha dentro del útero y cubierta con material nuevo: queda un reborde y la zona es débil.",
+    "fuentes": [
+     "roberts-2004",
+     "roberts-2019-manual"
+    ]
+   },
+   {
+    "id": "e_deb",
+    "tipo": "e",
+    "texto": [
+     "CÁSCARA DELGADA O DÉBIL"
+    ],
+    "detalle": "Repartida en todo el lote, con gravedad específica baja. Referencia: con GE > 1,080, ≈ 5 % de grietas (Hamilton 1982).",
+    "fuentes": [
+     "calidad-huevo"
+    ],
+    "central": true
+   },
+   {
+    "id": "e_tri",
+    "tipo": "e",
+    "texto": [
+     "HUEVO TRIZADO O ROTO"
+    ],
+    "detalle": "Grietas 1–5 % de la producción; 48–85 % del huevo de 2.ª en Nueva Gales del Sur. Primero hay que separar cáscara débil de daño después de la puesta.",
+    "fuentes": [
+     "roberts-2019-manual"
+    ],
+    "central": true,
+    "cifras": [
+     "Grietas: 1–5 % de la producción",
+     "Con GE > 1,080: ≈ 5 % de grietas"
+    ]
+   },
+   {
+    "id": "x_perd",
+    "tipo": "x",
+    "texto": [
+     "Huevo de 2.ª, pérdida y",
+     "riesgo de contaminación"
+    ],
+    "detalle": "Los trizados no se venden como primera; los rotos son pérdida.",
+    "fuentes": [
+     "roberts-2019-manual",
+     "calidad-huevo"
+    ]
+   }
+  ],
+  "flechas": [
+   {
+    "de": "o_nivel",
+    "a": "m_can"
+   },
+   {
+    "de": "o_part",
+    "a": "m_can"
+   },
+   {
+    "de": "o_pvd",
+    "a": "m_can"
+   },
+   {
+    "de": "o_cons",
+    "a": "m_can"
+   },
+   {
+    "de": "o_calor",
+    "a": "m_can"
+   },
+   {
+    "de": "o_calor",
+    "a": "m_bic"
+   },
+   {
+    "de": "o_cl",
+    "a": "m_bic"
+   },
+   {
+    "de": "o_zn",
+    "a": "m_bic"
+   },
+   {
+    "de": "o_edad",
+    "a": "m_can"
+   },
+   {
+    "de": "o_edad",
+    "a": "m_dil"
+   },
+   {
+    "de": "o_edad",
+    "a": "m_ult"
+   },
+   {
+    "de": "o_tam",
+    "a": "m_dil"
+   },
+   {
+    "de": "o_gen",
+    "a": "m_ult"
+   },
+   {
+    "de": "o_inf",
+    "a": "m_gla"
+   },
+   {
+    "de": "o_ms",
+    "a": "m_gla"
+   },
+   {
+    "de": "o_myc",
+    "a": "m_can",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_est",
+    "a": "m_chk"
+   },
+   {
+    "de": "m_can",
+    "a": "e_deb"
+   },
+   {
+    "de": "m_bic",
+    "a": "e_deb"
+   },
+   {
+    "de": "m_dil",
+    "a": "e_deb"
+   },
+   {
+    "de": "m_gla",
+    "a": "e_deb"
+   },
+   {
+    "de": "m_ult",
+    "a": "e_deb"
+   },
+   {
+    "de": "e_deb",
+    "a": "e_tri"
+   },
+   {
+    "de": "m_chk",
+    "a": "e_tri"
+   },
+   {
+    "de": "o_mec",
+    "a": "e_tri"
+   },
+   {
+    "de": "o_pic",
+    "a": "e_tri"
+   },
+   {
+    "de": "e_tri",
+    "a": "x_perd"
+   }
+  ],
+  "grupos": {
+   "calcio": "Calcio y su horario",
+   "bic": "Bicarbonato",
+   "huevo": "Edad, huevo y estirpe",
+   "sanidad": "Enfermedades",
+   "ruta": "Estrés y ruta del huevo"
+  },
+  "noFunciona": [
+   [
+    "Subir el Ca a 5,5 % o escalonarlo",
+    "No frena la caída con la edad; el exceso da depósitos granulares (FEDNA)"
+   ],
+   [
+    "Preferir conchuela a una caliza local pura",
+    "Rinden igual con el mismo tamaño de partícula"
+   ],
+   [
+    "Esperar que la muda lo resuelva",
+    "La mejora de la cáscara es transitoria"
+   ]
+  ],
+  "ventanas": {
+   "titulo": "Edades con más riesgo",
+   "desde": 16,
+   "hasta": 80,
+   "tramos": [
+    {
+     "desde": 60,
+     "hasta": 80,
+     "fuerte": true
+    }
+   ],
+   "marcas": [
+    16,
+    30,
+    60,
+    70,
+    80
+   ],
+   "nota": "La cáscara se debilita con la edad y sobre 70 semanas la caída es inevitable. La descalcificación por prepostura prolongada ocurre al inicio, pero se ve al final."
+  },
+  "medidas": [
+   {
+    "id": "p1",
+    "titulo": "Calcio en su nivel",
+    "actua": [
+     "o_nivel"
+    ],
+    "puntos": [
+     "3,5–4,5 % según edad; > 4 % al final del ciclo",
+     "Sin pasar de ~4,5 %: subir más no frena la caída"
+    ],
+    "fuentes": [
+     "attia-2020",
+     "fedna-2018-ponedoras",
+     "bain-2016"
+    ]
+   },
+   {
+    "id": "p2",
+    "titulo": "Partícula gruesa y Ca de la tarde",
+    "actua": [
+     "o_part",
+     "m_can"
+    ],
+    "puntos": [
+     "50–75 % del carbonato en 2–4 mm",
+     "O 3–4 g de caliza gruesa por ave en la tarde",
+     "Caliza local pura sirve igual que conchuela"
+    ],
+    "fuentes": [
+     "hy-line-2016-granulometria",
+     "saunders-blades-2009",
+     "metabolismo-calcio-fosforo"
+    ]
+   },
+   {
+    "id": "p3",
+    "titulo": "Cambiar a postura por % de postura",
+    "actua": [
+     "o_nivel"
+    ],
+    "puntos": [
+     "No seguir con prepostura con más de 20–30 % de postura",
+     "El daño de la descalcificación aparece al final del ciclo"
+    ],
+    "fuentes": [
+     "fedna-2018-ponedoras"
+    ]
+   },
+   {
+    "id": "p4",
+    "titulo": "P y vit. D3 en su punto",
+    "actua": [
+     "o_pvd"
+    ],
+    "puntos": [
+     "Evitar el exceso y el déficit prolongado de P",
+     "Cuidar el hígado (hígado graso)"
+    ],
+    "fuentes": [
+     "metabolismo-calcio-fosforo"
+    ]
+   },
+   {
+    "id": "p5",
+    "titulo": "Controlar el tamaño del huevo",
+    "actua": [
+     "o_tam",
+     "m_dil"
+    ],
+    "puntos": [
+     "Energía, Met y peso corporal al final del ciclo",
+     "Harina antes que pellet"
+    ],
+    "fuentes": [
+     "yenice-2025",
+     "yuri-2025",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "p6",
+    "titulo": "Calor, cloro y agua",
+    "actua": [
+     "o_calor",
+     "o_cl",
+     "m_bic"
+    ],
+    "puntos": [
+     "Ventilación y agua fresca",
+     "Cl ~0,14–0,15 % con NaHCO₃ en vez de parte de la sal",
+     "Analizar Na y Cl del agua"
+    ],
+    "fuentes": [
+     "fu-2021",
+     "kim-2025-coolwater",
+     "calidad-agua-ponedoras"
+    ]
+   },
+   {
+    "id": "p7",
+    "titulo": "Zn y Mn adecuados",
+    "actua": [
+     "o_zn"
+    ],
+    "puntos": [
+     "Los orgánicos no siempre muestran mejora"
+    ],
+    "fuentes": [
+     "hynd-2019-cap14",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "p8",
+    "titulo": "Sanidad",
+    "actua": [
+     "o_inf",
+     "o_ms",
+     "m_gla"
+    ],
+    "puntos": [
+     "Vacunación de IB y EDS; control de MS",
+     "Serología si la cáscara viene pálida o con caída de postura"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "adenovirus-aviar",
+     "mycoplasma-synoviae"
+    ]
+   },
+   {
+    "id": "p9",
+    "titulo": "Ruta del huevo",
+    "actua": [
+     "o_mec",
+     "o_pic"
+    ],
+    "puntos": [
+     "Revisar jaulas, nidos con cama y cinta lenta y continua",
+     "Recoger al menos 2 veces al día"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "defectos-huevo-cascara-senales"
+    ]
+   },
+   {
+    "id": "p10",
+    "titulo": "Medir la cáscara cada mes",
+    "actua": [
+     "e_deb"
+    ],
+    "puntos": [
+     "Gravedad específica o resistencia por edad",
+     "Detecta la caída antes que el reclamo del comprador"
+    ],
+    "fuentes": [
+     "calidad-huevo",
+     "bestman-2020"
+    ]
+   }
+  ],
+  "notaMedidas": "Las medidas de calcio y bicarbonato cortan la cáscara débil; las de la ruta del huevo, el daño mecánico."
+ },
+ "brote": {
+  "confirmar": [
+   "Separar **cáscara débil** (repartida, gravedad específica baja) de **daño después de la puesta** (grietas recientes, concentradas en un punto).",
+   "Comparar con la referencia: grietas 1–5 % de la producción."
+  ],
+  "tipos": [
+   {
+    "id": "debil",
+    "titulo": "Cáscara débil",
+    "pista": "Repartida en el lote, GE baja, se quiebran con poco."
+   },
+   {
+    "id": "mecanico",
+    "titulo": "Daño mecánico",
+    "pista": "Grietas recientes, concentradas en jaulas, nidos o cinta."
+   }
+  ],
+  "hoy": [
+   "Medir la gravedad específica de 30 huevos",
+   "Marcar dónde aparecen los trizados (jaula, nido, punto de la cinta)",
+   "Recoger al menos 2 veces al día",
+   "Revisar cinta: velocidad, topes, pendientes",
+   "Quebrar huevos y mirar la clara"
+  ],
+  "notaHoy": "Sirven para cualquier causa. No subir el Ca por sobre 4,5 % antes de saber la causa.",
+  "ventanas": [
+   {
+    "id": "ini",
+    "titulo": "Inicio y subida",
+    "rango": "< 30 sem",
+    "hasta": 30
+   },
+   {
+    "id": "med",
+    "titulo": "Pico y mitad",
+    "rango": "30–60 sem",
+    "hasta": 60
+   },
+   {
+    "id": "fin",
+    "titulo": "Final del ciclo",
+    "rango": "≥ 60 sem",
+    "hasta": null
+   }
+  ],
+  "notaVentanas": "Edad del lote cuando subieron los trizados.",
+  "hipotesis": [
+   {
+    "id": "H1",
+    "titulo": "Falta Ca en la noche (nivel, partícula, horario)",
+    "peso": {
+     "ini": 1,
+     "med": 2,
+     "fin": 3
+    },
+    "pesoTipo": {
+     "debil": 3,
+     "mecanico": 0
+    },
+    "nodos": [
+     "o_nivel",
+     "o_part",
+     "m_can"
+    ],
+    "verificar": [
+     "Ca del alimento analizado y % granular",
+     "Partícula: 2–4 mm, fracción > 3 mm",
+     "Horario de entrega del alimento y de la caliza"
+    ],
+    "hacer": [
+     "Ca 3,5–4,5 % según edad",
+     "Partícula gruesa o caliza en la tarde"
+    ],
+    "fuentes": [
+     "attia-2020",
+     "hy-line-2016-granulometria",
+     "fedna-2018-ponedoras"
+    ]
+   },
+   {
+    "id": "H2",
+    "titulo": "Descalcificación por prepostura prolongada",
+    "peso": {
+     "ini": 0,
+     "med": 1,
+     "fin": 3
+    },
+    "pesoTipo": {
+     "debil": 3,
+     "mecanico": 0
+    },
+    "nodos": [
+     "o_nivel"
+    ],
+    "verificar": [
+     "¿Con qué % de postura se cambió a pienso de postura?",
+     "Cáscara débil que aparece al final, sin otra causa"
+    ],
+    "hacer": [
+     "En el próximo lote, cambiar por % de postura, no por edad"
+    ],
+    "fuentes": [
+     "fedna-2018-ponedoras"
+    ]
+   },
+   {
+    "id": "H3",
+    "titulo": "Falta bicarbonato (calor, cloro, agua salina, Zn)",
+    "peso": {
+     "ini": 1,
+     "med": 2,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "debil": 3,
+     "mecanico": 0
+    },
+    "nodos": [
+     "o_calor",
+     "o_cl",
+     "o_zn",
+     "m_bic"
+    ],
+    "verificar": [
+     "Temperatura y jadeo en las semanas previas",
+     "Cl del alimento",
+     "Na y Cl del agua"
+    ],
+    "hacer": [
+     "Agua fresca, ventilación",
+     "Cl ~0,15 % con NaHCO₃"
+    ],
+    "fuentes": [
+     "fu-2021",
+     "kim-2025-coolwater",
+     "roberts-2019-manual"
+    ]
+   },
+   {
+    "id": "H4",
+    "titulo": "Huevo demasiado grande para el Ca",
+    "peso": {
+     "ini": 0,
+     "med": 1,
+     "fin": 3
+    },
+    "pesoTipo": {
+     "debil": 3,
+     "mecanico": 0
+    },
+    "nodos": [
+     "o_edad",
+     "o_tam",
+     "m_dil"
+    ],
+    "verificar": [
+     "Peso del huevo frente a la curva de la línea",
+     "Edad del lote"
+    ],
+    "hacer": [
+     "Controlar energía, Met y peso corporal"
+    ],
+    "fuentes": [
+     "yenice-2025",
+     "roberts-2004"
+    ]
+   },
+   {
+    "id": "H5",
+    "titulo": "Enfermedad del oviducto (IB, EDS, Newcastle, MS)",
+    "peso": {
+     "ini": 2,
+     "med": 3,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "debil": 3,
+     "mecanico": 0
+    },
+    "nodos": [
+     "o_inf",
+     "o_ms",
+     "m_gla"
+    ],
+    "verificar": [
+     "Cáscara pálida, clara acuosa o caída de postura",
+     "Ápice translúcido (MS)",
+     "Historial de vacunación; serología pareada"
+    ],
+    "hacer": [
+     "Ajustar vacunación con el laboratorio"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "adenovirus-aviar",
+     "mycoplasma-synoviae"
+    ]
+   },
+   {
+    "id": "H6",
+    "titulo": "Daño después de la puesta",
+    "peso": {
+     "ini": 1,
+     "med": 1,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "debil": 0,
+     "mecanico": 3
+    },
+    "nodos": [
+     "o_mec"
+    ],
+    "verificar": [
+     "Grietas finas y limpias (recientes)",
+     "Concentradas en ciertas jaulas, nidos o puntos de la cinta",
+     "Frecuencia de recolección"
+    ],
+    "hacer": [
+     "Reparar jaulas, cama de nidos, topes y velocidad de la cinta",
+     "Recoger ≥ 2 veces al día"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "abrahamsson-1997"
+    ]
+   },
+   {
+    "id": "H7",
+    "titulo": "Picaje de huevos",
+    "peso": {
+     "ini": 2,
+     "med": 1,
+     "fin": 1
+    },
+    "pesoTipo": {
+     "debil": 1,
+     "mecanico": 3
+    },
+    "nodos": [
+     "o_pic"
+    ],
+    "verificar": [
+     "Yema en la cáscara, huevos picados",
+     "Si es reciente, Ca de fondo"
+    ],
+    "hacer": [
+     "Recoger seguido; revisar Ca"
+    ],
+    "fuentes": [
+     "bestman-2020",
+     "tsoi-2025"
+    ]
+   },
+   {
+    "id": "H8",
+    "titulo": "Estrés y body-check",
+    "peso": {
+     "ini": 1,
+     "med": 1,
+     "fin": 2
+    },
+    "pesoTipo": {
+     "debil": 2,
+     "mecanico": 1
+    },
+    "nodos": [
+     "o_est",
+     "m_chk"
+    ],
+    "verificar": [
+     "Reborde sobre la grieta",
+     "Sustos, manejo o densidad alta"
+    ],
+    "hacer": [
+     "Identificar el estresor; espacio"
+    ],
+    "fuentes": [
+     "roberts-2004",
+     "roberts-2019-manual"
+    ]
+   }
+  ],
+  "pistas": [
+   {
+    "grupo": "Al mirar las grietas",
+    "pistas": [
+     {
+      "id": "finas",
+      "texto": "Grietas finas y limpias (recientes)",
+      "apunta": {
+       "H6": 3
+      }
+     },
+     {
+      "id": "gruesas",
+      "texto": "Grietas gruesas o sucias (de varios días)",
+      "apunta": {
+       "H8": 1,
+       "H1": 1
+      }
+     },
+     {
+      "id": "concentradas",
+      "texto": "Concentradas en ciertas jaulas, nidos o un punto de la cinta",
+      "apunta": {
+       "H6": 3,
+       "H7": 1
+      }
+     },
+     {
+      "id": "repartidas",
+      "texto": "Repartidas en todo el lote",
+      "apunta": {
+       "H1": 1,
+       "H3": 1,
+       "H4": 1,
+       "H5": 1
+      }
+     },
+     {
+      "id": "reborde",
+      "texto": "Reborde sobre la grieta",
+      "apunta": {
+       "H8": 3
+      }
+     },
+     {
+      "id": "picados",
+      "texto": "Yema en la cáscara o huevos picados",
+      "apunta": {
+       "H7": 3
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Al medir y quebrar",
+    "pistas": [
+     {
+      "id": "ge_baja",
+      "texto": "Gravedad específica < 1,080 en una muestra",
+      "apunta": {
+       "H1": 2,
+       "H2": 1,
+       "H3": 2,
+       "H4": 2,
+       "H5": 1
+      }
+     },
+     {
+      "id": "grande",
+      "texto": "Huevo sobre la curva de peso",
+      "apunta": {
+       "H4": 3
+      }
+     },
+     {
+      "id": "palida",
+      "texto": "Cáscara pálida, clara acuosa o caída de postura",
+      "apunta": {
+       "H5": 3
+      }
+     },
+     {
+      "id": "apice",
+      "texto": "Ápice translúcido",
+      "apunta": {
+       "H5": 2
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Historia del lote",
+    "pistas": [
+     {
+      "id": "prepostura",
+      "texto": "Siguió con prepostura con > 20 % de postura",
+      "apunta": {
+       "H2": 3
+      }
+     },
+     {
+      "id": "ca_fino",
+      "texto": "Ca solo fino o sin caliza gruesa",
+      "apunta": {
+       "H1": 3
+      }
+     },
+     {
+      "id": "cambio",
+      "texto": "Cambio de alimento o de proveedor",
+      "apunta": {
+       "H1": 2,
+       "H3": 1
+      }
+     },
+     {
+      "id": "calor",
+      "texto": "Días de calor o jadeo",
+      "apunta": {
+       "H3": 3
+      }
+     },
+     {
+      "id": "pozo",
+      "texto": "Agua de pozo sin análisis",
+      "apunta": {
+       "H3": 2
+      }
+     },
+     {
+      "id": "vacuna",
+      "texto": "Vacunación o enfermedad reciente",
+      "apunta": {
+       "H5": 2,
+       "H8": 1
+      }
+     },
+     {
+      "id": "recoleccion",
+      "texto": "Recolección una vez al día",
+      "apunta": {
+       "H6": 2,
+       "H7": 1
+      }
+     }
+    ]
+   }
+  ],
+  "respuestas": [
+   {
+    "id": "r_ca",
+    "titulo": "Se subió el calcio",
+    "nota": "Por sobre ~4,5 % no frena la caída con la edad; el exceso da depósitos granulares en la cáscara (FEDNA). Lo que rinde es la partícula y la hora.",
+    "fuentes": [
+     "bain-2016",
+     "roberts-2004",
+     "fedna-2018-ponedoras"
+    ]
+   },
+   {
+    "id": "r_concha",
+    "titulo": "Se cambió caliza por conchuela",
+    "nota": "Una caliza local pura (≥ 93 %) del mismo tamaño rinde igual.",
+    "fuentes": [
+     "saunders-blades-2009"
+    ]
+   }
+  ],
+  "notaPuntaje": "⚠️ Los pesos son razonamiento propio, a partir de la tabla «Primero: ¿la cáscara es débil o se rompió afuera?» de la wiki. Es orientativo, no una probabilidad.",
+  "pedir": [
+   "Análisis del alimento: Ca, P y granulometría del carbonato",
+   "Análisis de agua (Na, Cl)",
+   "Serología pareada si hay cáscara pálida o caída de postura"
+  ],
+  "seguir": [
+   "% de trizados por semana y edad",
+   "Gravedad específica mensual"
+  ],
+  "ejemplo": {
+   "semanas": 68,
+   "pistas": [
+    "repartidas",
+    "ge_baja",
+    "grande",
+    "ca_fino"
+   ],
+   "texto": "lote de 68 semanas con trizados repartidos, huevo grande y Ca solo fino"
+  }
+ },
+ "fuentes": [
+  {
+   "id": "bestman-2020",
+   "cita": "Layer Signals: A Practical Guide to Layer Focused Management (Cap. 3–4)",
+   "wiki": "fuente-bestman-2020"
+  },
+  {
+   "id": "roberts-2019-manual",
+   "cita": "Roberts 2019 — Egg Quality Reference Manual (Australian Eggs)",
+   "wiki": "fuente-roberts-2019-manual"
+  },
+  {
+   "id": "roberts-2004",
+   "cita": "Roberts 2004 — Factores que afectan la calidad interna del huevo y de la cáscara (revisión)",
+   "wiki": "fuente-roberts-2004"
+  },
+  {
+   "id": "dunkley-uga-c1255",
+   "cita": "Dunkley (UGA) — A Dozen Egg Abnormalities, Circular 1255",
+   "wiki": "fuente-dunkley-uga-c1255"
+  },
+  {
+   "id": "fedna-2018-ponedoras",
+   "cita": "FEDNA 2018 — Gallinas ponedoras (Normas FEDNA Avicultura, 2ª ed., bloque E)",
+   "wiki": "fuente-fedna-2018-ponedoras"
+  },
+  {
+   "id": "bain-2016",
+   "cita": "Bain, Nys & Dunn 2016 — Persistency in lay and egg quality in longer laying cycles",
+   "wiki": "fuente-bain-2016"
+  },
+  {
+   "id": "saunders-blades-2009",
+   "cita": "Fuente: Saunders-Blades et al. 2009 — Ca source and particle size, production performance and bone quality of laying hens",
+   "wiki": "fuente-saunders-blades-2009"
+  },
+  {
+   "id": "attia-2020",
+   "cita": "Attia et al. 2020 — Calcium and Cholecalciferol in Late-Phase Laying Hens",
+   "wiki": "fuente-attia-2020"
+  },
+  {
+   "id": "hy-line-2016-granulometria",
+   "cita": "Hy-Line 2016 — Granulometría del alimento y tamaño de partícula en ponedoras",
+   "wiki": "fuente-hy-line-2016-granulometria"
+  },
+  {
+   "id": "akter-2025",
+   "cita": "Akter et al. 2025 — Suplementación de calcio y vitamina D en el agua de la tarde: un enfoque dirigido para mejorar la nutrición de la gallina ponedora (Animals 15:720)",
+   "wiki": "fuente-akter-2025"
+  },
+  {
+   "id": "yenice-2025",
+   "cita": "Yenice et al. 2025 — Particle size and feed form in laying hens (Poultry Science)",
+   "wiki": "fuente-yenice-2025"
+  },
+  {
+   "id": "yuri-2025",
+   "cita": "Yuri et al. 2025 — Forma física, sistema de alimentación y EM en ponedoras semipesadas",
+   "wiki": "fuente-yuri-2025"
+  },
+  {
+   "id": "fu-2021",
+   "cita": "Fu et al. 2021 — Reemplazo parcial de NaCl por NaHCO₃ o Na₂SO₄ en ponedoras: postura, cáscara y ultraestructura",
+   "wiki": "fuente-fu-2021"
+  },
+  {
+   "id": "hynd-2019-cap14",
+   "cita": "Hynd 2019 Cap. 14 — Nutrición de aves de corral",
+   "wiki": "fuente-hynd-2019-cap14"
+  },
+  {
+   "id": "kim-2025-coolwater",
+   "cita": "Efectos del agua fría en ponedoras bajo estrés calórico — Kim et al. 2025",
+   "wiki": "fuente-kim-2025-coolwater"
+  },
+  {
+   "id": "dunets-2018",
+   "cita": "Dunets & Slivinska 2018 — Sindromática clínica de ponedoras Lohmann Brown en condiciones de granja (Sci Messenger LNUVMB)",
+   "wiki": "fuente-dunets-2018"
+  },
+  {
+   "id": "tsoi-2025",
+   "cita": "Tsoi et al. 2025 — Perfil diagnóstico postmortem de hipocalcemia en ponedoras (Avian Diseases 69)",
+   "wiki": "fuente-tsoi-2025"
+  },
+  {
+   "id": "abrahamsson-1997",
+   "cita": "Abrahamsson & Tauson 1997 — Furnished cages with 5–8 hens: production, health and facility use (Acta Agric. Scand. 47)",
+   "wiki": "fuente-abrahamsson-1997"
+  },
+  {
+   "id": "solomon-2010",
+   "cita": "Fuente: Solomon 2010 — The eggshell: strength, structure and function",
+   "wiki": "fuente-solomon-2010"
+  },
+  {
+   "id": "chousalkar-2007",
+   "cita": "Chousalkar & Roberts 2007 — IBV en regiones formadoras de cáscara del oviducto (ultraestructura)",
+   "wiki": "fuente-chousalkar-2007"
+  },
+  {
+   "id": "samiullah-2016",
+   "cita": "Samiullah et al. 2016 — IBV y color de cáscara marrón (Australia)",
+   "wiki": "fuente-samiullah-2016"
+  },
+  {
+   "id": "metabolismo-calcio-fosforo",
+   "cita": "Wiki AviVet — Metabolismo de calcio y fósforo en la gallina ponedora",
+   "wiki": "metabolismo-calcio-fosforo"
+  },
+  {
+   "id": "calidad-huevo",
+   "cita": "Wiki AviVet — Calidad de huevo",
+   "wiki": "calidad-huevo"
+  },
+  {
+   "id": "defectos-huevo-cascara-senales",
+   "cita": "Wiki AviVet — Defectos del huevo y de la cáscara como señal — causa probable y dónde mirar",
+   "wiki": "defectos-huevo-cascara-senales"
+  },
+  {
+   "id": "estres-calorico",
+   "cita": "Wiki AviVet — Estrés calórico en gallinas ponedoras",
+   "wiki": "estres-calorico"
+  },
+  {
+   "id": "calidad-agua-ponedoras",
+   "cita": "Wiki AviVet — Calidad y manejo del agua en gallinas ponedoras",
+   "wiki": "calidad-agua-ponedoras"
+  },
+  {
+   "id": "adenovirus-aviar",
+   "cita": "Wiki AviVet — Adenovirus aviar — IBH, HPS, GEU, EDS'76, THE, MSD",
+   "wiki": "adenovirus-aviar"
+  },
+  {
+   "id": "mycoplasma-synoviae",
+   "cita": "Wiki AviVet — Mycoplasma synoviae",
+   "wiki": "mycoplasma-synoviae"
+  },
+  {
+   "id": "estructura-cascara",
+   "cita": "Wiki AviVet — Estructura y ultraestructura de la cáscara de huevo",
+   "wiki": "estructura-cascara"
+  },
+  {
+   "id": "red-causal-cascara-delgada-trizado",
+   "cita": "Wiki AviVet — Red causal de la cáscara delgada y el huevo trizado en ponedoras",
+   "wiki": "red-causal-cascara-delgada-trizado"
+  }
+ ],
+ "notaFuentes": "Los vínculos de calcio, calor, cloro y dilución vienen de ensayos (Attia 2020, Fu 2021, Kim 2025, Yenice 2025) y normas (FEDNA). Zn, micotoxinas y P vienen de libros y manuales. La tabla para leer un brote y los pesos del árbol son razonamiento propio."
+}

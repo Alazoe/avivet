@@ -2,13 +2,13 @@
  "id": "cascara",
  "titulo": "Cáscara deforme y rugosa",
  "especie": "Ponedora comercial",
- "resumen": "Cuatro vías: **epitelio de la glándula de la cáscara dañado** (IB, Newcastle, *M. synoviae*), **huevo retenido en el útero** (estrés, hacinamiento, nido), **dos huevos a la vez o grieta recalcificada** (luz, inicio de postura, estrés de la tarde) y **calcificación desordenada** (edad, herencia, agua, alimento). El exceso de calcio solo da calcio extra en la superficie, según manuales.",
+ "resumen": "Cuatro vías: **epitelio de la glándula de la cáscara dañado** (IB, Newcastle, *M. synoviae*), **huevo retenido en el útero** (estrés, hacinamiento, nido), **dos huevos a la vez o grieta recalcificada** (luz, inicio de postura, estrés de la tarde) y **calcificación desordenada** (edad, herencia, agua, alimento). El exceso de calcio, según manuales y FEDNA (sin ensayo), da calcio extra en la superficie y depósitos granulares.",
  "wiki": [
   "red-causal-cascara-deforme-rugosa",
   "defectos-huevo-cascara-senales",
   "estructura-cascara"
  ],
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "red": {
   "intro": {
    "titulo": "Cuatro vías hacia la cáscara deforme o rugosa",
@@ -236,14 +236,15 @@
     "tipo": "o",
     "texto": [
      "Exceso de Ca o vit. D",
-     "(solo manuales)"
+     "(manuales y FEDNA, sin ensayo)"
     ],
-    "detalle": "Los manuales lo ligan a **calcio extra en la superficie** (depósitos, moteado, huevos lila), **no** a cáscara lija, arrugada ni deformada. Sin ensayo ni niveles. Subir el Ca por sobre lo adecuado no da beneficio.",
+    "detalle": "Los manuales lo ligan a **calcio extra en la superficie** (depósitos, moteado, huevos lila) y FEDNA a **depósitos calcáreos de tipo granular**, parecidos a los granos de la cáscara rugosa. Ninguna fuente lo liga a arrugas ni deformación. Sin ensayo ni niveles. Subir el Ca por sobre lo adecuado no da beneficio.",
     "fuentes": [
      "roberts-2019-manual",
      "dunkley-uga-c1255",
      "roberts-2004",
-     "metabolismo-calcio-fosforo"
+     "metabolismo-calcio-fosforo",
+     "fedna-2018-ponedoras"
     ],
     "grupo": "medio",
     "evidencia": "C",
@@ -535,6 +536,11 @@
    {
     "de": "e_sup",
     "a": "x_segunda"
+   },
+   {
+    "de": "o_exca",
+    "a": "e_rug",
+    "tipo": "discutida"
    }
   ],
   "grupos": {
@@ -546,7 +552,7 @@
   "noFunciona": [
    [
     "Subir el calcio para corregir la cáscara lija o arrugada",
-    "Ninguna fuente liga el Ca a esos defectos; subirlo por sobre lo adecuado no da beneficio (Roberts 2004) y el exceso, según manuales, da calcio extra en la superficie."
+    "Ninguna fuente liga el Ca a arrugas ni deformación; subirlo por sobre lo adecuado no da beneficio (Roberts 2004) y el exceso, según manuales y FEDNA, da calcio extra en la superficie y depósitos granulares."
    ],
    [
     "Concluir IB con pocos huevos rugosos",
@@ -1233,11 +1239,12 @@
    {
     "id": "r_ca",
     "titulo": "Se subió el calcio",
-    "nota": "Subirlo por sobre lo adecuado no da beneficio; según manuales, el exceso da calcio extra en la superficie, no corrige la lija ni las arrugas.",
+    "nota": "Subirlo por sobre lo adecuado no da beneficio; según manuales y FEDNA, el exceso da calcio extra en la superficie y depósitos granulares, y no corrige la lija ni las arrugas.",
     "fuentes": [
      "roberts-2004",
      "roberts-2019-manual",
-     "dunkley-uga-c1255"
+     "dunkley-uga-c1255",
+     "fedna-2018-ponedoras"
     ]
    },
    {
@@ -1396,7 +1403,12 @@
    "id": "metabolismo-calcio-fosforo",
    "cita": "Wiki AviVet — Metabolismo de calcio y fósforo en la gallina ponedora",
    "wiki": "metabolismo-calcio-fosforo"
+  },
+  {
+   "id": "fedna-2018-ponedoras",
+   "cita": "FEDNA 2018 — Gallinas ponedoras (Normas FEDNA Avicultura, 2ª ed., bloque E)",
+   "wiki": "fuente-fedna-2018-ponedoras"
   }
  ],
- "notaFuentes": "Las enfermedades tienen ensayos (IB: De Wit 2020; MS: Kursa 2019). El estrés, la retención y la ovulación doble vienen de libros y revisiones. El exceso de Ca o vit. D y el agua salina como causa de un tipo de defecto están solo en manuales. EDS: fuentes en contradicción. La tasa de fondo (~3 %) es un cálculo propio con un ensayo de 30 aves."
+ "notaFuentes": "Las enfermedades tienen ensayos (IB: De Wit 2020; MS: Kursa 2019). El estrés, la retención y la ovulación doble vienen de libros y revisiones. El exceso de Ca o vit. D y el agua salina como causa de un tipo de defecto están solo en manuales y en FEDNA (normas), sin ensayo. EDS: fuentes en contradicción. La tasa de fondo (~3 %) es un cálculo propio con un ensayo de 30 aves."
 }

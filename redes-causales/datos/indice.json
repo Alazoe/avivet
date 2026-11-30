@@ -42,6 +42,12 @@
    "titulo": "Huevos de piso",
    "corto": "Huevos de piso",
    "estado": "listo"
+  },
+  {
+   "id": "trizado",
+   "titulo": "Cáscara delgada y huevo trizado",
+   "corto": "Huevo trizado",
+   "estado": "listo"
   }
  ],
  "relaciones": [
@@ -104,6 +110,16 @@
    "de": "piso",
    "a": "picaje",
    "texto": "Fuera del nido la cloaca queda a la vista"
+  },
+  {
+   "de": "postura",
+   "a": "trizado",
+   "texto": "El huevo grande reparte el mismo Ca en más superficie"
+  },
+  {
+   "de": "cascara",
+   "a": "trizado",
+   "texto": "La IB y M. synoviae dañan la glándula: forma y resistencia"
   }
  ]
 }
