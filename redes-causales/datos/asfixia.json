@@ -1,0 +1,1249 @@
+{
+ "id": "asfixia",
+ "titulo": "Asfixia por amontonamiento",
+ "especie": "Ponedora sin jaula",
+ "resumen": "Todos los lotes se amontonan; algunas pilas matan. Tres tipos: **en el nido**, **pánico** y **recurrente**. El miedo los une; grit o grano en la cama, agua ≥ 2 L/kg y rondas frecuentes protegen. En el sur pesa la humedad con lluvia (HR 3,7).",
+ "wiki": [
+  "red-causal-asfixia",
+  "amontonamiento"
+ ],
+ "actualizado": "2026-12-01",
+ "red": {
+  "intro": {
+   "titulo": "Todos se amontonan; algunas pilas matan",
+   "texto": "Tres tipos: **en el nido** (nidación gregaria), **pánico** (estímulo súbito) y **recurrente** (hábito a la misma hora y lugar). El **miedo** los une. Grit o grano en la cama, agua suficiente y rondas frecuentes son lo que más protege. Toque un nodo para ver el detalle y las fuentes."
+  },
+  "nodos": [
+   {
+    "id": "o_nidos",
+    "tipo": "o",
+    "texto": [
+     "Nidos insuficientes, mal",
+     "diseñados o sin referencias"
+    ],
+    "detalle": "Una gallina en el nido atrae a otras aunque haya nidos vacíos (nidación gregaria). Sin referencias visibles se concentran en los extremos de las filas. El modelo de nido y la raza pesada predijeron más asfixia en el nido.",
+    "fuentes": [
+     "rayner-2016"
+    ],
+    "grupo": "nido",
+    "factor": "ambiente",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_inicio",
+    "tipo": "o",
+    "texto": [
+     "Inicio de postura (20–28 sem)"
+    ],
+    "detalle": "La motivación por el nido se activa por primera vez. Edad más frecuente del último evento en el nido: 20–28 semanas.",
+    "fuentes": [
+     "barrett-2014",
+     "turner-hendrix-sf"
+    ],
+    "grupo": "nido",
+    "problema": "inicio-postura",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_piso",
+    "tipo": "o",
+    "texto": [
+     "Huevos de piso"
+    ],
+    "detalle": "Los huevos de piso agrupan aves: asfixia, estrés y picaje.",
+    "fuentes": [
+     "glatz-runge-2017-cap4"
+    ],
+    "grupo": "nido",
+    "problema": "piso",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_susto",
+    "tipo": "o",
+    "texto": [
+     "Depredador, ruido o manejo",
+     "súbito"
+    ],
+    "detalle": "El estímulo activa la huida en masa; las aves más lentas o junto a muros y esquinas quedan abajo. El pánico mata más aves por evento que el de nido.",
+    "fuentes": [
+     "rayner-2016",
+     "mazocco-2024",
+     "barrett-2014"
+    ],
+    "grupo": "disp",
+    "factor": "ambiente",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_sol",
+    "tipo": "o",
+    "texto": [
+     "Manchas de sol, contraste de",
+     "luz, aperturas laterales"
+    ],
+    "detalle": "Usar el range en día soleado aumentó pánico y recurrente (P < 0,001): las manchas de sol y el contraste al entrar o salir funcionan como un depredador aéreo. Las aperturas laterales atraen y dan corriente.",
+    "fuentes": [
+     "rayner-2016",
+     "turner-hendrix-sf"
+    ],
+    "grupo": "disp",
+    "factor": "luz",
+    "evidencia": "B",
+    "cifras": [
+     "Range en día soleado: P < 0,001"
+    ]
+   },
+   {
+    "id": "o_trampa",
+    "tipo": "o",
+    "texto": [
+     "Trampillas que se abren tarde"
+    ],
+    "detalle": "Si se retrasa la salida a la hora habitual, las aves esperan frente a las trampillas y se amontonan.",
+    "fuentes": [
+     "mazocco-2024"
+    ],
+    "grupo": "disp",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_comed",
+    "tipo": "o",
+    "texto": [
+     "Competencia por comederos",
+     "en la tarde"
+    ],
+    "detalle": "2–3 h antes de la oscuridad hay peak de demanda; con poco espacio o tiempo, estrés agudo.",
+    "fuentes": [
+     "mazocco-2024"
+    ],
+    "grupo": "disp",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_recria",
+    "tipo": "o",
+    "texto": [
+     "Recría pobre, estrés temprano"
+    ],
+    "detalle": "Enriquecimiento, luz alta y estrés temprano programan el miedo del adulto. Probado para picaje; para amontonamiento es hipótesis.",
+    "fuentes": [
+     "gray-2020",
+     "mazocco-2024"
+    ],
+    "grupo": "lote",
+    "factor": "recria",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_esteril",
+    "tipo": "o",
+    "texto": [
+     "Galpón sin enriquecimiento"
+    ],
+    "detalle": "Sin estímulos, las aves se fijan en las vecinas y reaccionan en grupo. Pero un galpón enriquecido tuvo amontonamiento recurrente extremo: ayuda, no garantiza.",
+    "fuentes": [
+     "mazocco-2024",
+     "herbert-2021"
+    ],
+    "grupo": "lote",
+    "evidencia": "C"
+   },
+   {
+    "id": "o_clima",
+    "tipo": "o",
+    "texto": [
+     "Humedad ≥ 70 % con lluvia;",
+     "10–27 °C"
+    ],
+    "detalle": "Humedad ≥ 70 % con lluvia: HR 3,7 adentro y 2,0 afuera. Temperatura exterior 10–27 °C frente a < 10 °C: HR 2,5. Más amontonamiento en verano. En el sur de Chile esa humedad con lluvia es la norma.",
+    "fuentes": [
+     "chowdhury-2025",
+     "armstrong-2023"
+    ],
+    "grupo": "amb",
+    "evidencia": "B",
+    "cifras": [
+     "Humedad + lluvia: HR 3,7",
+     "10–27 °C: HR 2,5"
+    ]
+   },
+   {
+    "id": "o_agua",
+    "tipo": "o",
+    "texto": [
+     "Agua < 2 L por kg de alimento"
+    ],
+    "detalle": "Agua:alimento ≥ 2 protegió (HR 0,81 adentro, 0,85 afuera); la hipótesis es que reparte a las aves alrededor de los bebederos.",
+    "fuentes": [
+     "chowdhury-2025"
+    ],
+    "grupo": "amb",
+    "evidencia": "B",
+    "cifras": [
+     "≥ 2 L/kg: HR 0,81–0,85"
+    ]
+   },
+   {
+    "id": "o_estruc",
+    "tipo": "o",
+    "texto": [
+     "Aviario, esquinas, lote",
+     "grande"
+    ],
+    "detalle": "Aviario frente a piso plano: HR 4,0 de asfixia adentro (Hendrix lo considera protector: contradicción). Lotes > 12.000 hacen pilas más grandes. Esquinas y muros concentran las muertes.",
+    "fuentes": [
+     "chowdhury-2025",
+     "armstrong-2023",
+     "turner-hendrix-sf"
+    ],
+    "grupo": "amb",
+    "evidencia": "B"
+   },
+   {
+    "id": "o_rondas",
+    "tipo": "o",
+    "texto": [
+     "Pocas rondas, ruta fija"
+    ],
+    "detalle": "≤ 2 rondas/día frente a ≥ 4: HR 1,24 afuera. Las pilas recurrentes se formaban cuando había menos personal (mediodía).",
+    "fuentes": [
+     "chowdhury-2025",
+     "herbert-2021"
+    ],
+    "grupo": "amb",
+    "evidencia": "B"
+   },
+   {
+    "id": "p_grit",
+    "tipo": "p",
+    "texto": [
+     "Grit o grano en la cama",
+     "(protector)"
+    ],
+    "detalle": "Grit o grano suelto en la cama redujo pánico y recurrente (P < 0,001); sin efecto en el de nido. Mantiene a las aves forrajeando y repartidas.",
+    "fuentes": [
+     "rayner-2016"
+    ],
+    "grupo": "prot",
+    "evidencia": "B"
+   },
+   {
+    "id": "p_sombra",
+    "tipo": "p",
+    "texto": [
+     "Sombra y veranda",
+     "(protector)"
+    ],
+    "detalle": "Veranda en las trampillas y sombra difusa en el range bajan el contraste de luz.",
+    "fuentes": [
+     "rayner-2016"
+    ],
+    "grupo": "prot",
+    "evidencia": "C"
+   },
+   {
+    "id": "m_greg",
+    "tipo": "m",
+    "texto": [
+     "Nidación gregaria: muchas",
+     "en pocos nidos"
+    ],
+    "detalle": "Muchas gallinas en pocos nidos; las de abajo se sofocan dentro del nido.",
+    "fuentes": [
+     "rayner-2016"
+    ]
+   },
+   {
+    "id": "m_huida",
+    "tipo": "m",
+    "texto": [
+     "Huida en masa hacia",
+     "esquinas y muros"
+    ],
+    "detalle": "Estímulo → activación simpática → huida → inmovilidad tónica en las atrapadas.",
+    "fuentes": [
+     "mazocco-2024"
+    ]
+   },
+   {
+    "id": "m_miedo",
+    "tipo": "m",
+    "texto": [
+     "Lote miedoso: contagio",
+     "de alarma"
+    ],
+    "detalle": "2–3 aves reactivas pueden arrastrar al grupo. Miedo alto a objetos nuevos: HR 2,4–2,9. **Poco** miedo a las personas también subió el riesgo (HR 1,8).",
+    "fuentes": [
+     "mazocco-2024",
+     "chowdhury-2025"
+    ],
+    "cifras": [
+     "Miedo a objetos nuevos: HR 2,4–2,9"
+    ]
+   },
+   {
+    "id": "m_habito",
+    "tipo": "m",
+    "texto": [
+     "Hábito: misma hora y",
+     "mismo lugar"
+    ],
+    "detalle": "La pila se vuelve rutina: ~13 h y 96 % de las pilas en la misma zona. Si se quita el estímulo, siguen a la misma hora.",
+    "fuentes": [
+     "herbert-2021",
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "e_pila",
+    "tipo": "e",
+    "texto": [
+     "PILA (fases I y II)"
+    ],
+    "detalle": "Fase I: agrupación; **Fase II: pirámide con jadeo y agitación, ventana para actuar**. Todos los lotes se amontonan: 4,6 pilas/día, 381 aves y 45 min en promedio.",
+    "fuentes": [
+     "mazocco-2024",
+     "armstrong-2023"
+    ],
+    "central": true,
+    "cifras": [
+     "100 % de los lotes",
+     "4,6 pilas/día; 381 aves; 45 min"
+    ]
+   },
+   {
+    "id": "e_asfixia",
+    "tipo": "e",
+    "texto": [
+     "ASFIXIA (fase III)"
+    ],
+    "detalle": "Las aves del fondo mueren aplastadas. 61 % de las granjas con algún evento en el último lote; 6,2 eventos por ciclo y 25,5 aves por evento; 75 % de los lotes con al menos una asfixia.",
+    "fuentes": [
+     "barrett-2014",
+     "armstrong-2023",
+     "mazocco-2024"
+    ],
+    "central": true,
+    "cifras": [
+     "25,5 aves por evento",
+     "6,2 eventos por ciclo"
+    ]
+   },
+   {
+    "id": "x_mort",
+    "tipo": "x",
+    "texto": [
+     "Mortalidad del lote"
+    ],
+    "detalle": "1,4 % del lote en el Reino Unido; 12 muertes por 100 aves alojadas en Australia. En lotes chicos un evento pesa mucho más.",
+    "fuentes": [
+     "barrett-2014",
+     "chowdhury-2025"
+    ]
+   },
+   {
+    "id": "x_post",
+    "tipo": "x",
+    "texto": [
+     "Menos postura"
+    ],
+    "detalle": "−7,35 huevos/1.000 aves/día con 4 pilas/día; cuenta el número de pilas, no la duración.",
+    "fuentes": [
+     "armstrong-2023"
+    ],
+    "problema": "postura"
+   }
+  ],
+  "flechas": [
+   {
+    "de": "o_nidos",
+    "a": "m_greg"
+   },
+   {
+    "de": "o_inicio",
+    "a": "m_greg"
+   },
+   {
+    "de": "o_piso",
+    "a": "e_pila",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_susto",
+    "a": "m_huida"
+   },
+   {
+    "de": "o_sol",
+    "a": "m_huida"
+   },
+   {
+    "de": "o_trampa",
+    "a": "m_huida"
+   },
+   {
+    "de": "o_comed",
+    "a": "m_huida"
+   },
+   {
+    "de": "o_recria",
+    "a": "m_miedo",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_esteril",
+    "a": "m_miedo",
+    "tipo": "discutida"
+   },
+   {
+    "de": "m_miedo",
+    "a": "m_huida"
+   },
+   {
+    "de": "o_clima",
+    "a": "e_pila"
+   },
+   {
+    "de": "o_agua",
+    "a": "e_pila",
+    "tipo": "discutida"
+   },
+   {
+    "de": "o_estruc",
+    "a": "e_asfixia"
+   },
+   {
+    "de": "o_rondas",
+    "a": "e_asfixia"
+   },
+   {
+    "de": "m_greg",
+    "a": "e_asfixia"
+   },
+   {
+    "de": "m_huida",
+    "a": "e_pila"
+   },
+   {
+    "de": "m_habito",
+    "a": "e_pila"
+   },
+   {
+    "de": "e_pila",
+    "a": "m_habito",
+    "tipo": "ciclo"
+   },
+   {
+    "de": "e_pila",
+    "a": "e_asfixia"
+   },
+   {
+    "de": "e_asfixia",
+    "a": "x_mort"
+   },
+   {
+    "de": "e_pila",
+    "a": "x_post"
+   },
+   {
+    "de": "p_grit",
+    "a": "m_huida",
+    "tipo": "protege"
+   },
+   {
+    "de": "p_sombra",
+    "a": "m_huida",
+    "tipo": "protege"
+   }
+  ],
+  "grupos": {
+   "nido": "Nido",
+   "disp": "Disparadores",
+   "lote": "Lote miedoso",
+   "amb": "Clima, estructura y personal",
+   "prot": "Protectores"
+  },
+  "noFunciona": [
+   [
+    "Luces LED para dispersar, siempre igual",
+    "Eficaces 4 semanas; habituación entre las semanas 4 y 6"
+   ],
+   [
+    "Quitar el estímulo cuando ya hay hábito",
+    "Siguen a la misma hora; hay que romper la rutina"
+   ],
+   [
+    "Confiar en el enriquecimiento como garantía",
+    "Un galpón enriquecido tuvo amontonamiento recurrente extremo"
+   ],
+   [
+    "Vigilar solo la producción",
+    "La intensidad de las pilas no se ve en la producción del día"
+   ]
+  ],
+  "ventanas": {
+   "titulo": "Edades con más riesgo",
+   "desde": 10,
+   "hasta": 80,
+   "tramos": [
+    {
+     "desde": 20,
+     "hasta": 28,
+     "fuerte": true
+    },
+    {
+     "desde": 10,
+     "hasta": 13,
+     "fuerte": false
+    }
+   ],
+   "marcas": [
+    10,
+    13,
+    20,
+    28,
+    50,
+    80
+   ],
+   "nota": "Nido: 20–28 semanas. Recurrente: también en la recría tardía (10–13 sem). Pánico y recurrente: a cualquier edad."
+  },
+  "medidas": [
+   {
+    "id": "p1",
+    "titulo": "Grit o grano en la cama",
+    "actua": [
+     "p_grit",
+     "m_huida"
+    ],
+    "puntos": [
+     "Grit o grano suelto sobre la cama, cerca de muros y esquinas",
+     "Es la medida con más respaldo estadístico (P < 0,001)"
+    ],
+    "fuentes": [
+     "rayner-2016"
+    ]
+   },
+   {
+    "id": "p2",
+    "titulo": "Nidos que alcancen y se distingan",
+    "actua": [
+     "o_nidos",
+     "m_greg"
+    ],
+    "puntos": [
+     "Nidos suficientes, con referencias visibles en las filas",
+     "Revisar los nidos en la mañana y bloquear los nidos problema"
+    ],
+    "fuentes": [
+     "rayner-2016",
+     "barrett-2014"
+    ]
+   },
+   {
+    "id": "p3",
+    "titulo": "Luz y range",
+    "actua": [
+     "o_sol",
+     "p_sombra"
+    ],
+    "puntos": [
+     "Veranda en las trampillas, sombra difusa en el range",
+     "Cerrar aperturas laterales donde se juntan"
+    ],
+    "fuentes": [
+     "rayner-2016",
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "p4",
+    "titulo": "Trampillas a la hora",
+    "actua": [
+     "o_trampa"
+    ],
+    "puntos": [
+     "Abrir siempre a la misma hora; si hay que restringir, hacerlo antes de que se acerquen"
+    ],
+    "fuentes": [
+     "mazocco-2024"
+    ]
+   },
+   {
+    "id": "p5",
+    "titulo": "Comederos y fibra en la tarde",
+    "actua": [
+     "o_comed",
+     "m_habito"
+    ],
+    "puntos": [
+     "Comederos vacíos al mediodía y activados en la tarde",
+     "Fibra gruesa (avena) en la tarde, todos los días una vez que se empieza"
+    ],
+    "fuentes": [
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "p6",
+    "titulo": "Agua suficiente",
+    "actua": [
+     "o_agua"
+    ],
+    "puntos": [
+     "Agua:alimento ≥ 2 L/kg, medido como KPI"
+    ],
+    "fuentes": [
+     "chowdhury-2025"
+    ]
+   },
+   {
+    "id": "p7",
+    "titulo": "Rondas y Fase II",
+    "actua": [
+     "o_rondas",
+     "e_pila"
+    ],
+    "puntos": [
+     "≥ 4 rondas/día, más seguidas a las 12–16 h, con ruta variable",
+     "Entrenar al personal a reconocer la pirámide con jadeo y dispersar"
+    ],
+    "fuentes": [
+     "chowdhury-2025",
+     "mazocco-2024",
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "p8",
+    "titulo": "Paleta en la zona",
+    "actua": [
+     "e_pila",
+     "e_asfixia"
+    ],
+    "puntos": [
+     "Una paleta en la zona de la pila abre espacio para las de abajo; tenerla siempre en el galpón"
+    ],
+    "fuentes": [
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "p9",
+    "titulo": "Romper el hábito",
+    "actua": [
+     "m_habito"
+    ],
+    "puntos": [
+     "Adelantar el encendido y apagado de luces 1 h",
+     "Percha en \"A\" o perchas en la zona; bloquear esquinas"
+    ],
+    "fuentes": [
+     "turner-hendrix-sf",
+     "barrett-2014"
+    ]
+   },
+   {
+    "id": "p10",
+    "titulo": "Lote menos miedoso",
+    "actua": [
+     "o_recria",
+     "o_esteril",
+     "m_miedo"
+    ],
+    "puntos": [
+     "Recría con enriquecimiento y contacto humano",
+     "Medir el miedo del lote (objeto nuevo, distancia de huida)"
+    ],
+    "fuentes": [
+     "chowdhury-2025",
+     "gray-2020"
+    ]
+   },
+   {
+    "id": "p11",
+    "titulo": "Clima del sur",
+    "actua": [
+     "o_clima"
+    ],
+    "puntos": [
+     "Más rondas en los meses de lluvia (mayo–agosto)"
+    ],
+    "fuentes": [
+     "chowdhury-2025",
+     "amontonamiento"
+    ]
+   }
+  ],
+  "notaMedidas": "Grit o grano, agua y rondas tienen respaldo estadístico; el resto viene de revisiones y guías de manejo."
+ },
+ "brote": {
+  "confirmar": [
+   "Confirmar la asfixia en la necropsia: aves del fondo de la pila, sin otra lesión que explique la muerte.",
+   "Registrar cada evento: hora, lugar, número de muertas y qué pasó antes."
+  ],
+  "tipos": [
+   {
+    "id": "nido",
+    "titulo": "En el nido",
+    "pista": "Muertas dentro de los nidos, en la mañana, al inicio de postura."
+   },
+   {
+    "id": "panico",
+    "titulo": "Pánico",
+    "pista": "Muchas muertas de una vez tras un estímulo súbito."
+   },
+   {
+    "id": "recurrente",
+    "titulo": "Recurrente",
+    "pista": "Pocas muertas, repetido, a menudo a la misma hora y lugar."
+   }
+  ],
+  "hoy": [
+   "Rondas cada pocas horas, más seguidas a las 12–16 h y en la mañana en los nidos",
+   "Tener una paleta en el galpón para la zona de la pila",
+   "Dispersar en cuanto se vea la pirámide con jadeo (Fase II)",
+   "Grit o grano suelto en la cama",
+   "Registrar hora, lugar y número de cada evento"
+  ],
+  "notaHoy": "Sirven para cualquier tipo.",
+  "ventanas": [
+   {
+    "id": "rec",
+    "titulo": "Recría tardía y traslado",
+    "rango": "< 20 sem",
+    "hasta": 20
+   },
+   {
+    "id": "ini",
+    "titulo": "Inicio de postura",
+    "rango": "20–28 sem",
+    "hasta": 28
+   },
+   {
+    "id": "post",
+    "titulo": "Postura",
+    "rango": "> 28 sem",
+    "hasta": null
+   }
+  ],
+  "notaVentanas": "Edad del lote cuando empezaron las muertes.",
+  "hipotesis": [
+   {
+    "id": "H1",
+    "titulo": "Nido: nidación gregaria",
+    "peso": {
+     "rec": 0,
+     "ini": 3,
+     "post": 1
+    },
+    "pesoTipo": {
+     "nido": 3,
+     "panico": 0,
+     "recurrente": 0
+    },
+    "nodos": [
+     "o_nidos",
+     "o_inicio",
+     "m_greg"
+    ],
+    "verificar": [
+     "Muertas dentro de los nidos, en la mañana",
+     "Nidos por ave, modelo, referencias, extremos de fila"
+    ],
+    "hacer": [
+     "Más nidos o referencias; revisar y bloquear nidos problema"
+    ],
+    "fuentes": [
+     "rayner-2016",
+     "barrett-2014"
+    ]
+   },
+   {
+    "id": "H2",
+    "titulo": "Pánico por un estímulo súbito",
+    "peso": {
+     "rec": 1,
+     "ini": 2,
+     "post": 2
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 3,
+     "recurrente": 0
+    },
+    "nodos": [
+     "o_susto",
+     "m_huida"
+    ],
+    "verificar": [
+     "Qué pasó justo antes: depredador, perro, ruido, visita, manejo",
+     "Más de 20 muertas en esquinas o muros"
+    ],
+    "hacer": [
+     "Proteger de depredadores; manejo tranquilo y anunciado"
+    ],
+    "fuentes": [
+     "rayner-2016",
+     "mazocco-2024"
+    ]
+   },
+   {
+    "id": "H3",
+    "titulo": "Luz: sol, contraste, aperturas",
+    "peso": {
+     "rec": 0,
+     "ini": 2,
+     "post": 2
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 2,
+     "recurrente": 2
+    },
+    "nodos": [
+     "o_sol",
+     "p_sombra"
+    ],
+    "verificar": [
+     "Días soleados con range abierto",
+     "Pilas donde entra el sol o junto a aperturas"
+    ],
+    "hacer": [
+     "Veranda, sombra difusa, cerrar aperturas"
+    ],
+    "fuentes": [
+     "rayner-2016",
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "H4",
+    "titulo": "Hábito recurrente (misma hora y lugar)",
+    "peso": {
+     "rec": 1,
+     "ini": 1,
+     "post": 3
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 0,
+     "recurrente": 3
+    },
+    "nodos": [
+     "m_habito"
+    ],
+    "verificar": [
+     "Pilas a la misma hora y en la misma zona cada día"
+    ],
+    "hacer": [
+     "Adelantar luces 1 h; percha en \"A\" en la zona; ruta de rondas variable"
+    ],
+    "fuentes": [
+     "herbert-2021",
+     "turner-hendrix-sf"
+    ]
+   },
+   {
+    "id": "H5",
+    "titulo": "Lote miedoso",
+    "peso": {
+     "rec": 2,
+     "ini": 2,
+     "post": 2
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 2,
+     "recurrente": 2
+    },
+    "nodos": [
+     "o_recria",
+     "o_esteril",
+     "m_miedo"
+    ],
+    "verificar": [
+     "Prueba de objeto nuevo: se alejan mucho",
+     "Recría sin enriquecimiento; galpón sin cama de paja ni objetos"
+    ],
+    "hacer": [
+     "Enriquecimiento; contacto humano tranquilo; grit o grano"
+    ],
+    "fuentes": [
+     "chowdhury-2025",
+     "mazocco-2024"
+    ]
+   },
+   {
+    "id": "H6",
+    "titulo": "Comederos y agua",
+    "peso": {
+     "rec": 1,
+     "ini": 2,
+     "post": 2
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 1,
+     "recurrente": 2
+    },
+    "nodos": [
+     "o_comed",
+     "o_agua"
+    ],
+    "verificar": [
+     "Pilas en la tarde cerca de comederos",
+     "Agua:alimento < 2 L/kg"
+    ],
+    "hacer": [
+     "Comederos al mediodía y tarde; agua suficiente"
+    ],
+    "fuentes": [
+     "mazocco-2024",
+     "chowdhury-2025"
+    ]
+   },
+   {
+    "id": "H7",
+    "titulo": "Trampillas y range",
+    "peso": {
+     "rec": 0,
+     "ini": 2,
+     "post": 2
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 2,
+     "recurrente": 1
+    },
+    "nodos": [
+     "o_trampa"
+    ],
+    "verificar": [
+     "Pilas frente a las trampillas a la hora de apertura"
+    ],
+    "hacer": [
+     "Abrir siempre a la misma hora"
+    ],
+    "fuentes": [
+     "mazocco-2024"
+    ]
+   },
+   {
+    "id": "H8",
+    "titulo": "Clima húmedo con lluvia",
+    "peso": {
+     "rec": 1,
+     "ini": 1,
+     "post": 1
+    },
+    "pesoTipo": {
+     "nido": 0,
+     "panico": 1,
+     "recurrente": 1
+    },
+    "nodos": [
+     "o_clima"
+    ],
+    "verificar": [
+     "Eventos en días húmedos con lluvia o templados"
+    ],
+    "hacer": [
+     "Más rondas en esos días"
+    ],
+    "fuentes": [
+     "chowdhury-2025"
+    ]
+   },
+   {
+    "id": "H9",
+    "titulo": "Estructura y vigilancia",
+    "peso": {
+     "rec": 1,
+     "ini": 1,
+     "post": 1
+    },
+    "pesoTipo": {
+     "nido": 1,
+     "panico": 1,
+     "recurrente": 2
+    },
+    "nodos": [
+     "o_estruc",
+     "o_rondas"
+    ],
+    "verificar": [
+     "Aviario, esquinas sin bloquear, lote grande",
+     "≤ 2 rondas al día"
+    ],
+    "hacer": [
+     "≥ 4 rondas; bloquear esquinas; paleta a mano"
+    ],
+    "fuentes": [
+     "chowdhury-2025",
+     "armstrong-2023"
+    ]
+   }
+  ],
+  "pistas": [
+   {
+    "grupo": "Dónde",
+    "pistas": [
+     {
+      "id": "d_nido",
+      "texto": "Muertas dentro de los nidos",
+      "apunta": {
+       "H1": 3
+      }
+     },
+     {
+      "id": "d_esquina",
+      "texto": "En esquinas o junto a muros",
+      "apunta": {
+       "H2": 2,
+       "H5": 1,
+       "H9": 2
+      }
+     },
+     {
+      "id": "d_trampa",
+      "texto": "Frente a las trampillas",
+      "apunta": {
+       "H7": 3
+      }
+     },
+     {
+      "id": "d_sol",
+      "texto": "Donde entra el sol o junto a aperturas",
+      "apunta": {
+       "H3": 3
+      }
+     },
+     {
+      "id": "d_misma",
+      "texto": "Siempre en la misma zona",
+      "apunta": {
+       "H4": 3
+      }
+     },
+     {
+      "id": "d_comed",
+      "texto": "Cerca de los comederos",
+      "apunta": {
+       "H6": 2
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Cuándo",
+    "pistas": [
+     {
+      "id": "c_manana",
+      "texto": "En la mañana",
+      "apunta": {
+       "H1": 2
+      }
+     },
+     {
+      "id": "c_tarde",
+      "texto": "A las 12–16 h",
+      "apunta": {
+       "H4": 2,
+       "H6": 1
+      }
+     },
+     {
+      "id": "c_hora",
+      "texto": "Cada día a la misma hora",
+      "apunta": {
+       "H4": 3
+      }
+     },
+     {
+      "id": "c_evento",
+      "texto": "Justo después de un ruido, visita, perro o rapaz",
+      "apunta": {
+       "H2": 3
+      }
+     },
+     {
+      "id": "c_lluvia",
+      "texto": "En días húmedos con lluvia",
+      "apunta": {
+       "H8": 3
+      }
+     },
+     {
+      "id": "c_soleado",
+      "texto": "En días soleados con range abierto",
+      "apunta": {
+       "H3": 2,
+       "H7": 1
+      }
+     }
+    ]
+   },
+   {
+    "grupo": "Cuántas y el lote",
+    "pistas": [
+     {
+      "id": "n_muchas",
+      "texto": "Más de 20 muertas en un evento",
+      "apunta": {
+       "H2": 2
+      }
+     },
+     {
+      "id": "n_pocas",
+      "texto": "1–10 muertas, repetido",
+      "apunta": {
+       "H4": 2,
+       "H5": 1
+      }
+     },
+     {
+      "id": "l_miedo",
+      "texto": "Se alejan mucho de un objeto nuevo",
+      "apunta": {
+       "H5": 3
+      }
+     },
+     {
+      "id": "l_esteril",
+      "texto": "Sin cama de paja, grit ni objetos",
+      "apunta": {
+       "H5": 2
+      }
+     },
+     {
+      "id": "l_agua",
+      "texto": "Agua:alimento < 2 L/kg",
+      "apunta": {
+       "H6": 2
+      }
+     },
+     {
+      "id": "l_rondas",
+      "texto": "Dos rondas al día o menos",
+      "apunta": {
+       "H9": 2
+      }
+     },
+     {
+      "id": "l_aviario",
+      "texto": "Aviario o lote > 12.000",
+      "apunta": {
+       "H9": 2
+      }
+     }
+    ]
+   }
+  ],
+  "respuestas": [
+   {
+    "id": "r_led",
+    "titulo": "Se pusieron luces para dispersar",
+    "nota": "Funcionaron 4 semanas y perdieron todo efecto entre las semanas 4 y 6 por habituación; con alta intensidad, aleteo violento.",
+    "fuentes": [
+     "morris-2026"
+    ]
+   },
+   {
+    "id": "r_estim",
+    "titulo": "Se quitó el estímulo",
+    "nota": "Si el hábito ya está, siguen a la misma hora: hay que romper la rutina.",
+    "fuentes": [
+     "turner-hendrix-sf"
+    ]
+   }
+  ],
+  "notaPuntaje": "⚠️ Los pesos son razonamiento propio, a partir de la tabla «Cuando hay muertes» de la wiki. Es orientativo, no una probabilidad.",
+  "seguir": [
+   "Eventos y muertas por semana",
+   "Pilas por día si hay cámara",
+   "Huevos/día (las pilas bajan la postura)"
+  ],
+  "ejemplo": {
+   "semanas": 24,
+   "pistas": [
+    "d_nido",
+    "c_manana"
+   ],
+   "texto": "lote de 24 semanas con gallinas muertas dentro de los nidos en la mañana"
+  }
+ },
+ "fuentes": [
+  {
+   "id": "rayner-2016",
+   "cita": "Smothering in UK free-range flocks. Part 2: correlations between disease, housing and management practices",
+   "wiki": "fuente-rayner-2016"
+  },
+  {
+   "id": "barrett-2014",
+   "cita": "Barrett et al. 2014 — Smothering in UK free-range flocks. Part 1: incidence, location, timing and management (Vet Rec 175:19)",
+   "wiki": "fuente-barrett-2014"
+  },
+  {
+   "id": "mazocco-2024",
+   "cita": "Mazocco et al. 2024 — Laying Hens: Why Smothering and Not Surviving?",
+   "wiki": "fuente-mazocco-2024"
+  },
+  {
+   "id": "herbert-2021",
+   "cita": "Herbert et al. 2021 — Extreme crowding in laying hens during a recurrent smothering outbreak",
+   "wiki": "fuente-herbert-2021"
+  },
+  {
+   "id": "armstrong-2023",
+   "cita": "Efecto del piling sobre la producción y mortalidad en ponedoras free-range",
+   "wiki": "fuente-armstrong-2023"
+  },
+  {
+   "id": "gray-2020",
+   "cita": "Por qué las gallinas se apilan — hipótesis sobre causas y consecuencias",
+   "wiki": "fuente-gray-2020"
+  },
+  {
+   "id": "turner-hendrix-sf",
+   "cita": "Amontoamento de aves — Nota técnica Hendrix Genetics",
+   "wiki": "fuente-turner-hendrix-sf"
+  },
+  {
+   "id": "chowdhury-2025",
+   "cita": "Chowdhury et al. 2025 — Factores de riesgo de smothering en granjas free-range australianas",
+   "wiki": "fuente-chowdhury-2025"
+  },
+  {
+   "id": "morris-2026",
+   "cita": "Morris et al. 2026 — Intervenciones automatizadas con LED para dispersar amontonamiento (piling)",
+   "wiki": "fuente-morris-2026"
+  },
+  {
+   "id": "gray-2025-temperatura-co2",
+   "cita": "Gray et al. 2025 — Impacto del amontonamiento (piling) sobre temperatura y CO2 en galpones de ponedoras",
+   "wiki": "fuente-gray-2025-temperatura-co2"
+  },
+  {
+   "id": "glatz-runge-2017-cap4",
+   "cita": "Glatz & Runge 2017 — Managing Fowl Behaviour, Cap. 4: Estrategias para controlar el picaje de plumas y el canibalismo (Australian Eggs)",
+   "wiki": "fuente-glatz-runge-2017-cap4"
+  },
+  {
+   "id": "amontonamiento",
+   "cita": "Wiki AviVet — Amontonamiento y sofocación en gallinas ponedoras",
+   "wiki": "amontonamiento"
+  },
+  {
+   "id": "huevos-piso-nidos",
+   "cita": "Wiki AviVet — Huevos de piso y diseño de nidales",
+   "wiki": "huevos-piso-nidos"
+  },
+  {
+   "id": "red-causal-asfixia",
+   "cita": "Wiki AviVet — Red causal de la asfixia por amontonamiento en ponedoras sin jaula",
+   "wiki": "red-causal-asfixia"
+  }
+ ],
+ "notaFuentes": "Los predictores con estadística vienen de dos estudios observacionales (Rayner 2016, UK; Chowdhury 2025, Australia) y del seguimiento por video de Armstrong 2023 y Herbert 2021. Las medidas de Hendrix y la revisión de Mazocco no traen ensayos. El papel de la recría es hipótesis (Gray 2020). Sin datos de Chile."
+}

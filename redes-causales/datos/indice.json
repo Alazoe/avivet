@@ -48,6 +48,12 @@
    "titulo": "Cáscara delgada y huevo trizado",
    "corto": "Huevo trizado",
    "estado": "listo"
+  },
+  {
+   "id": "asfixia",
+   "titulo": "Asfixia por amontonamiento",
+   "corto": "Asfixia",
+   "estado": "listo"
   }
  ],
  "relaciones": [
@@ -120,6 +126,21 @@
    "de": "cascara",
    "a": "trizado",
    "texto": "La IB y M. synoviae dañan la glándula: forma y resistencia"
+  },
+  {
+   "de": "piso",
+   "a": "asfixia",
+   "texto": "Los huevos de piso agrupan aves"
+  },
+  {
+   "de": "inicio-postura",
+   "a": "asfixia",
+   "texto": "Al inicio de postura, muchas gallinas en pocos nidos"
+  },
+  {
+   "de": "asfixia",
+   "a": "postura",
+   "texto": "Cada pila diaria baja la postura del día siguiente"
   }
  ]
 }
