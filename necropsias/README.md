@@ -50,7 +50,16 @@ Pestaña **💾 Respaldo**:
      (≥40 % grasa en MS / triglicéridos) — Merck Veterinary Manual.
    - La misma información está como **ficha de terreno** al inicio de la pestaña
      Referencias, sin necesidad de importar imágenes.
-5. **Conclusión**: diagnóstico presuntivo, diferenciales, muestras enviadas,
+5. **Diferenciales por lesión (Atlas)**: cada sistema trae un desplegable
+   «🔎 Diferenciales por lesión» con lesión · aspecto · causas sugeridas, y la
+   Conclusión trae «🧪 Cómo confirmar según la sospecha» (análisis de elección) más
+   los matices de muestreo donde las fuentes no coinciden (aves vivas sacrificadas
+   o recién muertas, virus refrigerado o congelado, hisopo PCR seco o en BHI,
+   número de sueros). Lo mismo como ficha en Referencias. Datos en `lesiones.js`,
+   transcritos de la página `lesiones-macroscopicas-por-organo` de la wiki AviVet
+   (Majó y Dolz 2019, *Atlas of Avian Necropsy*): si cambia la página, cambiar
+   `lesiones.js` sin agregar lesiones ni causas que no estén allá.
+6. **Conclusión**: diagnóstico presuntivo, diferenciales, muestras enviadas,
    laboratorio, recomendaciones.
 
 Vista de informe con impresión a PDF y botón «Copiar resumen» (para WhatsApp).

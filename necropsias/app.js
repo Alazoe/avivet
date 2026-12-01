@@ -362,7 +362,7 @@ function renderFormulario(){
     '</div>' +
     '<div class="organo" style="margin-top:12px"><div class="organo-t">Muestras tomadas</div><div class="chips">' +
       MUESTRAS.map(function(m){ return '<button type="button" class="chip muestra' + ((n.muestras||[]).indexOf(m)>=0?' on':'') + '" data-muestra="' + esc(m) + '">' + esc(m) + '</button>'; }).join('') +
-    '</div></div>' +
+    '</div><details class="dif atlas-dif"><summary>🧪 Cómo confirmar según la sospecha</summary>' + htmlAtlasConfirmar() + '</details></div>' +
     '<div class="grid dos" style="margin-top:12px">' +
       '<label class="campo">Laboratorio / N° de caso<input type="text" data-f="laboratorio" value="' + esc(n.laboratorio) + '"></label>' +
     '</div><div style="margin-top:12px">' + campoNotas('Recomendaciones al productor', 'recomendaciones', n.recomendaciones) + '</div></div>' +
@@ -412,6 +412,7 @@ function htmlSistema(s){
       o[1].map(function(c){ var key = o[0] + ': ' + c; return '<button type="button" class="chip' + (d.chips.indexOf(key)>=0?' on':'') + '" data-chip="' + esc(key) + '">' + esc(c) + '</button>'; }).join('') +
     '</div></div>';
   }).join('');
+  html += htmlAtlasSistema(s.k);
   if (GUIA_POR_SIS[s.k]) html += '<p style="margin:-2px 0 10px"><a href="#guia" class="link-guia" data-guia="' + GUIA_POR_SIS[s.k] + '">📖 Cómo examinarlo (guía paso a paso)</a></p>';
   html += campoNotas('Descripción / otras lesiones', 's:' + s.k, d.notas);
   html += '<div class="fotos" data-fotos="' + s.k + '"></div>' + btnFoto(s.k);
@@ -451,6 +452,17 @@ function htmlFichaHigado(){
       '<li><b>Acompañan:</b> almohadilla de grasa abdominal gruesa, peso corporal alto, cresta pálida, muerte súbita de aves en buena condición.</li></ul>' +
     '<div class="organo-t" style="margin-top:14px">4 · Diferenciales</div>' + htmlDiferenciales() +
     '<p style="font-size:11px;color:var(--text3);margin-top:10px">Fuentes: Royal GD / Layer Signals Checkbook; Shini et al. 2019 (Avian Pathology); Diaz, Squires y Julian 1999 (Avian Diseases); Merck Veterinary Manual — FLHS.</p></details>';
+}
+
+// Ficha de consulta en Referencias: diferenciales por sistema y cómo confirmar (Atlas).
+function htmlFichaAtlas(){
+  return '<details class="tarjeta ficha"><summary><h3 style="display:inline">🔎 Lesiones por órgano: diferenciales y cómo confirmar</h3></summary>' +
+    '<p class="atlas-nota" style="margin-top:6px">' + ATLAS_INTRO + '</p>' +
+    SISTEMAS.filter(function(s){ return LESIONES_ATLAS[s.k]; }).map(function(s){
+      return '<details class="dif atlas-dif"><summary>' + s.ico + ' ' + s.t + '</summary>' + htmlAtlasGrupos(LESIONES_ATLAS[s.k]) + '</details>';
+    }).join('') +
+    '<details class="dif atlas-dif"><summary>🧪 Cómo confirmar según la sospecha</summary>' + htmlAtlasConfirmar() + '</details>' +
+    '<p class="atlas-fuente">Fuente: ' + FUENTE_ATLAS + '</p></details>';
 }
 
 function resumenSis(el){
@@ -721,7 +733,7 @@ async function renderReferencias(){
   var v = $('#v-refs');
   var faltan = Object.keys(REF_CATALOGO).filter(function(k){ return !referencias.some(function(r){ return r.path === 'referencias/' + k + '.jpg'; }); });
   v.innerHTML =
-    '<h2 class="titulo">Referencias para terreno</h2>' + htmlFichaHigado() +
+    '<h2 class="titulo">Referencias para terreno</h2>' + htmlFichaHigado() + htmlFichaAtlas() +
     '<p class="sub">Atlas para comparar durante la necropsia. <span style="color:#4caf50;font-weight:600">Verde</span> = normal, <span style="color:#e53935;font-weight:600">rojo</span> = alterado. También aparecen dentro de cada sistema del formulario.</p>' +
     (faltan.length ? '<div class="aviso">📦 Faltan ' + faltan.length + ' de ' + Object.keys(REF_CATALOGO).length + ' imágenes del paquete inicial (Layer Signals Checkbook). ' +
       'Importa el archivo <b>paquete-referencias.zip</b> (o las fotos sueltas de la carpeta <b>referencias</b>) y se clasificarán solas.<br><label class="btn chico btn-foto" style="margin-top:8px">Importar paquete inicial<input type="file" accept=".zip,application/zip,image/*" multiple id="ref-importar"></label></div>' : '') +
