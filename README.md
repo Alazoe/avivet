@@ -343,6 +343,7 @@ python3 oxitetraciclina.py
 | `duflosan.html` | Web | Florfenicol · DUFLOSAN® 2% | Pollos broiler / Cerdos | 0,5–0,75 mL/kg/dosis × 2/día (pollos) · 0,5 mL/kg/día (cerdos) · 5 días |
 | `coliprim.html` | Web | Sulfacloropiridazina + Trimetoprima · COLIPRIM® | Pollos broiler / Pollas reemplazo / Conejos | 1–1,5 mL/L agua · ~30 mg/kg PV · 5 días |
 | `dulan.html` | Web | Tilosina · Dulan® 80% | Pollos broiler / Pollas reemplazo / Pavos | 43,2 mg/kg PV/día (38 mg tilosina tartrato) · 3–5 días · solución en 1/3 del agua diaria |
+| `aivlosin.html` | Web | Tilvalosina · Aivlosin® Soluble 62,5 % | Ponedoras y reproductoras / Broiler / Pavos | 20–25 mg tilvalosina/kg PV/día · 3–5 días · 1 toma en 1/3 del agua diaria |
 | `septolinco45.html` | Web | Tiamulina · Septolinco® 45% | Pollos broiler / Pavos | 50–60 mg tiamulina HF/kg PV · 3–5 días · agua de bebida |
 | `septolinco10.html` | Web | Tiamulina · Septolinco® 10% | Pollos broiler / Pavos | 25 mg/kg PV/día (broiler) · 40 mg/kg PV/día (pavos) · 3–5 días · en el alimento (g/t) |
 | `referencia-farmacologia-aviar.html` | Web (referencia) | +50 fármacos: anticoccidiales, antiparasitarios y antimicrobianos | Aves de corral, traspatio y ornamentales | Agua de bebida y vía parenteral · fuente: *Backyard Poultry Medicine and Surgery* (Wiley-Blackwell) |
