@@ -28,14 +28,17 @@
   "url": "https://avivet.cl/avivet/telemedicina/"
 }
 </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: 'Segoe UI', Arial, sans-serif;
+      font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif;
       font-size: 11pt;
-      color: #222;
-      background: #f5f5f5;
+      color: #2b211a;
+      background: #f7f1e6;
     }
 
     .page {
@@ -52,31 +55,32 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 3px solid #2e7d32;
+      border-bottom: 3px solid #5a3622;
       padding-bottom: 14px;
       margin-bottom: 20px;
     }
     .header-brand { display: flex; align-items: center; gap: 12px; }
     .logo-circle {
-      width: 52px; height: 52px; border-radius: 50%;
-      background: #2e7d32;
+      width: 52px; height: 52px; flex-shrink: 0; border-radius: 50%;
+      background: #1e1712;
       display: flex; align-items: center; justify-content: center;
       color: #fff; font-size: 22px; font-weight: 900; letter-spacing: -1px;
     }
-    .brand-text h1 { font-size: 20px; color: #2e7d32; font-weight: 800; }
-    .brand-text p  { font-size: 9.5pt; color: #555; margin-top: 1px; }
-    .header-meta { text-align: right; font-size: 9pt; color: #666; line-height: 1.8; }
-    .header-meta strong { color: #2e7d32; }
+    .brand-text h1 { font-family: 'Fraunces', Georgia, serif; font-size: 24px; line-height: 1.1; color: #1e1712; font-weight: 900; letter-spacing: -.02em; }
+    .brand-text h1 i { color: #7a4a2c; }
+    .brand-text p  { font-size: 9.5pt; color: #675b50; margin-top: 1px; }
+    .header-meta { text-align: right; font-size: 9pt; color: #675b50; line-height: 1.8; }
+    .header-meta strong { color: #5a3622; }
 
     /* ── SECCIONES ── */
     .section {
       margin-bottom: 22px;
-      border: 1px solid #ddd;
+      border: 1px solid #e2d6c3;
       border-radius: 6px;
       overflow: hidden;
     }
     .section-title {
-      background: #2e7d32;
+      background: #5a3622;
       color: #fff;
       font-size: 10.5pt;
       font-weight: 700;
@@ -108,7 +112,7 @@
       display: block;
       font-size: 8.5pt;
       font-weight: 600;
-      color: #444;
+      color: #43362b;
       margin-bottom: 3px;
       text-transform: uppercase;
       letter-spacing: .3px;
@@ -119,80 +123,80 @@
     .field select,
     .field textarea {
       width: 100%;
-      border: 1px solid #bbb;
+      border: 1px solid #c4b49c;
       border-radius: 4px;
       padding: 5px 8px;
       font-size: 10.5pt;
       font-family: inherit;
-      background: #fafafa;
-      color: #111;
+      background: #fffdf9;
+      color: #1e1712;
       transition: border-color .15s;
     }
     .field input:focus, .field select:focus, .field textarea:focus {
-      border-color: #2e7d32; outline: none; background: #fff;
+      border-color: #5a3622; outline: none; background: #fff;
     }
     .field textarea { resize: vertical; min-height: 60px; }
 
     /* ── CALCULADORA ── */
     .calc-box {
-      background: #f1f8e9;
-      border: 1.5px solid #81c784;
+      background: #fbf6ec;
+      border: 1.5px solid #d2a171;
       border-radius: 6px;
       padding: 12px 14px;
       margin-top: 12px;
     }
     .calc-box h4 {
-      font-size: 9.5pt; color: #2e7d32; font-weight: 700;
+      font-size: 9.5pt; color: #5a3622; font-weight: 700;
       margin-bottom: 10px; text-transform: uppercase; letter-spacing: .3px;
     }
     .result-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 10px; }
     .result-badge {
-      background: #2e7d32; color: #fff; border-radius: 5px;
+      background: #5a3622; color: #fff; border-radius: 5px;
       padding: 6px 14px; font-size: 11.5pt; font-weight: 800;
       min-width: 100px; text-align: center;
     }
     .result-badge small { display: block; font-size: 7.5pt; font-weight: 400; opacity: .85; }
-    .ref-note { font-size: 8.5pt; color: #444; line-height: 1.5; }
-    .ref-note span { font-weight: 700; color: #2e7d32; }
+    .ref-note { font-size: 8.5pt; color: #43362b; line-height: 1.5; }
+    .ref-note span { font-weight: 700; color: #5a3622; }
 
     /* ── CHECKLIST FOTOS ── */
     .photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
-    .photo-item { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; border-bottom: 1px dotted #e0e0e0; }
-    .photo-item input[type="checkbox"] { margin-top: 2px; accent-color: #2e7d32; width: 15px; height: 15px; flex-shrink: 0; }
+    .photo-item { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; border-bottom: 1px dotted #e2d6c3; }
+    .photo-item input[type="checkbox"] { margin-top: 2px; accent-color: #5a3622; width: 15px; height: 15px; flex-shrink: 0; }
     .photo-item label { font-size: 9.5pt; cursor: pointer; line-height: 1.4; }
-    .photo-item label span { display: block; font-size: 8pt; color: #777; }
+    .photo-item label span { display: block; font-size: 8pt; color: #675b50; }
 
     /* ── TABS ── */
-    .tabs { display: flex; gap: 0; margin-bottom: 14px; border-radius: 5px; overflow: hidden; border: 1.5px solid #2e7d32; }
-    .tab-btn { flex: 1; padding: 7px; text-align: center; font-size: 9.5pt; font-weight: 700; cursor: pointer; background: #fff; color: #2e7d32; border: none; transition: background .15s; }
-    .tab-btn.active { background: #2e7d32; color: #fff; }
+    .tabs { display: flex; gap: 0; margin-bottom: 14px; border-radius: 5px; overflow: hidden; border: 1.5px solid #5a3622; }
+    .tab-btn { flex: 1; padding: 7px; text-align: center; font-size: 9.5pt; font-weight: 700; cursor: pointer; background: #fff; color: #5a3622; border: none; transition: background .15s; }
+    .tab-btn.active { background: #5a3622; color: #fff; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
     /* ── NOTA CURVAS ── */
     .curves-note {
-      background: #fff8e1; border-left: 4px solid #ffa000;
+      background: #fdf3df; border-left: 4px solid #d2a171;
       padding: 8px 12px; border-radius: 0 4px 4px 0;
-      margin-bottom: 12px; font-size: 8.5pt; color: #5d4037; line-height: 1.5;
+      margin-bottom: 12px; font-size: 8.5pt; color: #5a3622; line-height: 1.5;
     }
-    .curves-note a { color: #2e7d32; font-weight: 700; }
+    .curves-note a { color: #5a3622; font-weight: 700; }
 
-    .subsection { font-size: 9pt; font-weight: 700; color: #2e7d32; margin: 12px 0 6px; text-transform: uppercase; letter-spacing: .3px; border-bottom: 1px solid #c8e6c9; padding-bottom: 3px; }
+    .subsection { font-size: 9pt; font-weight: 700; color: #5a3622; margin: 12px 0 6px; text-transform: uppercase; letter-spacing: .3px; border-bottom: 1px solid #e2d6c3; padding-bottom: 3px; }
 
     /* ── SUBMIT ── */
     .submit-area { text-align: center; margin-top: 28px; margin-bottom: 8px; }
     .btn-submit {
-      background: #2e7d32; color: #fff;
+      background: #5a3622; color: #fff;
       border: none; border-radius: 8px;
       padding: 14px 48px; font-size: 13pt; font-weight: 800;
       cursor: pointer; letter-spacing: .3px;
       transition: background .2s, transform .1s;
-      box-shadow: 0 3px 10px rgba(46,125,50,.25);
+      box-shadow: 0 3px 10px rgba(90,54,34,.25);
     }
-    .btn-submit:hover { background: #1b5e20; transform: translateY(-1px); }
+    .btn-submit:hover { background: #3f2416; transform: translateY(-1px); }
     .btn-submit:active { transform: translateY(0); }
     .btn-submit:disabled { background: #aaa; cursor: not-allowed; transform: none; }
-    .submit-note { font-size: 8.5pt; color: #777; margin-top: 8px; }
+    .submit-note { font-size: 8.5pt; color: #675b50; margin-top: 8px; }
 
     /* ── MODAL ── */
     .modal-overlay {
@@ -208,44 +212,44 @@
     }
     .modal-icon { font-size: 42px; margin-bottom: 12px; }
     .modal-box h2 { font-size: 15pt; margin-bottom: 8px; }
-    .modal-box p  { font-size: 10pt; color: #555; margin-bottom: 20px; }
-    .btn-modal { background: #2e7d32; color: #fff; border: none; border-radius: 6px; padding: 10px 28px; font-size: 11pt; font-weight: 700; cursor: pointer; }
+    .modal-box p  { font-size: 10pt; color: #675b50; margin-bottom: 20px; }
+    .btn-modal { background: #5a3622; color: #fff; border: none; border-radius: 6px; padding: 10px 28px; font-size: 11pt; font-weight: 700; cursor: pointer; }
 
     /* ── NOTA INICIAL ── */
     .form-intro {
-      background: #e8f5e9; border-left: 4px solid #2e7d32;
+      background: #f6ecd9; border-left: 4px solid #5a3622;
       padding: 10px 14px; border-radius: 0 5px 5px 0;
-      margin-bottom: 20px; font-size: 9.5pt; color: #1b5e20; line-height: 1.6;
+      margin-bottom: 20px; font-size: 9.5pt; color: #3f2416; line-height: 1.6;
     }
     .form-intro strong { font-weight: 700; }
 
     /* ── NOTA LOTE ── */
     .lote-note {
-      background: #fff8e1; border-left: 4px solid #ffa000;
+      background: #fdf3df; border-left: 4px solid #d2a171;
       padding: 8px 12px; border-radius: 0 4px 4px 0;
-      margin-bottom: 12px; font-size: 8.5pt; color: #5d4037; line-height: 1.5;
+      margin-bottom: 12px; font-size: 8.5pt; color: #5a3622; line-height: 1.5;
     }
 
     /* ── UPLOAD FOTOS ── */
     .upload-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .upload-item { border: 1.5px dashed #81c784; border-radius: 6px; padding: 12px; background: #fafafa; }
-    .upload-label { display: block; font-size: 9pt; font-weight: 700; color: #2e7d32; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .3px; }
+    .upload-item { border: 1.5px dashed #d2a171; border-radius: 6px; padding: 12px; background: #fffdf9; }
+    .upload-label { display: block; font-size: 9pt; font-weight: 700; color: #5a3622; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .3px; }
     .upload-input {
       width: 100%; font-size: 9.5pt; font-family: inherit;
       padding: 5px 0; color: #333; cursor: pointer;
     }
     .upload-input::file-selector-button {
-      background: #2e7d32; color: #fff; border: none; border-radius: 4px;
+      background: #5a3622; color: #fff; border: none; border-radius: 4px;
       padding: 4px 12px; font-size: 9pt; cursor: pointer; margin-right: 8px;
     }
     .upload-preview { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .upload-preview img { width: 56px; height: 56px; object-fit: cover; border-radius: 4px; border: 1px solid #ccc; }
-    .upload-count { font-size: 8pt; color: #2e7d32; font-weight: 600; margin-top: 4px; }
+    .upload-count { font-size: 8pt; color: #5a3622; font-weight: 600; margin-top: 4px; }
 
     /* ── PAGO ── */
     .pago-banner {
       display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
-      background: linear-gradient(135deg, #009ee3 0%, #0070ba 100%);
+      background: #1e1712;
       border-radius: 8px; padding: 16px 20px; margin-bottom: 20px;
       color: #fff;
     }
@@ -264,8 +268,8 @@
     .btn-pago svg { width: 20px; height: 20px; flex-shrink: 0; }
 
     /* ── FOOTER ── */
-    .footer { text-align: center; font-size: 8pt; color: #999; margin-top: 24px; padding-top: 12px; border-top: 1px solid #eee; }
-    .footer a { color: #2e7d32; text-decoration: none; }
+    .footer { text-align: center; font-size: 8pt; color: #7d7064; margin-top: 24px; padding-top: 12px; border-top: 1px solid #e2d6c3; }
+    .footer a { color: #5a3622; text-decoration: none; }
 
     /* ── PRINT ── */
     @media print {
@@ -273,10 +277,10 @@
       .page { box-shadow: none; margin: 0; padding: 15px 20px; border-radius: 0; }
       .tabs { display: none; }
       .tab-panel { display: block !important; }
-      .tab-panel::before { content: attr(data-label); font-weight: 700; color: #2e7d32; display: block; margin-bottom: 6px; }
+      .tab-panel::before { content: attr(data-label); font-weight: 700; color: #5a3622; display: block; margin-bottom: 6px; }
       .no-print, .submit-area, .modal-overlay { display: none !important; }
       .section { page-break-inside: avoid; }
-      .calc-box { background: #f5f5f5 !important; }
+      .calc-box { background: #f7f1e6 !important; }
     }
   </style>
 </head>
@@ -297,15 +301,15 @@
   <!-- HEADER -->
   <div class="header">
     <div class="header-brand">
-      <div class="logo-circle">AV</div>
+      <div class="logo-circle"><img src="https://avivet.cl/assets/img/brand/isotipo-negativo.svg" alt="" width="36" height="36"></div>
       <div class="brand-text">
-        <h1>AviVet</h1>
+        <h1>Avi<i>Vet</i></h1>
         <p>Medicina Aviar — Sur de Chile</p>
       </div>
     </div>
     <div class="header-meta">
       <strong>Planilla Telemedicina Avícola</strong><br>
-      MV Andrés Lazo E. · <a href="https://avivet.cl" style="color:#2e7d32;">avivet.cl</a>
+      MV Andrés Lazo E. · <a href="https://avivet.cl" style="color:#5a3622;">avivet.cl</a>
     </div>
   </div>
 
@@ -451,7 +455,7 @@
         <!-- Dimensiones pabellones adicionales (aparece cuando N° > 1) -->
         <div id="multi-pab-section" style="display:none; margin-top:14px;">
           <div class="subsection">Dimensiones pabellones adicionales</div>
-          <p style="font-size:8.5pt;color:#666;margin-bottom:10px;">Completar solo si difieren del Pabellón 1.</p>
+          <p style="font-size:8.5pt;color:#675b50;margin-bottom:10px;">Completar solo si difieren del Pabellón 1.</p>
           <div id="multi-pab-rows"></div>
           <input type="hidden" name="pabellones_adicionales" id="pabellones_adicionales">
         </div>
@@ -555,15 +559,15 @@
             <div class="grid g3">
               <div class="field">
                 <label>Área total de la jaula (cm²)</label>
-                <input type="text" id="res-area-jaula" readonly placeholder="—" style="background:#e8f5e9;font-weight:700;color:#2e7d32;">
+                <input type="text" id="res-area-jaula" readonly placeholder="—" style="background:#f6ecd9;font-weight:700;color:#5a3622;">
               </div>
               <div class="field">
                 <label>Área por ave (cm²/ave)</label>
-                <input type="text" id="res-cm2-ave" readonly placeholder="—" style="background:#e8f5e9;font-weight:700;color:#2e7d32;">
+                <input type="text" id="res-cm2-ave" readonly placeholder="—" style="background:#f6ecd9;font-weight:700;color:#5a3622;">
               </div>
               <div class="field">
                 <label>Evaluación bienestar</label>
-                <input type="text" id="res-eval-jaula" readonly placeholder="—" style="background:#e8f5e9;font-weight:700;">
+                <input type="text" id="res-eval-jaula" readonly placeholder="—" style="background:#f6ecd9;font-weight:700;">
               </div>
             </div>
           </div>
@@ -885,7 +889,7 @@
         <!-- Lotes adicionales (aparece cuando N° lotes > 1) -->
         <div id="multi-lote-section" style="display:none; margin-top:16px;">
           <div class="subsection">Datos de lotes adicionales</div>
-          <p style="font-size:8.5pt;color:#666;margin-bottom:10px;">Complete los datos principales de cada lote adicional.</p>
+          <p style="font-size:8.5pt;color:#675b50;margin-bottom:10px;">Complete los datos principales de cada lote adicional.</p>
           <div id="multi-lote-rows"></div>
           <input type="hidden" name="lotes_adicionales" id="lotes_adicionales">
         </div>
@@ -1025,7 +1029,7 @@
     <div class="section">
       <div class="section-title"><span class="num">9</span> Fotos</div>
       <div class="section-body">
-        <p style="font-size:9pt;color:#555;margin-bottom:14px;">
+        <p style="font-size:9pt;color:#675b50;margin-bottom:14px;">
           Adjunte las fotos directamente aquí. Se guardarán en Google Drive junto con sus datos.
           <strong>Buena iluminación, sin contraluz.</strong>
         </p>
@@ -1108,9 +1112,9 @@
 
     for (let i = 2; i <= Math.min(n, 6); i++) {
       const panel = document.createElement('div');
-      panel.style.cssText = 'border:1px solid #c8e6c9;border-radius:6px;padding:12px 14px;margin-bottom:12px;background:#fafafa;';
+      panel.style.cssText = 'border:1px solid #e2d6c3;border-radius:6px;padding:12px 14px;margin-bottom:12px;background:#fffdf9;';
       panel.innerHTML = `
-        <div style="font-size:9.5pt;font-weight:700;color:#2e7d32;margin-bottom:10px;">Lote ${i}</div>
+        <div style="font-size:9.5pt;font-weight:700;color:#5a3622;margin-bottom:10px;">Lote ${i}</div>
         <div class="grid g4" style="gap:8px 14px;">
           <div class="field">
             <label>Línea genética</label>
@@ -1200,9 +1204,9 @@
 
     for (let i = 2; i <= Math.min(n, 8); i++) {
       const row = document.createElement('div');
-      row.style.cssText = 'display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:8px 14px;align-items:center;margin-bottom:10px;padding-bottom:10px;border-bottom:1px dotted #ddd;';
+      row.style.cssText = 'display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:8px 14px;align-items:center;margin-bottom:10px;padding-bottom:10px;border-bottom:1px dotted #e2d6c3;';
       row.innerHTML = `
-        <div style="font-size:9pt;font-weight:700;color:#2e7d32;white-space:nowrap;">Pabellón ${i}</div>
+        <div style="font-size:9pt;font-weight:700;color:#5a3622;white-space:nowrap;">Pabellón ${i}</div>
         <div class="field">
           <label>Largo (m)</label>
           <input type="number" id="pab${i}_largo" min="1" step="0.1" placeholder="ej. 50" oninput="serializePabellones()">

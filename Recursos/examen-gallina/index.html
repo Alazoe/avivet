@@ -57,13 +57,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#fafaf8; --paper2:#f0faf3; --paper3:#e3f0e8;
-  --ink:#141414; --ink2:#3a3a3a; --ink3:#6b6b6b;
-  --line:#d4e6da; --line2:#bcd6c5;
-  --rust:#2a5430; --rust-d:#1c3a20; --rust-l:#e4ede5;
-  --olive:#3d7a42; --olive-d:#2a5430;
+  --paper:#f7f1e6; --paper2:#fbf6ec; --paper3:#f1e3c8;
+  --ink:#1e1712; --ink2:#43362b; --ink3:#675b50;
+  --line:#e2d6c3; --line2:#cdbb9f;
+  --rust:#7a4a2c; --rust-d:#5a3622; --rust-l:#f1e3c8;
+  --olive:#3d7a42; --olive-d:#2a5430; /* verde solo para "lo correcto" */
   --amber:#c0392b; --amber-d:#7a1c1c;
-  --gold:#b8860b; --gold2:#d4a52a; --gold-d:#8c6a08;
+  --gold:#b98452; --gold2:#d2a171; --gold-d:#8a5a2b;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
@@ -75,11 +75,12 @@ body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opa
 a{color:inherit;}
 
 /* Masthead bar */
-.topbar{position:sticky;top:0;z-index:200;background:rgba(243,237,225,0.94);backdrop-filter:saturate(1.2) blur(6px);
-  border-bottom:1px solid var(--line);height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;}
-.brand{font-family:"Fraunces",serif;font-weight:900;font-size:19px;letter-spacing:-0.02em;color:var(--ink);}
-.brand .dotrust{color:var(--olive);font-style:italic;}
-.topbar .meta{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3);}
+.topbar{position:sticky;top:0;z-index:200;background:#1e1712;
+  height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;}
+.brand{font-family:"Fraunces",serif;font-weight:900;font-size:19px;letter-spacing:-0.02em;color:#fff;display:flex;align-items:center;text-decoration:none;}
+.brand img{height:28px;width:28px;margin-right:7px;}
+.brand .dotrust{color:#d2a171;font-style:italic;}
+.topbar .meta{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#e9dfd2;}
 
 main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index:2;animation:fadeIn .5s ease;}
 
@@ -109,7 +110,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
 .dot:hover{background:var(--rust);color:var(--paper);transform:translate(-50%,-50%) scale(1.15);}
 
 /* Index nav */
-.index{position:sticky;top:48px;z-index:150;background:rgba(243,237,225,0.96);backdrop-filter:blur(6px);
+.index{position:sticky;top:48px;z-index:150;background:rgba(247,241,230,0.96);backdrop-filter:blur(6px);
   border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:30px;}
 .index-scroll{display:flex;overflow-x:auto;scrollbar-width:none;}
 .index-scroll::-webkit-scrollbar{display:none;}
@@ -148,7 +149,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
 /* Margin notes */
 .note{margin-top:22px;padding:2px 0 2px 18px;border-left:2px solid var(--amber);
   font-family:"Fraunces",serif;font-size:15px;font-style:italic;line-height:1.5;color:var(--amber-d);}
-.note.tip{border-left-color:var(--gold);color:#5a4720;}
+.note.tip{border-left-color:var(--gold);color:#5a3622;}
 .note .lbl{font-style:normal;font-weight:700;font-size:10.5px;letter-spacing:0.16em;text-transform:uppercase;
   display:block;margin-bottom:3px;color:var(--amber);}
 .note.tip .lbl{color:var(--gold-d);}
@@ -185,7 +186,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
 <body>
 
 <div class="topbar">
-  <span class="brand">Avi<span class="dotrust">Vet</span></span>
+  <a class="brand" href="https://avivet.cl/"><img src="https://avivet.cl/assets/img/brand/isotipo-negativo.svg" alt="">Avi<span class="dotrust">Vet</span></a>
   <span class="meta">MV Andrés Lazo · Medicina aviar</span>
 </div>
 

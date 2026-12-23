@@ -58,13 +58,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#fafaf8; --paper2:#f0faf3; --paper3:#e3f0e8;
-  --ink:#141414; --ink2:#3a3a3a; --ink3:#6b6b6b;
-  --line:#d4e6da; --line2:#bcd6c5;
-  --rust:#2a5430; --rust-d:#1c3a20; --rust-l:#e4ede5;
-  --olive:#3d7a42; --olive-d:#2a5430;
+  --paper:#f7f1e6; --paper2:#fbf6ec; --paper3:#f1e3c8;
+  --ink:#1e1712; --ink2:#43362b; --ink3:#675b50;
+  --line:#e2d6c3; --line2:#cdbb9f;
+  --rust:#7a4a2c; --rust-d:#5a3622; --rust-l:#f1e3c8;
+  --olive:#3d7a42; --olive-d:#2a5430; /* verde solo para "lo correcto" */
   --amber:#c0392b; --amber-d:#7a1c1c;
-  --gold:#b8860b; --gold2:#d4a52a; --gold-d:#8c6a08;
+  --gold:#b98452; --gold2:#d2a171; --gold-d:#8a5a2b;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
@@ -76,11 +76,12 @@ body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opa
 a{color:inherit;}
 
 /* Masthead bar */
-.topbar{position:sticky;top:0;z-index:200;background:rgba(243,237,225,0.94);backdrop-filter:saturate(1.2) blur(6px);
-  border-bottom:1px solid var(--line);height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;}
-.brand{font-family:"Fraunces",serif;font-weight:900;font-size:19px;letter-spacing:-0.02em;color:var(--ink);}
-.brand .dotrust{color:var(--olive);font-style:italic;}
-.topbar .meta{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink3);}
+.topbar{position:sticky;top:0;z-index:200;background:#1e1712;
+  height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;}
+.brand{font-family:"Fraunces",serif;font-weight:900;font-size:19px;letter-spacing:-0.02em;color:#fff;display:flex;align-items:center;text-decoration:none;}
+.brand img{height:28px;width:28px;margin-right:7px;}
+.brand .dotrust{color:#d2a171;font-style:italic;}
+.topbar .meta{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#e9dfd2;}
 
 main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index:2;animation:fadeIn .5s ease;}
 
@@ -110,7 +111,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
 .dot:hover{background:var(--rust);color:var(--paper);transform:translate(-50%,-50%) scale(1.15);}
 
 /* Index nav */
-.index{position:sticky;top:48px;z-index:150;background:rgba(243,237,225,0.96);backdrop-filter:blur(6px);
+.index{position:sticky;top:48px;z-index:150;background:rgba(247,241,230,0.96);backdrop-filter:blur(6px);
   border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:30px;}
 .index-scroll{display:flex;overflow-x:auto;scrollbar-width:none;}
 .index-scroll::-webkit-scrollbar{display:none;}
@@ -149,7 +150,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
 /* Margin notes */
 .note{margin-top:22px;padding:2px 0 2px 18px;border-left:2px solid var(--amber);
   font-family:"Fraunces",serif;font-size:15px;font-style:italic;line-height:1.5;color:var(--amber-d);}
-.note.tip{border-left-color:var(--gold);color:#5a4720;}
+.note.tip{border-left-color:var(--gold);color:#5a3622;}
 .note .lbl{font-style:normal;font-weight:700;font-size:10.5px;letter-spacing:0.16em;text-transform:uppercase;
   display:block;margin-bottom:3px;color:var(--amber);}
 .note.tip .lbl{color:var(--gold-d);}
@@ -190,7 +191,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
 <body>
 
 <div class="topbar">
-  <span class="brand">Avi<span class="dotrust">Vet</span></span>
+  <a class="brand" href="https://avivet.cl/"><img src="https://avivet.cl/assets/img/brand/isotipo-negativo.svg" alt="">Avi<span class="dotrust">Vet</span></a>
   <span class="meta">MV Andrés Lazo · Medicina aviar</span>
 </div>
 
@@ -211,15 +212,15 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
            aria-label="El aire como una esponja: caliente carga agua, al enfriarse se encoge y la suelta en gotas">
         <defs>
           <pattern id="poros" width="26" height="26" patternUnits="userSpaceOnUse">
-            <circle cx="7" cy="7" r="3.2" fill="#a8842e" opacity="0.35"/>
-            <circle cx="19" cy="16" r="2.4" fill="#a8842e" opacity="0.3"/>
-            <circle cx="12" cy="21" r="2" fill="#a8842e" opacity="0.25"/>
+            <circle cx="7" cy="7" r="3.2" fill="#8f5f2e" opacity="0.35"/>
+            <circle cx="19" cy="16" r="2.4" fill="#8f5f2e" opacity="0.3"/>
+            <circle cx="12" cy="21" r="2" fill="#8f5f2e" opacity="0.25"/>
           </pattern>
         </defs>
 
         <!-- PANEL 1: esponja grande y cargada -->
         <g>
-          <rect x="55" y="70" width="180" height="155" rx="20" fill="#e8c96e" stroke="#a8842e" stroke-width="2.5"/>
+          <rect x="55" y="70" width="180" height="155" rx="20" fill="#e8c96e" stroke="#8f5f2e" stroke-width="2.5"/>
           <rect x="55" y="70" width="180" height="155" rx="20" fill="url(#poros)"/>
           <!-- agua dentro -->
           <g fill="#2b6cb0" opacity="0.85">
@@ -228,31 +229,31 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
             <circle cx="85" cy="175" r="4.5"/><circle cx="130" cy="180" r="4"/><circle cx="175" cy="190" r="4.5"/>
             <circle cx="205" cy="118" r="3.5"/><circle cx="100" cy="205" r="3.5"/><circle cx="150" cy="160" r="3.5"/>
           </g>
-          <text x="145" y="270" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" fill="#1b4332">Aire caliente</text>
+          <text x="145" y="270" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" fill="#5a3622">Aire caliente</text>
           <text x="145" y="296" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="16" fill="#3a3a3a">carga mucha agua</text>
         </g>
 
-        <text x="288" y="160" text-anchor="middle" font-family="Fraunces, serif" font-size="44" fill="#a8842e">›</text>
+        <text x="288" y="160" text-anchor="middle" font-family="Fraunces, serif" font-size="44" fill="#8f5f2e">›</text>
 
         <!-- PANEL 2: esponja encogida -->
         <g>
-          <rect x="360" y="92" width="135" height="118" rx="16" fill="#e8c96e" stroke="#a8842e" stroke-width="2.5"/>
+          <rect x="360" y="92" width="135" height="118" rx="16" fill="#e8c96e" stroke="#8f5f2e" stroke-width="2.5"/>
           <rect x="360" y="92" width="135" height="118" rx="16" fill="url(#poros)"/>
           <g fill="#2b6cb0" opacity="0.85">
             <circle cx="392" cy="120" r="4.5"/><circle cx="435" cy="115" r="4"/><circle cx="470" cy="128" r="4.5"/>
             <circle cx="405" cy="155" r="4"/><circle cx="450" cy="158" r="4.5"/><circle cx="425" cy="185" r="4"/>
             <circle cx="468" cy="180" r="3.5"/><circle cx="385" cy="180" r="3.5"/>
           </g>
-          <text x="427" y="255" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" fill="#1b4332">Se enfría y se encoge</text>
+          <text x="427" y="255" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" fill="#5a3622">Se enfría y se encoge</text>
           <text x="427" y="281" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="16" fill="#3a3a3a">queda menos espacio</text>
         </g>
 
-        <text x="560" y="160" text-anchor="middle" font-family="Fraunces, serif" font-size="44" fill="#a8842e">›</text>
+        <text x="560" y="160" text-anchor="middle" font-family="Fraunces, serif" font-size="44" fill="#8f5f2e">›</text>
 
         <!-- PANEL 3: esponja apretada que escurre -->
         <g>
           <path d="M640,80 L750,80 Q722,128 718,152 Q722,176 750,224 L640,224 Q668,176 672,152 Q668,128 640,80 Z"
-                fill="#e8c96e" stroke="#a8842e" stroke-width="2.5"/>
+                fill="#e8c96e" stroke="#8f5f2e" stroke-width="2.5"/>
           <path d="M640,80 L750,80 Q722,128 718,152 Q722,176 750,224 L640,224 Q668,176 672,152 Q668,128 640,80 Z"
                 fill="url(#poros)"/>
           <!-- gotas cayendo -->
@@ -364,7 +365,7 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
            aria-label="Corte de un galpón: el aire tibio sube, condensa en el techo de zinc frío y la cama se moja en las orillas">
         <defs>
           <marker id="warm" markerWidth="9" markerHeight="9" refX="5.5" refY="3" orient="auto">
-            <path d="M0,0 L6,3 L0,6 Z" fill="#a8842e"/>
+            <path d="M0,0 L6,3 L0,6 Z" fill="#8f5f2e"/>
           </marker>
           <g id="hen">
             <ellipse cx="0" cy="0" rx="22" ry="15" fill="#f5efe0" stroke="#6b6b6b" stroke-width="1.5"/>
@@ -396,13 +397,13 @@ main{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index
         <rect x="150" y="390" width="804" height="30" fill="#dcc488"/>
         <rect x="150" y="390" width="150" height="30" fill="#8a6a3b"/>
         <rect x="804" y="390" width="150" height="30" fill="#8a6a3b"/>
-        <line x1="150" y1="390" x2="954" y2="390" stroke="#a8842e" stroke-width="1.5"/>
+        <line x1="150" y1="390" x2="954" y2="390" stroke="#8f5f2e" stroke-width="1.5"/>
 
         <!-- aire tibio y húmedo que sube -->
-        <path d="M360,360 C348,300 378,250 360,180" fill="none" stroke="#a8842e" stroke-width="3" marker-end="url(#warm)" opacity="0.9"/>
-        <path d="M560,360 C546,295 576,235 560,168" fill="none" stroke="#a8842e" stroke-width="3" marker-end="url(#warm)" opacity="0.9"/>
-        <path d="M760,360 C750,300 780,250 760,180" fill="none" stroke="#a8842e" stroke-width="3" marker-end="url(#warm)" opacity="0.9"/>
-        <text x="600" y="250" font-family="Fraunces, serif" font-style="italic" font-size="17" fill="#a8842e">el aire tibio y húmedo sube…</text>
+        <path d="M360,360 C348,300 378,250 360,180" fill="none" stroke="#8f5f2e" stroke-width="3" marker-end="url(#warm)" opacity="0.9"/>
+        <path d="M560,360 C546,295 576,235 560,168" fill="none" stroke="#8f5f2e" stroke-width="3" marker-end="url(#warm)" opacity="0.9"/>
+        <path d="M760,360 C750,300 780,250 760,180" fill="none" stroke="#8f5f2e" stroke-width="3" marker-end="url(#warm)" opacity="0.9"/>
+        <text x="600" y="250" font-family="Fraunces, serif" font-style="italic" font-size="17" fill="#8f5f2e">el aire tibio y húmedo sube…</text>
 
         <!-- gotas que condensan y caen en las orillas -->
         <g fill="#2b6cb0">
