@@ -279,10 +279,10 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13px;}
     <div class="inicio-body">
 
       <div class="tiers-preview">
-        <div class="tier-chip bajo"><div class="tier-chip-dot"></div><span class="tier-chip-label">BAJO</span><span class="tier-chip-range">0–4 pts</span></div>
-        <div class="tier-chip medio"><div class="tier-chip-dot"></div><span class="tier-chip-label">MEDIO</span><span class="tier-chip-range">5–8 pts</span></div>
-        <div class="tier-chip alto"><div class="tier-chip-dot"></div><span class="tier-chip-label">ALTO</span><span class="tier-chip-range">9–11 pts</span></div>
-        <div class="tier-chip muy"><div class="tier-chip-dot"></div><span class="tier-chip-label">MUY ALTO</span><span class="tier-chip-range">12–15 pts</span></div>
+        <div class="tier-chip bajo"><div class="tier-chip-dot"></div><span class="tier-chip-label">BAJO</span><span class="tier-chip-range">0–5 pts</span></div>
+        <div class="tier-chip medio"><div class="tier-chip-dot"></div><span class="tier-chip-label">MEDIO</span><span class="tier-chip-range">6–10 pts</span></div>
+        <div class="tier-chip alto"><div class="tier-chip-dot"></div><span class="tier-chip-label">ALTO</span><span class="tier-chip-range">11–13 pts</span></div>
+        <div class="tier-chip muy"><div class="tier-chip-dot"></div><span class="tier-chip-label">MUY ALTO</span><span class="tier-chip-range">14–18 pts</span></div>
       </div>
 
       <div class="inicio-pasos">
@@ -292,7 +292,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13px;}
         </div>
         <div class="paso">
           <div class="paso-num">2</div>
-          <div class="paso-text"><strong>La herramienta consulta OpenStreetMap</strong><span>Detecta automáticamente humedales, ríos y cuerpos de agua en 6 km</span></div>
+          <div class="paso-text"><strong>La herramienta consulta el entorno</strong><span>Agua en 6 km (OpenStreetMap y DGA), brotes WAHIS y aves silvestres de riesgo</span></div>
         </div>
         <div class="paso">
           <div class="paso-num">3</div>
@@ -302,7 +302,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13px;}
 
       <div class="inicio-aviso">
         <span style="font-size:16px;flex-shrink:0;">📡</span>
-        <span>Requiere conexión a internet para consultar cuerpos de agua. Los planteles registrados se guardan localmente en este dispositivo.</span>
+        <span>Requiere conexión a internet para consultar cuerpos de agua y aves silvestres. Los planteles registrados se guardan localmente en este dispositivo.</span>
       </div>
 
       <button class="btn-comenzar" onclick="mostrarApp()">Comenzar evaluación →</button>
@@ -346,8 +346,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13px;}
           <div style="font-size:20px;flex-shrink:0;">🚨</div>
           <div style="font-size:13px;line-height:1.6;">
             <strong style="color:#922b21;">Influenza aviar H5N1 en Chile — <span id="brotes-resumen">brotes WAHIS</span> (WAHIS/OMSA<span id="brotes-fecha"></span>)</strong><br>
-            Temporada 2026: brotes activos en <b>traspatio y aves silvestres</b> (Ñuble, Araucanía, Maule, Biobío).
-            Los grandes brotes comerciales (2023) están en el mapa como resueltos. <a href="https://www.sag.gob.cl" target="_blank" style="color:#922b21;">Ver SAG →</a>
+            <span id="brotes-activos">Los brotes sin fecha de término aparecen como activos en el mapa.</span> <a href="https://www.sag.gob.cl" target="_blank" style="color:#922b21;">Ver SAG →</a>
           </div>
         </div>
 
@@ -614,7 +613,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13px;}
             <div class="met-item">
               <div class="met-item-icon">💧</div>
               <div class="met-item-title">Distancia a cuerpos de agua</div>
-              <div class="met-item-body">Humedales, ríos y lagos son reservorio de aves silvestres migratorias. Distancia calculada automáticamente desde OpenStreetMap.<br><br>
+              <div class="met-item-body">Humedales, ríos y lagos son reservorio de aves silvestres migratorias. Distancia calculada automáticamente desde OpenStreetMap y la DGA.<br><br>
                 &lt;500 m → 3 pts · 500 m–2 km → 2 pts · 2–5 km → 1 pt · &gt;5 km → 0 pts
               </div>
             </div>
@@ -647,6 +646,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13px;}
               </div>
             </div>
             <div class="met-item">
+              <div class="met-item-icon">🦅</div>
               <div class="met-item-title">Aves silvestres de riesgo (5 km)</div>
               <div class="met-item-body">Especies de entorno observadas a 5 km: eBird (últimos 30 días, máximo que entrega eBird) e iNaturalist (60 días). Cada especie tiene un peso de 1 a 9 = evidencia de infección × contacto con planteles (WAHIS/OMSA + literatura). Los carroñeros pesan ×1,5 si hubo brotes en aves silvestres a 5 km en 60 días. Ver aves acuáticas o playeras en el potrero más cercano multiplicó el riesgo ×6 en EE.UU. 2022 (Green 2023). Los pájaros que entran al pabellón se evalúan en bioseguridad.<br><br>
                 Especie de mayor peso: ≥7 → 3 pts · 5–6,9 → 2 pts · 3–4,9 → 1 pt · &lt;3 o ninguna → 0 pts
@@ -1861,6 +1861,31 @@ document.addEventListener('DOMContentLoaded', () => {
   if(r) r.textContent = `${cl.length} brotes ${Math.min(...anios)}–${Math.max(...anios)}`
     + (vecinos.length ? ` · vecinos: ${vecinos.join(', ')}` : '');
   if(f && typeof WAHIS_ACTUALIZADO !== 'undefined') f.textContent = ` · actualizado ${WAHIS_ACTUALIZADO}`;
+
+  // Brotes activos del último año en Chile, por tipo y región (se arma con los datos, no a mano)
+  const a = document.getElementById('brotes-activos');
+  if(a){
+    const hace1a = Date.now() - 365*864e5;
+    const act = cl.filter(b => !b.resuelto && (fechaBrote(b)?.getTime() || 0) >= hace1a);
+    if(act.length){
+      const TIPO_TXT = {silvestre:'aves silvestres', traspatio:'traspatio', comercial:'planteles comerciales'};
+      const tipos = [...new Set(act.map(b => TIPO_TXT[b.tipo] || b.tipo))].sort();
+      // Región: se reconoce por palabra clave, porque WAHIS las escribe de muchas formas
+      const REGIONES = [['arica','Arica y Parinacota'],['tarapac','Tarapacá'],['antofagasta','Antofagasta'],
+        ['atacama','Atacama'],['coquimbo','Coquimbo'],['valpara','Valparaíso'],['metropolitana','Metropolitana'],
+        ['santiago','Metropolitana'],['ohiggins',"O'Higgins"],['higgins',"O'Higgins"],['maule','Maule'],
+        ['uble','Ñuble'],['bio','Biobío'],['arauc','La Araucanía'],['rios','Los Ríos'],['lagos','Los Lagos'],
+        ['ays','Aysén'],['magallanes','Magallanes']];
+      const sinTilde = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const vistas = new Set();
+      act.forEach(b => { const t = sinTilde(b.region); const m = REGIONES.find(([k]) => t.includes(k)); if(m) vistas.add(m[1]); });
+      const reg = [...vistas].slice(0, 5);
+      a.innerHTML = `Últimos 12 meses: <b>${act.length} brote(s) activo(s)</b> en ${tipos.join(' y ')}`
+        + (reg.length ? ` (${reg.join(', ')})` : '') + '.';
+    } else {
+      a.textContent = 'Sin brotes activos en Chile en los últimos 12 meses según WAHIS.';
+    }
+  }
 });
 
 let leafletMap  = null;
@@ -1873,6 +1898,7 @@ let manualWater  = [];        // cuerpos de agua marcados a mano por el usuario
 let waterMode    = false;     // modo "marcar agua" activo
 let farmMode     = false;     // modo "marcar plantel" activo
 let pointMode    = false;     // modo "elegir punto a evaluar" activo
+let aguaSinDatos = false;     // true si no respondió ninguna fuente de agua (el 0 no significa 'sin agua')
 let lastEval     = null;      // último cálculo, para recalcular al marcar agua/plantel
 
 // ════════════════════════════════════════════════════════════════
@@ -1990,7 +2016,7 @@ async function fetchDGA(lat, lon){
   const [riosData, lagosData] = await Promise.all([
     _fetchDGALayer(16, bbox),   // Ríos (polilíneas)
     _fetchDGALayer(17, bbox),   // sistema_lacustre (polígonos)
-  ]);
+  ]);   // si una capa falla, Promise.all rechaza y fetchDGA queda como 'no respondió'
 
   const points = [], rivers = [], lakes = [];
 
@@ -2410,7 +2436,7 @@ function renderMap(lat, lon, tier, waterFeatures, dbFarms, dga){
 // ════════════════════════════════════════════════════════════════
 function renderResultado(tier, breakdown, waterDist, dbCount, manualCount, brotesCount){
   const factors = [
-    { label:'💧 Distancia a agua',          pts: breakdown.water,  max:3, detail: waterDist < 99 ? `${waterDist.toFixed(2)} km` : '>6 km' },
+    { label:'💧 Distancia a agua',          pts: breakdown.water,  max:3, detail: breakdown.sinAgua ? '⚠️ sin datos: las fuentes de agua no respondieron, puntaje incompleto' : waterDist < 6 ? kmTxt(waterDist) : 'más de 6 km' },
     { label:'🏭 Planteles cercanos',         pts: breakdown.farms,  max:3, detail: `${dbCount+manualCount} detectados` },
     { label:'📅 Estación del año',           pts: breakdown.season, max:3, detail: seasonLabel() },
     { label:'🐔 Tipo de producción propia',  pts: breakdown.type,   max:3, detail: TYPE_LABEL[breakdown.tipo] || breakdown.tipo },
@@ -2952,14 +2978,14 @@ function htmlInforme(inf, mapa){
   const vistos = new Set();                                  // un mismo río aparece en varios tramos: mostrar 1 vez
   const aguaU = inf.agua.filter(w => { const k = (w.name || w.type || '').trim().toLowerCase() || (w.lat + ',' + w.lon);
     if(vistos.has(k)) return false; vistos.add(k); return true; });
-  const aguaL = aguaU.slice(0, 4).map(w => `<li><span class="izq">${esc((w.name || '').trim() || 'Cuerpo de agua sin nombre')}</span><span>${kmTxt(w.dist)}</span></li>`).join('') || '<li>Sin cuerpos de agua en 6 km</li>';
+  const aguaL = aguaU.slice(0, 4).map(w => `<li><span class="izq">${esc((w.name || '').trim() || 'Cuerpo de agua sin nombre')}</span><span>${kmTxt(w.dist)}</span></li>`).join('') || (inf.sinAgua ? '<li>Sin datos: las fuentes de agua no respondieron</li>' : '<li>Sin cuerpos de agua en 6 km</li>');
   const plL = inf.planteles.slice(0, 4).map(p => `<li><span class="izq">${esc(p.nombre || 'Plantel')}</span><span>${kmTxt(haversine(inf.lat, inf.lon, p.lat, p.lon))}</span></li>`).join('')
     + (inf.detectados.length ? `<li><span class="izq">${inf.detectados.length} plantel(es) detectado(s) por IA en satélite`
         + (inf.detectados.some(p => p.n_galpones > 0)
             ? ` · ${inf.detectados.reduce((a, p) => a + (p.n_galpones || 0), 0)} galpones (~${Math.round(inf.detectados.reduce((a, p) => a + (p.sup_galpones_m2 || 0), 0)).toLocaleString('es-CL')} m²)` : '')
         + `</span><span>≤ 3 km</span></li>` : '');
   const resumen = [
-    ['💧', aguaU[0] ? kmTxt(aguaU[0].dist) : '> 6 km', 'agua más cercana'],
+    ['💧', aguaU[0] ? kmTxt(aguaU[0].dist) : inf.sinAgua ? 's/d' : '> 6 km', 'agua más cercana'],
     ['🦠', inf.brotes.length, `brotes a ${inf.radioBrotes} km`],
     ['🔴', inf.brotes.filter(b => !b.resuelto).length, 'brotes activos'],
     ['🏭', inf.nPlanteles, 'planteles a 5 km'],
@@ -3082,7 +3108,8 @@ async function calcular(){
   if(rd.status === 'fulfilled') dga = rd.value;
   const aves = ra.status === 'fulfilled' ? ra.value : { ebird:'error', especies:[], obs:[] };
 
-  if(ro.status !== 'fulfilled' && rd.status !== 'fulfilled'){
+  aguaSinDatos = ro.status !== 'fulfilled' && rd.status !== 'fulfilled';
+  if(aguaSinDatos){
     setOsmStatus('error','Sin conexión a fuentes de agua');
   } else {
     const nRios = dga.rivers.length, nLagos = dga.lakes.length;
@@ -3117,7 +3144,8 @@ function runScore(lat, lon, tipo, manualFarms, osmWater, dga, aves){
   const tier = { ...getTier(total), total };
 
   renderMap(lat, lon, tier, waterFeatures, dbNearby, dga);
-  renderResultado(tier, {water:w,farms:f,season:s,type:t,brotes:br.pts,tipo,aves:av.pts,avesDet:avesDetalle(aves, av, epoca)}, nearestKm, dbNearby.length, manualFarms, br.n);
+  const sinAgua = aguaSinDatos && !waterFeatures.length;
+  renderResultado(tier, {water:w,sinAgua,farms:f,season:s,type:t,brotes:br.pts,tipo,aves:av.pts,avesDet:avesDetalle(aves, av, epoca)}, nearestKm, dbNearby.length, manualFarms, br.n);
   // aves de riesgo observadas en el mapa
   (aves?.obs || []).forEach(o => addLayer(L.circleMarker([o.lat, o.lon], { radius:5, color:'#fff', weight:1.5,
     fillColor:'#d63384', fillOpacity:.9 })
@@ -3126,13 +3154,13 @@ function runScore(lat, lon, tipo, manualFarms, osmWater, dga, aves){
   lastEval = { lat, lon, tipo, manualFarms, osmWater, dga, aves };
   const interpAgua = nearestKm < 0.5 ? 'Muy cercano: aves acuáticas junto al plantel' : nearestKm < 2 ? 'Cercano' : nearestKm < 5 ? 'Moderado' : 'Lejano';
   ultimoInforme = {
-    lat, lon, tipo, tier, manualFarms, radioBrotes: broteFiltro.radioKm, avesRec: aves, avesEpoca: epoca,
+    lat, lon, tipo, tier, sinAgua, manualFarms, radioBrotes: broteFiltro.radioKm, avesRec: aves, avesEpoca: epoca,
     nombre: document.getElementById('inp-nombre').value.trim() || 'Plantel evaluado',
     agua: waterFeatures.map(w => ({ lat:w.lat, lon:w.lon, name:w.name, type:w.type, dist:w.dist })),
     planteles: dbNearby.map(f => ({ lat:f.lat, lon:f.lon, nombre:f.nombre })),
     nPlanteles: totalFarms,
     factores: [
-      { label:'💧 Distancia a agua', pts:w, max:3, detail: nearestKm < 6 ? kmTxt(nearestKm) : 'más de 6 km', interp: interpAgua },
+      { label:'💧 Distancia a agua', pts:w, max:3, detail: sinAgua ? 'sin datos' : nearestKm < 6 ? kmTxt(nearestKm) : 'más de 6 km', interp: sinAgua ? 'Las fuentes no respondieron: puntaje incompleto' : interpAgua },
       { label:'🏭 Planteles cercanos (5 km)', pts:f, max:3, detail:`${totalFarms} plantel(es)`, interp: totalFarms >= 2 ? 'Zona de densidad avícola' : totalFarms === 1 ? 'Un vecino industrial' : 'Sin vecinos industriales' },
       { label:'📅 Estación del año', pts:s, max:3, detail: seasonLabel(), interp: s === 3 ? 'Mayor riesgo: migración e ingreso de H5N1' : s === 2 ? 'Riesgo intermedio' : 'Menor riesgo estacional' },
       { label:'🐔 Tipo de producción', pts:t, max:3, detail: TYPE_LABEL[tipo] || tipo, interp: t >= 3 ? 'Acceso exterior / baja bioseguridad' : t === 2 ? 'Bioseguridad intermedia' : 'Confinado, industrial' },
